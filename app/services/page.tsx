@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   title: "Services",
   description:
     "MarTech, Brand, Media, Research, and Production — the five connected capabilities BrandThink uses to build growth infrastructure.",
-  alternates: { canonical: "/services" },
+  alternates: { canonical: "/services/" },
   openGraph: {
     title: "Services | BrandThink",
     description:

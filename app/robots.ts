@@ -1,15 +1,15 @@
 import type { MetadataRoute } from "next";
+import { absoluteFileUrl } from "@/lib/site-url";
 
 export const dynamic = "force-static";
-
-const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? "https://thebrandthink.com";
 
 export default function robots(): MetadataRoute.Robots {
   return {
     rules: {
       userAgent: "*",
       allow: "/",
+      disallow: "/api/",
     },
-    sitemap: `${SITE_URL}/sitemap.xml`,
+    sitemap: absoluteFileUrl("/sitemap.xml"),
   };
 }

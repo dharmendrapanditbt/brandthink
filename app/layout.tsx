@@ -1,11 +1,10 @@
 import type { Metadata } from "next";
 import Script from "next/script";
-import { Bebas_Neue, DM_Sans, JetBrains_Mono } from "next/font/google";
 import siteInfo from "@/content/siteInfo.json";
 import MainSiteWrapper from "@/components/ui/MainSiteWrapper";
+import { SITE_URL } from "@/lib/site-url";
 import './globals.css';
 
-const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? "https://thebrandthink.com";
 const SITE_DESCRIPTION =
   "BrandThink is a growth marketing agency and performance marketing partner for modern brands. We engineer a compounding growth engine and marketing systems using brand strategy, AI, MarTech, and performance marketing.";
 
@@ -65,10 +64,6 @@ export const metadata: Metadata = {
   },
 };
 
-const bebas = Bebas_Neue({ weight: "400", subsets: ["latin"], variable: "--font-heading", display: "swap" });
-const dmSans = DM_Sans({ subsets: ["latin"], variable: "--font-sans", display: "swap" });
-const jetbrainsMono = JetBrains_Mono({ subsets: ["latin"], variable: "--font-mono", display: "swap" });
-
 const organizationJsonLd = {
   "@context": "https://schema.org",
   "@type": "ProfessionalService",
@@ -101,7 +96,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         />
         <meta name="google-site-verification" content="nI0TddYUZly_iSURipKMF1KNsC6yNlQ9t-LjhVtrDho" />
       </head>
-      <body className={`${bebas.variable} ${dmSans.variable} ${jetbrainsMono.variable}`}>
+      <body>
         <MainSiteWrapper>{children}</MainSiteWrapper>
         {/* Google tag (gtag.js) — loaded once the page has finished loading so it stays off the critical path */}
         <Script strategy="lazyOnload" src="https://www.googletagmanager.com/gtag/js?id=G-3WDXP0WKFG" />

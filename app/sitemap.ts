@@ -3,10 +3,9 @@ import caseStudies from "@/content/caseStudies.json";
 import capabilities from "@/content/capabilities.json";
 import blog from "@/content/blog.json";
 import { formatIsoDate } from "@/lib/utils";
+import { absoluteUrl } from "@/lib/site-url";
 
 export const dynamic = "force-static";
-
-const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? "https://thebrandthink.com";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   // Core static site pages
@@ -28,16 +27,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/performance-marketing-agency-in-hyderabad/", priority: 0.8, changeFrequency: "monthly" as const },
     { path: "/performace-marketing-agency-in-pune/", priority: 0.8, changeFrequency: "monthly" as const },
   ].map((item) => ({
-    url: `${SITE_URL}${item.path}`,
-    lastModified: new Date(),
+    url: absoluteUrl(item.path),
     changeFrequency: item.changeFrequency,
     priority: item.priority,
   }));
 
   // Dynamic Case Studies
   const caseStudyRoutes = caseStudies.map((study) => ({
-    url: `${SITE_URL}/case-studies/${study.slug}/`,
-    lastModified: new Date(),
+    url: absoluteUrl(`/case-studies/${study.slug}`),
     changeFrequency: "monthly" as const,
     priority: 0.75,
   }));
@@ -46,8 +43,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const serviceRoutes = capabilities.items.map((item) => {
     const slug = item.title.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '');
     return {
-      url: `${SITE_URL}/services/${slug}/`,
-      lastModified: new Date(),
+      url: absoluteUrl(`/services/${slug}`),
       changeFrequency: "monthly" as const,
       priority: 0.8,
     };
@@ -58,7 +54,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const blogRoutes = allBlogPosts.map((post) => {
     const isoDate = formatIsoDate(post.updatedDate ?? post.date);
     return {
-      url: `${SITE_URL}/blog/${post.slug}/`,
+      url: absoluteUrl(`/blog/${post.slug}`),
       lastModified: isoDate ? new Date(isoDate) : new Date(),
       changeFrequency: "monthly" as const,
       priority: 0.75,

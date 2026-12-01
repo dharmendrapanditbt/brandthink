@@ -1,32 +1,28 @@
 import type { Metadata } from 'next';
 import Script from 'next/script';
-import { Outfit, Montserrat, Kanit } from 'next/font/google';
 import '@/styles/landing.css';
+import { absoluteUrl } from '@/lib/site-url';
 
 export const metadata: Metadata = {
   title: 'Thank You - BrandThink',
   description: 'Thanks for filling up the form. We will be reaching out to you shortly.',
   robots: { index: false, follow: true },
-  alternates: { canonical: 'https://thebrandthink.com/thank-you/' },
+  alternates: { canonical: absoluteUrl('/thank-you') },
   openGraph: {
     locale: 'en_US',
     type: 'article',
     title: 'Thank You - BrandThink',
     description: 'Thanks for filling up the form. We will be reaching out to you shortly.',
-    url: 'https://thebrandthink.com/thank-you/',
+    url: absoluteUrl('/thank-you'),
     siteName: 'BrandThink',
     images: [{ url: 'https://thebrandthink.com/wp-content/uploads/2025/04/BrandThink-Logo.png', width: 1080, height: 1080, type: 'image/png' }],
   },
   twitter: { card: 'summary_large_image' },
 };
 
-const outfit = Outfit({ subsets: ['latin'], variable: '--font-o', weight: ['300','400','500','600','700'], display: 'swap' });
-const montserrat = Montserrat({ subsets: ['latin'], variable: '--font-m', weight: ['400','500','600','700'], display: 'swap' });
-const kanit = Kanit({ subsets: ['latin'], variable: '--font-k', weight: ['300','400','500','600','700'], display: 'swap' });
-
 export default function ThankYouLayout({ children }: { children: React.ReactNode }) {
   return (
-    <div className={`${outfit.variable} ${montserrat.variable} ${kanit.variable}`}>
+    <div>
       {/* ── Base tracking (must load before conversion events below) ── */}
       <Script strategy="afterInteractive" src="https://www.googletagmanager.com/gtag/js?id=AW-11298616134" />
       <Script id="gads-init" strategy="afterInteractive">{`

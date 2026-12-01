@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 import Script from 'next/script';
-import { Outfit, Montserrat, Kanit } from 'next/font/google';
 import '@/styles/landing.css';
+import { absoluteUrl } from '@/lib/site-url';
 
 export const metadata: Metadata = {
   title: 'Best Digital Marketing Agency in India | Get A Quote Now',
@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     googleBot: { 'max-image-preview': 'large', 'max-snippet': -1, 'max-video-preview': -1 },
   },
   alternates: {
-    canonical: 'https://thebrandthink.com/performance-marketing-agency-in-india/',
+    canonical: absoluteUrl('/performance-marketing-agency-in-india'),
   },
   openGraph: {
     locale: 'en_US',
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
     title: 'Best Digital Marketing Agency in India | Get A Quote Now',
     description:
       "We build your brand's future with social media marketing campaigns, performance marketing services, ecommerce website development services.",
-    url: 'https://thebrandthink.com/performance-marketing-agency-in-india/',
+    url: absoluteUrl('/performance-marketing-agency-in-india'),
     siteName: 'BrandThink',
     images: [
       {
@@ -36,28 +36,9 @@ export const metadata: Metadata = {
   icons: { icon: '/icon.png', shortcut: '/icon.png', apple: '/icon.png' },
 };
 
-const outfit = Outfit({
-  subsets: ['latin'],
-  variable: '--font-o',
-  weight: ['300', '400', '500', '600', '700'],
-  display: 'swap',
-});
-const montserrat = Montserrat({
-  subsets: ['latin'],
-  variable: '--font-m',
-  weight: ['400', '500', '600', '700'],
-  display: 'swap',
-});
-const kanit = Kanit({
-  subsets: ['latin'],
-  variable: '--font-k',
-  weight: ['300', '400', '500', '600', '700'],
-  display: 'swap',
-});
-
 export default function LandingLayout({ children }: { children: React.ReactNode }) {
   return (
-    <div className={`${outfit.variable} ${montserrat.variable} ${kanit.variable}`}>
+    <div>
       {/* ── Google Ads (AW-11298616134) ── */}
       <Script
         strategy="afterInteractive"

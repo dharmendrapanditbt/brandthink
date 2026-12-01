@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   title: "Technology",
   description:
     "Sentinel — BrandThink's proprietary narrative and reputation intelligence engine. Sentiment, press intelligence, crisis alerting, and AI-drafted counter-narratives.",
-  alternates: { canonical: "/technology" },
+  alternates: { canonical: "/technology/" },
   openGraph: {
     title: "Technology | BrandThink",
     description:

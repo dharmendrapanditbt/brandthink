@@ -20,9 +20,9 @@
 
   /* Font CSS variables — set by next/font classes on the layout wrapper.
      These fallbacks ensure CSS doesn't break before the fonts load. */
-  --font-o: 'Outfit', sans-serif;
-  --font-m: 'Montserrat', sans-serif;
-  --font-k: 'Kanit', sans-serif;
+  --font-o: Arial, Helvetica, sans-serif;
+  --font-m: Arial, Helvetica, sans-serif;
+  --font-k: "Arial Narrow", Arial, sans-serif;
 
   --btl-max:    1200px;
   --btl-gutter: 24px;

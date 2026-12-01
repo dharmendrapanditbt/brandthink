@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 import Script from 'next/script';
-import { Outfit, Montserrat, Kanit } from 'next/font/google';
 import '@/styles/landing.css';
+import { absoluteUrl } from '@/lib/site-url';
 
 export const metadata: Metadata = {
   title: 'Best Performance Marketing Agency in Pune | Get A Quote Now',
@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     googleBot: { 'max-image-preview': 'large', 'max-snippet': -1, 'max-video-preview': -1 },
   },
   alternates: {
-    canonical: 'https://thebrandthink.com/performace-marketing-agency-in-pune/',
+    canonical: absoluteUrl('/performace-marketing-agency-in-pune'),
   },
   openGraph: {
     locale: 'en_US',
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
     title: 'Best Performance Marketing Agency in Pune | Get A Quote Now',
     description:
       'Top performance marketing agency in Pune delivering measurable ROI through Google Ads, Meta Ads, and data-driven paid media campaigns.',
-    url: 'https://thebrandthink.com/performace-marketing-agency-in-pune/',
+    url: absoluteUrl('/performace-marketing-agency-in-pune'),
     siteName: 'BrandThink',
     images: [
       {
@@ -35,13 +35,9 @@ export const metadata: Metadata = {
   twitter: { card: 'summary_large_image' },
 };
 
-const outfit = Outfit({ subsets: ['latin'], variable: '--font-o', weight: ['300', '400', '500', '600', '700'], display: 'swap' });
-const montserrat = Montserrat({ subsets: ['latin'], variable: '--font-m', weight: ['400', '500', '600', '700'], display: 'swap' });
-const kanit = Kanit({ subsets: ['latin'], variable: '--font-k', weight: ['300', '400', '500', '600', '700'], display: 'swap' });
-
 export default function LandingLayout({ children }: { children: React.ReactNode }) {
   return (
-    <div className={`${outfit.variable} ${montserrat.variable} ${kanit.variable}`}>
+    <div>
       <Script strategy="afterInteractive" src="https://www.googletagmanager.com/gtag/js?id=AW-11298616134" />
       <Script id="gads-init" strategy="afterInteractive">{`
         window.dataLayer = window.dataLayer || [];
