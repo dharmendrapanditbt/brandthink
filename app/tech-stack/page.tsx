@@ -16,7 +16,7 @@ export const metadata: Metadata = {
   title: "Tech Stack",
   description:
     "The tools and platforms BrandThink uses to build growth infrastructure — analytics, automation, creative, and AI tooling.",
-  alternates: { canonical: "/tech-stack/" },
+  alternates: { canonical: "/tech-stack" },
   openGraph: {
     title: "Tech Stack | BrandThink",
     description:

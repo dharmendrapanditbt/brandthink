@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: "Careers",
   description:
     "Join BrandThink. We're hiring strategists, creatives, and growth marketers who want to build systems that turn attention into revenue.",
-  alternates: { canonical: "/careers/" },
+  alternates: { canonical: "/careers" },
   openGraph: {
     title: "Careers | BrandThink",
     description:

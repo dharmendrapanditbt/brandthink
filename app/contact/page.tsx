@@ -7,7 +7,7 @@ export const metadata: Metadata = {
   title: "Contact Us",
   description:
     "Get in touch with BrandThink. Tell us about your growth goals and we'll get back to you with a clear path forward.",
-  alternates: { canonical: "/contact/" },
+  alternates: { canonical: "/contact" },
   openGraph: {
     title: "Contact Us | BrandThink",
     description:
