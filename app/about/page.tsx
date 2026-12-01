@@ -34,9 +34,12 @@ export default function AboutPage() {
             <span className="block text-bt-red">{aboutContent.heading.highlight}</span>
           </h1>
 
-          <p className="max-w-2xl text-base text-light-grey sm:text-lg">
-            {aboutContent.description}
-          </p>
+          <div className="max-w-2xl space-y-4 text-base text-light-grey sm:text-lg">
+            {aboutContent.paragraphs.map((paragraph) => (
+              <p key={paragraph}>{paragraph}</p>
+            ))}
+            <p className="font-bold">{aboutContent.closing}</p>
+          </div>
         </div>
       </section>
 

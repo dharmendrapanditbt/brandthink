@@ -9,16 +9,14 @@
     { "name": "Aditya Raj", "designation": "Founder/CEO", "photo": "/team/Aditya.webp" },
     { "name": "Swastika Chandele", "designation": "COO", "photo": "/team/Swastika.webp" },
     { "name": "Sanyukta Singh", "designation": "Senior Creative Strategist", "photo": "/team/Sanyukta.webp" },
-    { "name": "Gayatri Kohali", "designation": "Senior Solutions Manager", "photo": "/team/Gayatri.webp" },
     { "name": "Vivek Kumar", "designation": "Senior Graphic Visualizer", "photo": "/team/Vivek.webp" },
     { "name": "Jay Vardhan Singh", "designation": "ORM Manager", "photo": "/team/Jay.webp" },
-    { "name": "Ankit Rohilla", "designation": "Head of Technology", "photo": "/team/Ankit%20.webp" },
+    { "name": "Dharmendra Pandit", "designation": "Head of Technology", "photo": "/team/Dharmendra.webp" },
     { "name": "Dhvani Panchamiya", "designation": "Head of Business Transformation", "photo": "/team/Dhavni.webp" },
     { "name": "Disha Shah", "designation": "Head of Media Buying", "photo": "/team/Disha.webp" },
     { "name": "Navneet Kaur", "designation": "Head of Client Servicing", "photo": "/team/Navneet.webp" },
     { "name": "Pooja Sahare", "designation": "", "photo": "/team/Pooja.webp" },
-    { "name": "Harshita Sharma", "designation": "", "photo": "/team/Harshita.webp" },
-    { "name": "Lahu Mote", "designation": "", "photo": "/team/Lahu.webp" }
+    { "name": "Harshita Sharma", "designation": "", "photo": "/team/Harshita.webp" }
   ],
   "cta": {
     "heading": {
