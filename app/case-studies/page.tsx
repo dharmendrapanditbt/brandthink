@@ -26,8 +26,7 @@ export default function CaseStudiesPage() {
       <section className="bg-dark-grey pb-24 pt-40">
         <div className="mx-auto flex flex-col items-center px-6 text-center md:px-12 lg:px-20">
           <p
-            data-text="Case Studies — Proof of System"
-            className="glitch-hover mb-4 text-sm uppercase tracking-[0.3em] text-bt-red"
+            className="mb-4 text-sm uppercase tracking-[0.3em] text-bt-red"
           >
             Case Studies — Proof of System
           </p>

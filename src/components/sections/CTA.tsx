@@ -23,8 +23,7 @@ export default function CTA() {
       <div className="mx-auto px-6 md:px-12 lg:px-20">
         <Reveal className="mx-auto max-w-2xl text-center">
           <p
-            data-text={content.eyebrow}
-            className="glitch-hover mb-6 font-mono text-xs tracking-[0.2em] text-bt-red"
+            className="mb-6 font-mono text-xs tracking-[0.2em] text-bt-red"
           >
             {content.eyebrow}
           </p>

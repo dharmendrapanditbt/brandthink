@@ -104,8 +104,7 @@ export default function CaseStudies() {
         <div className="flex flex-col gap-8 lg:flex-row lg:items-end lg:justify-between">
           <div>
             <p
-              data-text={content.eyebrow}
-              className="glitch-hover mb-4 text-sm uppercase tracking-[0.3em] text-bt-red"
+              className="mb-4 text-sm uppercase tracking-[0.3em] text-bt-red"
             >
               {content.eyebrow}
             </p>

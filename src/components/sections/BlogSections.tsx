@@ -57,8 +57,7 @@ export function BlogHero() {
           initial={{ opacity: 0, y: 12 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.5, delay: 1.0 }}
-          data-text={content.eyebrow}
-          className="glitch-hover mb-4 text-sm uppercase tracking-[0.3em] text-bt-red"
+          className="mb-4 text-sm uppercase tracking-[0.3em] text-bt-red"
         >
           {content.eyebrow}
         </motion.p>

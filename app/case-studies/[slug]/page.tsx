@@ -186,8 +186,7 @@ export default async function CaseStudyDetailPage({
       <section className="bg-dark-grey py-24">
         <div className="mx-auto px-6 md:px-12 lg:px-20">
           <p
-            data-text="More Case Studies"
-            className="glitch-hover mb-8 text-xs uppercase tracking-[0.2em] text-bt-red"
+            className="mb-8 text-xs uppercase tracking-[0.2em] text-bt-red"
           >
             More Case Studies
           </p>

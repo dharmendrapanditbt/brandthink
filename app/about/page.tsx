@@ -23,8 +23,7 @@ export default function AboutPage() {
       <section className="bg-dark-grey pb-16 pt-40">
         <div className="mx-auto flex flex-col items-center border-b border-grey-1 px-6 pb-8 text-center md:px-12 lg:px-20">
           <p
-            data-text={aboutContent.eyebrow}
-            className="glitch-hover mb-4 text-sm uppercase tracking-[0.3em] text-bt-red"
+            className="mb-4 text-sm uppercase tracking-[0.3em] text-bt-red"
           >
             {aboutContent.eyebrow}
           </p>
@@ -46,8 +45,7 @@ export default function AboutPage() {
       <section className="bg-dark-grey pb-16">
         <div className="mx-auto flex flex-col items-center px-6 text-center md:px-12 lg:px-20">
           <p
-            data-text={content.eyebrow}
-            className="glitch-hover mb-4 text-sm uppercase tracking-[0.3em] text-bt-red"
+            className="mb-4 text-sm uppercase tracking-[0.3em] text-bt-red"
           >
             {content.eyebrow}
           </p>

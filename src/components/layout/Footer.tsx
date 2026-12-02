@@ -28,8 +28,7 @@ export default function Footer() {
         <div className="grid grid-cols-1 gap-12 sm:grid-cols-2 lg:grid-cols-[1.5fr_1fr_1fr_1fr]">
           <div>
             <h2
-              data-text={logo}
-              className="glitch-hover bebas mb-4 text-2xl uppercase text-bt-red sm:text-3xl"
+              className="bebas mb-4 text-2xl uppercase text-bt-red sm:text-3xl"
             >
               {logo}
             </h2>

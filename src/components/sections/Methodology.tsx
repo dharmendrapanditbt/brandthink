@@ -85,8 +85,7 @@ export default function Methodology() {
     <section ref={sectionRef} id="methodology" className="bg-dark-grey py-16">
       <div className="mx-auto px-6 md:px-12 lg:px-20">
         <p
-          data-text={content.eyebrow}
-          className="glitch-hover mb-4 text-center text-sm uppercase tracking-[0.3em] text-bt-red"
+          className="mb-4 text-center text-sm uppercase tracking-[0.3em] text-bt-red"
         >
           {content.eyebrow}
         </p>

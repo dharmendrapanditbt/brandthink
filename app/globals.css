@@ -406,40 +406,6 @@ button:hover .hover-flip-char {
   }
 }
 
-/* Hover glitch: apply to a simple flat-text element with a matching data-text attribute */
-.glitch-hover {
-  position: relative;
-}
-
-.glitch-hover::before,
-.glitch-hover::after {
-  content: attr(data-text);
-  position: absolute;
-  left: 0;
-  top: 0;
-  width: 100%;
-  height: 100%;
-  opacity: 0;
-  pointer-events: none;
-}
-
-.glitch-hover:hover::before,
-.glitch-hover:hover::after {
-  opacity: 1;
-}
-
-.glitch-hover:hover::before {
-  color: #2dd4ff;
-  mix-blend-mode: screen;
-  animation: glitch-clip 0.6s steps(2, jump-none) infinite;
-}
-
-.glitch-hover:hover::after {
-  color: #e8000e;
-  mix-blend-mode: screen;
-  animation: glitch-clip 0.5s steps(2, jump-none) infinite reverse;
-}
-
 @keyframes glitch-clip {
   0% {
     clip-path: inset(0 0 90% 0);
@@ -472,7 +438,7 @@ button:hover .hover-flip-char {
   }
 }
 
-/* Ambient glitch: like .glitch-hover but bursts on its own in a loop, no hover needed */
+/* Ambient glitch: bursts on its own in a loop; apply with a matching data-text attribute */
 .glitch-ambient {
   position: relative;
   display: inline-block;
@@ -642,8 +608,6 @@ button:hover .hover-flip-char {
 
 @media (prefers-reduced-motion: reduce) {
 
-  .glitch-hover:hover::before,
-  .glitch-hover:hover::after,
   .glitch-ambient::before,
   .glitch-ambient::after,
   .scanlines,

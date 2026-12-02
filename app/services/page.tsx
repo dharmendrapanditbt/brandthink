@@ -25,8 +25,7 @@ export default function ServicesPage() {
         <div className="mx-auto flex flex-col gap-8 px-6 md:px-12 lg:flex-row lg:items-end lg:justify-between lg:px-20">
           <div>
             <p
-              data-text={content.eyebrow}
-              className="glitch-hover mb-4 text-sm uppercase tracking-[0.3em] text-bt-red"
+              className="mb-4 text-sm uppercase tracking-[0.3em] text-bt-red"
             >
               {content.eyebrow}
             </p>

@@ -101,8 +101,7 @@ export default function AboutTimeline() {
         >
           <Reveal className="max-w-4xl">
             <p
-              data-text={content.eyebrow}
-              className="glitch-hover mb-4 text-sm uppercase tracking-[0.3em] text-bt-red"
+              className="mb-4 text-sm uppercase tracking-[0.3em] text-bt-red"
             >
               {content.eyebrow}
             </p>
