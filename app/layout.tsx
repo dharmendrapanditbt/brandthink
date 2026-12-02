@@ -91,7 +91,12 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         />
         <meta name="google-site-verification" content="nI0TddYUZly_iSURipKMF1KNsC6yNlQ9t-LjhVtrDho" />
       </head>
-      <body className={`${bebas.variable} ${dmSans.variable} ${jetbrainsMono.variable}`}>
+      {/* Browser extensions like Grammarly add attributes to <body> before
+          React loads; this stops that from showing as a hydration error. */}
+      <body
+        className={`${bebas.variable} ${dmSans.variable} ${jetbrainsMono.variable}`}
+        suppressHydrationWarning
+      >
         <MainSiteWrapper>{children}</MainSiteWrapper>
         {/* Google tag (gtag.js) — loaded once the page has finished loading so it stays off the critical path */}
         <Script strategy="lazyOnload" src="https://www.googletagmanager.com/gtag/js?id=G-3WDXP0WKFG" />
