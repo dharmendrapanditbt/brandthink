@@ -4,7 +4,7 @@
     "line1": "Specialized Expertise.",
     "highlight": "Connected For Growth."
   },
-  "intro": "Every capability is designed to work together\u2014bringing strategy, creativity, media, research, and technology into one integrated growth ecosystem that helps businesses build stronger brands, acquire customers, and scale with confidence.",
+  "intro": "Every capability is designed to work together—bringing strategy, creativity, media, research, and technology into one integrated growth ecosystem that helps businesses build stronger brands, acquire customers, and scale with confidence.",
   "cta": {
     "heading": {
       "line1": "Ready To Put These",
@@ -18,7 +18,10 @@
       "icon": "Cpu",
       "accent": "#A78BFA",
       "image": "/services/martech-ai.webp",
-      "description": "Connecting AI, automation, analytics, and intelligent workflows to build scalable marketing systems that make growth measurable, efficient, and future-ready.",
+      "seoTitle": "MarTech Agency in India | BrandThink",
+      "metaDescription": "BrandThink is a MarTech agency in India delivering marketing technology solutions that connect data, automate workflows and improve marketing performance.",
+      "description": "We combine marketing, technology and data to build smarter marketing ecosystems that automate workflows, connect platforms and drive measurable business growth.",
+      "intro": "Marketing today requires more than campaigns. It needs connected technology, actionable data and intelligent systems. As a MarTech agency in India, BrandThink helps businesses integrate the right tools, automate marketing processes and build technology-driven ecosystems that improve customer experiences, streamline operations and deliver measurable growth.",
       "items": [
         "Marketing Automation, CRM & ERP",
         "Building Custom AI Agents & Conversational AI",
@@ -27,20 +30,54 @@
       ],
       "subServices": [
         {
-          "title": "Marketing Automation, CRM & ERP",
-          "description": "We set up and connect marketing automation, CRM and ERP systems so leads, customers and sales data flow through one joined-up process. Routine follow-ups, nurturing and reporting run automatically, freeing your team to focus on growth."
+          "title": "Marketing Automation",
+          "description": "We build automated marketing workflows that help brands engage customers at the right time across their journey. From lead nurturing and follow-ups to campaign automation, BrandThink connects platforms and processes to reduce manual effort, improve response times and help marketing teams focus on higher-value activities."
         },
         {
-          "title": "Building Custom AI Agents & Conversational AI",
-          "description": "We design and build AI agents and conversational assistants around your business, from answering customer queries to qualifying leads and supporting your team. Each one is shaped around your products, tone and workflows so it feels like part of your brand."
+          "title": "Customer Data Platforms",
+          "description": "We help businesses bring customer information from multiple touchpoints into a unified data ecosystem. By organising, integrating and analysing customer data, BrandThink enables better audience segmentation, personalised communication and more informed marketing decisions, helping brands build consistent customer experiences across channels."
         },
         {
-          "title": "Social Listening & Attribution",
-          "description": "We track what people say about your brand, competitors and category, and connect your marketing activity to the results it drives. You get a clear view of what's working, where to invest and what your audience cares about."
+          "title": "CRM Solutions",
+          "description": "We implement and optimise CRM systems that help businesses manage leads, customer relationships and sales pipelines more effectively. BrandThink streamlines data management, automates follow-ups and connects marketing with sales processes, giving teams better visibility into customer interactions and opportunities."
         },
         {
-          "title": "AR/VR & AI Marketing Solutions",
-          "description": "We create augmented reality, virtual reality and AI-powered experiences that let customers try, explore and interact with your brand in new ways. These experiences make campaigns more memorable and give people a reason to engage and share."
+          "title": "Conversational AI",
+          "description": "We develop AI-powered conversational experiences that help brands interact with customers across digital touchpoints. From intelligent chatbots to automated customer support and lead qualification, BrandThink enables faster responses, personalised interactions and seamless customer journeys while reducing repetitive manual communication."
+        },
+        {
+          "title": "AI-Powered Marketing Solutions",
+          "description": "We integrate artificial intelligence into marketing workflows to improve planning, execution and decision-making. From intelligent content workflows and predictive insights to AI-powered customer engagement, BrandThink helps businesses use emerging technologies to improve efficiency, make smarter decisions and scale marketing operations."
+        },
+        {
+          "title": "Marketing Analytics & Attribution",
+          "description": "We help brands connect marketing activities with measurable business outcomes through integrated analytics and attribution systems. BrandThink brings campaign, audience and conversion data together to identify performance trends, understand customer journeys and measure the contribution of different marketing channels."
+        },
+        {
+          "title": "Custom Technology Development",
+          "description": "We design and develop technology solutions around specific business and marketing requirements. From custom dashboards and internal platforms to integrations and digital tools, BrandThink builds scalable systems that simplify operations, connect workflows and address challenges that off-the-shelf solutions may not solve."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "What does a MarTech agency in India do?",
+          "answer": "A MarTech agency helps businesses connect marketing, technology and data to improve their marketing operations. This includes integrating platforms, automating workflows, managing customer data and implementing analytics systems that support better marketing decisions and business growth."
+        },
+        {
+          "question": "What marketing technology solutions does BrandThink offer?",
+          "answer": "BrandThink offers marketing technology solutions across marketing automation, customer data platforms, CRM, conversational AI, AI-powered marketing, marketing analytics and attribution, and custom technology development. Each solution is designed around your existing systems, business requirements and marketing objectives."
+        },
+        {
+          "question": "Can BrandThink integrate our existing CRM and marketing platforms?",
+          "answer": "Yes. BrandThink helps businesses connect existing CRM systems, marketing platforms and analytics tools to create a unified technology ecosystem. This makes it easier to manage customer information, streamline workflows and gain better visibility into marketing activities."
+        },
+        {
+          "question": "How can marketing automation improve business operations?",
+          "answer": "Marketing automation helps businesses manage repetitive activities such as lead nurturing, customer follow-ups and campaign communication. By automating these workflows, teams can reduce manual effort, improve response times and manage customer interactions more efficiently."
+        },
+        {
+          "question": "How can AI-powered solutions support marketing activities?",
+          "answer": "AI can support marketing through intelligent content workflows, predictive insights, conversational chatbots, automated customer support and lead qualification. BrandThink helps businesses integrate these capabilities into their marketing operations to improve efficiency and customer engagement."
         }
       ]
     },
@@ -49,7 +86,10 @@
       "icon": "Palette",
       "accent": "#E8000E",
       "image": "/services/brand-solution.webp",
-      "description": "Creating distinctive brands through strategic positioning, compelling storytelling, and digital experiences that build recognition, trust, and long-term business value.",
+      "seoTitle": "Branding Agency in India | BrandThink",
+      "metaDescription": "BrandThink is a branding agency in India offering brand strategy, creative, digital and integrated marketing solutions to build distinctive brands.",
+      "description": "From defining brand identity to building market presence, BrandThink brings strategy, creativity and integrated marketing together to create brands that stand out, stay relevant and drive business growth.",
+      "intro": "A powerful brand is built through a combination of strategic clarity, creative thinking and consistent communication. As a branding agency in India, BrandThink brings together brand strategy, design, content and marketing expertise to shape distinctive brand identities, strengthen market positioning and create meaningful audience connections.",
       "items": [
         "Brand Strategy & Positioning",
         "Website & App Development",
@@ -61,27 +101,89 @@
       "subServices": [
         {
           "title": "Brand Strategy & Positioning",
-          "description": "We define what your brand stands for, who it serves and how it stands apart from competitors. That clarity guides your messaging, visual identity and every marketing decision that follows."
+          "description": "Every memorable brand begins with a clear point of view. Our brand strategy process defines the purpose, positioning, personality, values and competitive differentiation that shape how a business is perceived. From market understanding to audience insights, we build strategic foundations that give brands direction, consistency and a distinctive place in the market."
         },
         {
-          "title": "Website & App Development",
-          "description": "We design and build responsive websites and apps that reflect your brand and turn visitors into customers. From first wireframe to launch, every page is built for speed, usability and search visibility."
+          "title": "Brand Identity & Design",
+          "description": "A brand's identity is its visual signature. From logo systems and typography to colour palettes, graphic elements and design language, brand identity design translates brand strategy into a recognisable visual experience. Every element is designed to create consistency, improve recall and establish a distinct presence across digital, physical and marketing touchpoints."
         },
         {
-          "title": "Public Relations & ORM",
-          "description": "We shape how your brand is seen through media relations, thought leadership and online reputation management. We monitor conversations, reviews and search results so you can build trust and respond quickly when issues arise."
+          "title": "Rebranding & Brand Refresh",
+          "description": "Markets evolve, audiences change and brands need to move with them. Our rebranding services revisit brand positioning, identity, messaging and visual communication to create a more relevant market presence. From subtle identity refreshes to complete brand transformations, every change is rooted in business objectives and existing brand equity."
+        },
+        {
+          "title": "Creative Strategy & Campaigns",
+          "description": "Strong creative ideas make brands impossible to ignore. Our creative strategy combines consumer understanding, cultural insights and brand objectives to develop campaign concepts, communication platforms and compelling brand narratives. From the first big idea to multi-platform execution, we turn marketing challenges into creative opportunities."
+        },
+        {
+          "title": "Graphic Design & Visual Communication",
+          "description": "Good design does more than look appealing; it makes communication work harder. Our graphic design services cover digital creatives, advertising assets, marketing collaterals, presentations, packaging and brand communication materials. Each visual is built around the brand's identity, ensuring consistency, clarity and impact across every medium."
+        },
+        {
+          "title": "Copywriting & Content Development",
+          "description": "The right words give a brand its voice. From website copy and brand messaging to campaign scripts, social media content and advertising communication, our content development and copywriting services turn brand ideas into clear, engaging narratives that inform audiences, build connections and inspire action."
         },
         {
           "title": "Social Media Marketing",
-          "description": "We plan, create and manage social media content and campaigns that build community and keep your brand front of mind. Every post and campaign is tied to clear goals, from awareness to engagement and enquiries."
+          "description": "Social media is where brands build conversations, communities and cultural relevance. Our social media marketing services combine platform strategy, content planning, creative production, publishing and community management to establish a consistent brand presence and turn everyday interactions into meaningful audience relationships."
         },
         {
-          "title": "GEO & SEO",
-          "description": "We improve how your brand appears in search engines and in AI-powered answers, such as Google's AI Mode and AI assistants. Through technical fixes, useful content and authority building, we help the right audience find you."
+          "title": "Campaign Planning & Execution",
+          "description": "A successful campaign needs more than a good idea; it needs the right strategy, channels and execution. Our integrated marketing campaigns connect creative concepts, audience insights, content and media distribution to deliver cohesive brand experiences across platforms and drive measurable campaign outcomes."
         },
         {
-          "title": "Influencer Marketing",
-          "description": "We find and partner with creators whose audiences match your customers, and run campaigns that feel authentic to both. From creator selection to content and reporting, we manage the full process."
+          "title": "SEO (Search Engine Optimisation)",
+          "description": "Visibility begins with being found at the right moment. Our SEO services combine keyword research, technical optimisation, on-page improvements, content strategy and authority building to strengthen organic search rankings, attract relevant traffic and create sustainable search visibility for businesses."
+        },
+        {
+          "title": "AEO (Answer Engine Optimisation)",
+          "description": "Search is moving beyond links towards direct answers. Our Answer Engine Optimisation (AEO) strategies structure and optimise brand content to improve its visibility across answer-driven search experiences, featured snippets and AI-powered response platforms, helping brands become more accessible when audiences seek information."
+        },
+        {
+          "title": "GEO (Generative Engine Optimisation)",
+          "description": "As AI reshapes how people discover information, brands need to be present in generative search environments. Our Generative Engine Optimisation (GEO) strategies focus on content relevance, entity recognition, structured information and digital authority to strengthen brand representation across AI-powered discovery platforms."
+        },
+        {
+          "title": "Influencer & Creator Marketing",
+          "description": "Influence is built through people, not just platforms. Our influencer marketing solutions connect brands with relevant creators through talent discovery, campaign strategy, collaboration management and content amplification. Every partnership is designed around audience alignment, authentic storytelling and measurable brand impact."
+        },
+        {
+          "title": "Public Relations & Media Relations",
+          "description": "A strong reputation is built through the right stories reaching the right people. Our public relations services combine strategic storytelling, media outreach, press communication and publicity planning to strengthen brand credibility, increase visibility and build meaningful relationships with media and stakeholders."
+        },
+        {
+          "title": "Online Reputation Management",
+          "description": "Brand conversations happen everywhere, whether businesses are listening or not. Our online reputation management (ORM) services combine social listening, sentiment analysis, review monitoring, response management and reputation strategy to help businesses understand public perception, manage conversations and protect brand trust."
+        },
+        {
+          "title": "Website Design & Development",
+          "description": "A website is often the first meaningful interaction between a brand and its audience. Our website design and development solutions combine user experience, visual design, responsive development and functionality to create digital platforms that communicate brand value, improve navigation and support business objectives."
+        },
+        {
+          "title": "Video Production & Brand Films",
+          "description": "Stories become more powerful when audiences can see and experience them. Our video production capabilities cover brand films, product videos, promotional content, digital advertisements and social-first formats. From concept development and scripting to production and post-production, we create visual content that captures attention and communicates brand stories."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "What services does a branding agency in India offer?",
+          "answer": "A branding agency helps businesses build and strengthen their market presence through strategic and creative solutions. These may include brand strategy, positioning, visual identity, rebranding, content development, digital marketing, creative campaigns, public relations and reputation management."
+        },
+        {
+          "question": "How does BrandThink approach brand strategy and positioning?",
+          "answer": "BrandThink starts by understanding the business, its target audience, market landscape and competitive environment. We use these insights to define the brand's purpose, positioning, personality, values and differentiation, creating a clear foundation for its identity and communication."
+        },
+        {
+          "question": "Can BrandThink manage both brand development and digital marketing?",
+          "answer": "Yes. Our services bring brand strategy, creative development and digital marketing together. From designing brand identities and developing campaigns to managing social media, SEO, influencer collaborations and online reputation, we help businesses maintain a consistent presence across multiple touchpoints."
+        },
+        {
+          "question": "Does BrandThink offer rebranding services for established businesses?",
+          "answer": "Yes. We work with businesses looking to refresh or redefine their existing brand identity. Our rebranding services cover positioning, messaging, visual identity and brand communication, with the approach shaped by the business's objectives, changing audience expectations and existing brand equity."
+        },
+        {
+          "question": "How can a brand strategy agency help improve brand visibility online?",
+          "answer": "A brand strategy agency can help businesses build a stronger digital presence by aligning brand communication with audience behaviour and search trends. At BrandThink, this includes SEO, Answer Engine Optimisation (AEO), Generative Engine Optimisation (GEO), social media marketing, influencer collaborations and content development to improve discoverability and audience engagement."
         }
       ]
     },
@@ -90,7 +192,10 @@
       "icon": "Megaphone",
       "accent": "#F59E0B",
       "image": "/services/media-solutions.webp",
-      "description": "Accelerating business growth through performance-led media strategies, audience intelligence, and cross-channel distribution that maximize reach and measurable outcomes.",
+      "seoTitle": "Media Agency in India | BrandThink",
+      "metaDescription": "BrandThink is a media agency in India offering strategic media planning, media buying, performance marketing and integrated advertising solutions.",
+      "description": "Visibility is only valuable when it reaches the right audience. BrandThink combines media intelligence, strategic planning, advertising, performance marketing and data-led optimisation to maximise brand reach, improve media investments and drive measurable business outcomes.",
+      "intro": "Effective media is about more than securing visibility. It is about understanding audiences, identifying the right channels and making every media investment count. As a media agency in India, BrandThink combines research, strategic planning, media buying, performance marketing and campaign optimisation to connect brands with the right audiences and deliver measurable business impact.",
       "items": [
         "Media Planning & Buying",
         "Performance Marketing",
@@ -99,51 +204,98 @@
       ],
       "subServices": [
         {
-          "title": "Media Planning & Buying",
-          "description": "We plan where, when and how your brand should appear, then buy media across digital and traditional channels to reach the right audience efficiently. Every plan is built around your goals and budget."
+          "title": "Media Strategy & Planning",
+          "description": "Every successful media campaign starts with a clear understanding of its audience and objectives. Our media planning combines consumer insights, market intelligence, channel selection, budget allocation and campaign scheduling to build strategic media plans that maximise reach, relevance and efficiency."
         },
         {
-          "title": "Performance Marketing",
-          "description": "We run paid campaigns across search, social and display that are measured against real outcomes like leads and sales. Campaigns are tracked and optimised continuously so your budget goes to what works."
+          "title": "Audience Research & Media Insights",
+          "description": "Better media decisions begin with understanding audience behaviour. Our media research examines demographics, content consumption, media preferences, market trends and competitor activity to identify high-value audiences and uncover opportunities for effective media investments."
         },
         {
-          "title": "Marketplace Management (inc. Quick Commerce)",
-          "description": "We manage your brand's presence on online marketplaces and quick commerce platforms, from listings and content to advertising and visibility. The goal is simple: help customers find and choose your products where they already shop."
+          "title": "Media Buying & Negotiation",
+          "description": "Strategic placements make advertising investments work harder. Our media buying covers inventory identification, rate negotiation, placement planning and campaign execution across relevant advertising channels, ensuring media investments are aligned with audience reach and campaign objectives."
         },
         {
-          "title": "Print, OOH & Mainline Ads",
-          "description": "We plan and run print, outdoor (OOH) and mainline advertising that builds broad awareness and trust. Offline campaigns are planned alongside digital so every channel tells the same story."
+          "title": "Television Advertising",
+          "description": "Build large-scale brand awareness through impactful audio-visual communication. Our TV advertising services include channel selection, audience profiling, spot planning, scheduling and media negotiations to maximise campaign reach and frequency."
+        },
+        {
+          "title": "Radio Advertising",
+          "description": "Connect with audiences through sound, repetition and regional relevance. Our radio advertising solutions cover station selection, audience analysis, spot scheduling and campaign planning to strengthen brand recall across local and national markets."
+        },
+        {
+          "title": "Print Media Advertising",
+          "description": "Reach targeted readership through trusted publications. Our print media planning covers newspaper and magazine selection, publication analysis, advertisement formats, placement strategy and scheduling to ensure brand communication reaches relevant audiences."
+        },
+        {
+          "title": "Out-of-Home Advertising (OOH)",
+          "description": "Take brand communication beyond screens through billboards, transit media, airport advertising, mall branding and other physical placements. Our OOH advertising combines location intelligence, audience movement and visibility analysis to maximise real-world brand exposure."
+        },
+        {
+          "title": "Digital Out-of-Home Advertising (DOOH)",
+          "description": "Make outdoor advertising more dynamic through digital screens and intelligent placements. Our DOOH advertising includes LED displays, digital billboards, screen networks and programmatic outdoor placements to deliver engaging brand communication in high-visibility environments."
+        },
+        {
+          "title": "Cinema Advertising",
+          "description": "Reach audiences in an immersive, high-attention environment. Our cinema advertising solutions include screen advertisements, theatre branding and on-ground placements, helping brands connect with moviegoers through contextual and memorable experiences."
+        },
+        {
+          "title": "Transit & Airport Media",
+          "description": "Reach audiences while they travel through high-footfall environments. Our transit advertising covers airports, metro networks, buses, railway stations and other transport touchpoints to build visibility across key movement corridors."
+        },
+        {
+          "title": "Digital Media Planning & Buying",
+          "description": "Digital advertising requires precision across platforms, formats and audiences. Our digital media planning combines platform selection, audience targeting, budget distribution and campaign execution to improve visibility, engagement and advertising efficiency."
+        },
+        {
+          "title": "Display & Video Advertising",
+          "description": "Build awareness and consideration through visually engaging digital placements. Our display and video advertising solutions include banner ads, video campaigns, audience targeting and contextual placements across relevant websites, apps and digital networks."
+        },
+        {
+          "title": "Programmatic Advertising",
+          "description": "Automated media buying brings speed, precision and flexibility to digital campaigns. Our programmatic advertising uses audience data, automated bidding and real-time optimisation to identify relevant inventory, improve targeting accuracy and make media investments more efficient."
+        },
+        {
+          "title": "E-commerce Performance Marketing",
+          "description": "Drive online sales through data-led advertising strategies. Our e-commerce marketing focuses on product campaigns, catalogue advertising, shopping ads, retargeting and conversion optimisation to improve sales and revenue efficiency."
+        },
+        {
+          "title": "App Marketing & User Acquisition",
+          "description": "Grow mobile applications through targeted acquisition and engagement campaigns. Our app marketing solutions cover app install campaigns, user acquisition, in-app conversion tracking and re-engagement to attract relevant users and improve app growth."
+        },
+        {
+          "title": "Conversion Rate Optimisation (CRO)",
+          "description": "More traffic only matters when it translates into action. Our conversion rate optimisation combines landing page analysis, user behaviour insights, creative testing and funnel improvements to reduce drop-offs and increase conversions."
+        },
+        {
+          "title": "Media Analytics & Reporting",
+          "description": "Every media investment should offer clear visibility into its outcomes. Our media analytics and reporting track campaign delivery, reach, impressions, frequency, engagement and other relevant performance indicators to evaluate effectiveness and identify optimisation opportunities."
+        },
+        {
+          "title": "Marketing Attribution",
+          "description": "Understand which channels and interactions contribute to conversions. Our marketing attribution solutions analyse customer journeys and campaign touchpoints to assess channel contribution, understand conversion paths and support more informed media investment decisions."
         }
-      ]
-    },
-    {
-      "title": "Research Solutions",
-      "icon": "Microscope",
-      "accent": "#14B8A6",
-      "image": "/services/research-solutions.webp",
-      "description": "Uncovering customer, market, and competitive insights that empower better decisions, reduce uncertainty, and shape smarter growth strategies.",
-      "items": [
-        "Qualitative & Quantitative Research",
-        "Consumer Insights",
-        "Brand & Market Research",
-        "Competitor Analysis"
       ],
-      "subServices": [
+      "faqs": [
         {
-          "title": "Qualitative & Quantitative Research",
-          "description": "We combine in-depth conversations and open-ended feedback with surveys and data at scale. Qualitative work explains why people behave as they do, and quantitative work shows how many, giving you insight you can act on with confidence."
+          "question": "How do I decide between traditional and digital advertising for my business?",
+          "answer": "The choice depends on your target audience, campaign objectives, geographical reach and budget. Traditional media such as television, radio, print and outdoor can help build broad visibility, while digital advertising offers more precise targeting and flexibility. A combination of both can help businesses reach audiences across different touchpoints."
         },
         {
-          "title": "Consumer Insights",
-          "description": "We uncover what your customers need, value and expect, and what drives their decisions. These insights shape sharper positioning, better products and messaging that resonates."
+          "question": "Does BrandThink handle both traditional and digital media buying?",
+          "answer": "Yes. BrandThink works across traditional media channels, including television, radio, print, cinema, outdoor and transit advertising, as well as digital platforms. This allows businesses to plan campaigns across multiple media formats under a coordinated strategy."
         },
         {
-          "title": "Brand & Market Research",
-          "description": "We assess how your brand is perceived and how your market is changing, from awareness and reputation to category trends and opportunities. It gives your strategy a base of facts instead of assumptions."
+          "question": "How should businesses allocate their advertising budget across different media channels?",
+          "answer": "A media planning agency considers campaign objectives, audience media consumption, channel costs and expected outcomes before recommending a budget allocation. Rather than distributing budgets equally, businesses should prioritise channels based on their role in the campaign and review performance regularly to identify where investments can be optimised."
         },
         {
-          "title": "Competitor Analysis",
-          "description": "We study how competing brands position themselves, communicate and reach customers. You see where they are strong, where they leave gaps and where your brand can stand apart."
+          "question": "What is programmatic advertising, and when should a business consider it?",
+          "answer": "Programmatic advertising uses automated technology to buy and place digital ads based on audience data, bidding parameters and available inventory. It can be useful for businesses looking to reach specific audience segments, manage campaigns across multiple platforms and optimise placements using real-time performance insights."
+        },
+        {
+          "question": "Can a media campaign target audiences in specific cities or regions?",
+          "answer": "Yes. Media campaigns can be planned around specific geographical markets depending on the advertising channel. Digital platforms allow location-based targeting, while traditional media options such as regional television, local newspapers, radio, outdoor and transit placements help businesses reach audiences in selected cities, regions or markets."
         }
       ]
     },
@@ -152,7 +304,10 @@
       "icon": "Camera",
       "accent": "#EC4899",
       "image": "/services/production-visuals.webp",
-      "description": "Producing high-quality visual content that showcases products, tells compelling brand stories, and creates meaningful engagement across every platform.",
+      "seoTitle": "Video Production Company in India | BrandThink",
+      "metaDescription": "BrandThink is a video production company in India offering creative production, brand films, photography, animation and visual storytelling solutions.",
+      "description": "From the first creative concept to the final frame, BrandThink transforms ideas into compelling visual experiences through video production, photography, animation and creative execution that bring brands and stories to life.",
+      "intro": "Great visuals do more than capture attention. They communicate ideas, evoke emotions and make brands memorable. As a video production company in India, BrandThink combines production expertise and visual storytelling to develop engaging content across formats, platforms and audiences, helping businesses bring their ideas to life through impactful visual experiences.",
       "items": [
         "Product Photography & Videography",
         "Brand Films & Corporate Videos",
@@ -161,20 +316,102 @@
       ],
       "subServices": [
         {
-          "title": "Product Photography & Videography",
-          "description": "We shoot product photos and videos that show your products clearly and attractively, ready for e-commerce listings, websites, ads and catalogues. Every shot is planned around how and where it will be used."
+          "title": "Video Production",
+          "description": "From concept development to the final edit, compelling video content requires a seamless blend of creativity and execution. Our video production services cover filming, editing and post-production to create engaging visual content that communicates brand stories and marketing objectives."
         },
         {
-          "title": "Brand Films & Corporate Videos",
-          "description": "We produce brand films and corporate videos that tell your story, explain what you do and build trust with customers, partners and employees. From concept and script to shoot and edit, we handle the full production."
+          "title": "Brand Films",
+          "description": "Every brand has a story worth telling. Our brand film production combines storytelling, cinematic visuals and professional production to capture a brand's identity, values and vision through films that build emotional connections and strengthen brand perception."
         },
         {
-          "title": "Social Media Content Production",
-          "description": "We create photo and video content made for social platforms, shaped for each format and consistent with your brand, so your channels have a steady flow of on-brand posts."
+          "title": "Corporate Films",
+          "description": "Communicate business capabilities, milestones, culture and vision through professionally produced films. Our corporate video production transforms complex business narratives into engaging visual stories for stakeholders, employees, partners and customers across digital and corporate platforms."
         },
         {
-          "title": "Commercial Campaign Shoots",
-          "description": "We plan and run commercial shoots for advertising campaigns, from concept and casting to production and post-production. The result is campaign visuals that work across digital, print and outdoor media."
+          "title": "Advertising Films & TV Commercials",
+          "description": "Powerful advertising begins with an idea that stays with the audience. Our advertising film production creates commercials through professional filming, production and post-production, bringing campaign concepts to life and communicating brand propositions effectively."
+        },
+        {
+          "title": "Product Videos",
+          "description": "Showcasing a product requires more than listing its features. Our product video production combines creative demonstrations, detailed visuals, product storytelling and engaging formats to highlight functionality, benefits and differentiators while helping audiences make informed purchase decisions."
+        },
+        {
+          "title": "Social Media Video Production",
+          "description": "Digital audiences consume content differently across platforms. Our social media video production creates platform-specific reels, shorts, vertical videos and engaging visual formats designed to capture attention, communicate quickly and encourage audience interaction."
+        },
+        {
+          "title": "Promotional & Explainer Videos",
+          "description": "Complex ideas become easier to understand when presented visually. Our explainer video production combines animation, motion graphics and storytelling to simplify products, services, processes and business propositions into clear, engaging visual communication."
+        },
+        {
+          "title": "Photography & Photoshoots",
+          "description": "Strong imagery gives brands a distinctive visual language. Our commercial photography services cover product, lifestyle, fashion, food, corporate and campaign photography, creating high-quality visual assets for advertising, websites, social media and marketing communication."
+        },
+        {
+          "title": "Product & E-commerce Photography",
+          "description": "Online shoppers rely heavily on visuals when evaluating products. Our e-commerce photography covers product photography, fashion and lifestyle shoots, and food and beverage photography. Through detailed compositions, professional lighting and creative styling, we create compelling product imagery that enhances catalogue presentation, strengthens brand appeal and improves the online shopping experience."
+        },
+        {
+          "title": "Animation & Motion Graphics",
+          "description": "Movement adds another dimension to visual communication. Our animation and motion graphics services cover animated explainers, brand animations, kinetic typography, promotional visuals and digital content that simplify information and make brand communication more engaging."
+        },
+        {
+          "title": "2D & 3D Animation",
+          "description": "Bring concepts, products and environments to life through animation. Our 2D and 3D animation capabilities include character animation, product visualisation, animated storytelling and immersive visual sequences for advertising, presentations and digital experiences."
+        },
+        {
+          "title": "3D Product Visualisation & Rendering",
+          "description": "Showcase products with precision, detail and creative flexibility. Our 3D product visualisation creates realistic digital representations, product renders and animated demonstrations that help brands present product features, explore concepts and develop marketing assets."
+        },
+        {
+          "title": "CGI & Visual Effects (VFX)",
+          "description": "Create visuals that extend beyond the limitations of conventional production. Our CGI and VFX production combines computer-generated imagery, compositing and digital effects to create distinctive advertising visuals, cinematic sequences and imaginative brand experiences."
+        },
+        {
+          "title": "Post-Production & Video Editing",
+          "description": "The final impact of a production is shaped in the edit. Our video editing and post-production services include editing, colour grading, sound design, visual effects, transitions and finishing to deliver polished content that meets platform and campaign requirements."
+        },
+        {
+          "title": "Live Production & Event Coverage",
+          "description": "Capture experiences as they happen through professionally managed live production. Our live video production includes multi-camera setups, event filming, live streaming and real-time content capture for conferences, launches, performances and brand events."
+        },
+        {
+          "title": "Podcast & Audio-Visual Production",
+          "description": "Audio-led storytelling creates opportunities for deeper audience engagement. Our podcast production covers recording, filming, editing, sound design and post-production to create professional audio and video podcast content for brands and creators."
+        },
+        {
+          "title": "UGC & Creator-Led Content Production",
+          "description": "Authentic, creator-led storytelling brings brands closer to their audiences. Our UGC production combines creator collaborations, content execution and video production to develop relatable product demonstrations, testimonials, reviews and social-first brand content."
+        },
+        {
+          "title": "Advertising & Campaign Creatives",
+          "description": "Campaign ideas need visual assets that work across every advertising touchpoint. Our creative production covers campaign key visuals, digital advertisements, banners, promotional assets and platform-specific adaptations to maintain consistency across marketing channels."
+        },
+        {
+          "title": "Packaging & Print Production",
+          "description": "Brand experiences extend beyond digital screens. Our packaging and print production covers packaging design execution, brochures, catalogues, marketing collaterals, merchandise and other physical brand assets, ensuring consistency between visual identity and real-world applications."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "What types of video and photography projects does BrandThink undertake?",
+          "answer": "As a video production company in India, BrandThink works across a wide range of visual formats, including brand films, corporate videos, TV commercials, product videos, social media content, e-commerce photography, food and lifestyle shoots, event coverage and podcasts. Projects are planned around the brand's communication needs and intended platforms."
+        },
+        {
+          "question": "Can BrandThink create 2D, 3D animation and CGI-based visuals?",
+          "answer": "Yes. BrandThink offers 2D and 3D animation, motion graphics, product visualisation, CGI and visual effects. These formats are particularly useful for product demonstrations, animated explainers, conceptual advertising and visual storytelling that requires more than conventional filming."
+        },
+        {
+          "question": "Can product photography be customised for e-commerce platforms and catalogues?",
+          "answer": "Yes. Product photography can be tailored to different requirements, including e-commerce listings, digital catalogues, advertising campaigns and social media. This includes product-focused compositions, lifestyle imagery, creative styling, lighting and image formats suited to the intended use."
+        },
+        {
+          "question": "Does BrandThink offer video editing and post-production as standalone services?",
+          "answer": "Yes. Businesses can approach BrandThink for video editing and post-production requirements, including colour grading, sound design, motion graphics, visual effects, transitions and final-format adaptations. These services can also complement an existing production or footage supplied by the client."
+        },
+        {
+          "question": "Can BrandThink develop creator-led content and advertising creatives for campaigns?",
+          "answer": "Yes. As a creative production agency, BrandThink develops UGC, creator-led videos, product demonstrations, testimonials, campaign key visuals, digital advertisements and platform-specific creative assets. These productions are shaped around campaign objectives, brand communication and the formats required across marketing channels."
         }
       ]
     }

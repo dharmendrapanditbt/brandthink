@@ -8,12 +8,12 @@ import content from "@/content/capabilities.json";
 export const metadata: Metadata = {
   title: "Services",
   description:
-    "MarTech, Brand, Media, Research, and Production — the five connected capabilities BrandThink uses to build growth infrastructure.",
+    "MarTech, Brand, Media, and Production — the four connected capabilities BrandThink uses to build growth infrastructure.",
   alternates: { canonical: "/services" },
   openGraph: {
     title: "Services | BrandThink",
     description:
-      "MarTech, Brand, Media, Research, and Production — the five connected capabilities BrandThink uses to build growth infrastructure.",
+      "MarTech, Brand, Media, and Production — the four connected capabilities BrandThink uses to build growth infrastructure.",
     url: "/services",
   },
 };

@@ -5,6 +5,8 @@ import ServiceAccordion from "@/components/sections/ServiceAccordion";
 import capabilities from "@/content/capabilities.json";
 import { serviceSlug } from "@/lib/services";
 
+const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? "https://thebrandthink.com";
+
 export function generateStaticParams() {
   return capabilities.items.map((item) => ({ slug: serviceSlug(item.title) }));
 }
@@ -21,12 +23,14 @@ export async function generateMetadata({
     return { title: "Service Not Found" };
   }
 
-  const title = service.title;
-  const description = service.description;
+  // The SEO title already ends in "| BrandThink", so skip the layout's
+  // "%s | BrandThink" template.
+  const title = service.seoTitle;
+  const description = service.metaDescription;
   const url = `/services/${slug}`;
 
   return {
-    title,
+    title: { absolute: title },
     description,
     alternates: { canonical: url },
     openGraph: {
@@ -57,8 +61,37 @@ export default async function ServiceDetailPage({
     notFound();
   }
 
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Service",
+        name: service.title,
+        serviceType: service.title,
+        description: service.metaDescription,
+        url: `${SITE_URL}/services/${slug}/`,
+        image: `${SITE_URL}${service.image}`,
+        areaServed: { "@type": "Country", name: "India" },
+        provider: { "@type": "ProfessionalService", name: "BrandThink", url: SITE_URL },
+      },
+      {
+        "@type": "FAQPage",
+        mainEntity: service.faqs.map((faq) => ({
+          "@type": "Question",
+          name: faq.question,
+          acceptedAnswer: { "@type": "Answer", text: faq.answer },
+        })),
+      },
+    ],
+  };
+
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+      />
+
       <section className="service-page bg-dark-grey px-6 pt-40 pb-16 md:px-12 lg:px-20">
         <div className="mx-auto max-w-4xl">
           <p className="mb-4 text-xs uppercase tracking-[0.2em] text-bt-red">
@@ -70,7 +103,7 @@ export default async function ServiceDetailPage({
           </h1>
 
           <p className="max-w-2xl text-lg leading-relaxed text-light-grey">
-            {service.description}
+            {service.intro}
           </p>
         </div>
       </section>
@@ -98,10 +131,32 @@ export default async function ServiceDetailPage({
           </p>
 
           <h2 className="bebas mb-6 text-4xl uppercase text-white sm:text-5xl">
-            What&apos;s Included
+            Sub-Services
           </h2>
 
           <ServiceAccordion items={service.subServices} />
+        </div>
+      </section>
+
+      <section className="bg-dark-grey px-6 py-24 md:px-12 lg:px-20">
+        <div className="mx-auto max-w-4xl">
+          <p
+            className="glitch-hover mb-4 text-xs uppercase tracking-[0.2em] text-bt-red"
+            data-text="FAQs"
+          >
+            FAQs
+          </p>
+
+          <h2 className="bebas mb-6 text-4xl uppercase text-white sm:text-5xl">
+            Frequently Asked Questions
+          </h2>
+
+          <ServiceAccordion
+            items={service.faqs.map((faq) => ({
+              title: faq.question,
+              description: faq.answer,
+            }))}
+          />
         </div>
       </section>
 

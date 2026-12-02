@@ -1,6 +1,8 @@
 import type { MetadataRoute } from "next";
 import caseStudies from "@/content/caseStudies.json";
 import blogData from "@/content/blog.json";
+import capabilities from "@/content/capabilities.json";
+import { serviceSlug } from "@/lib/services";
 
 export const dynamic = "force-static";
 
@@ -26,6 +28,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: path === "" ? 1 : 0.8,
   }));
 
+  const serviceRoutes = capabilities.items.map((item) => ({
+    url: `${SITE_URL}/services/${serviceSlug(item.title)}/`,
+    lastModified: new Date(),
+    changeFrequency: "monthly" as const,
+    priority: 0.8,
+  }));
+
   const caseStudyRoutes = caseStudies.map((study) => ({
     url: `${SITE_URL}/case-studies/${study.slug}/`,
     lastModified: new Date(),
@@ -40,5 +49,5 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.7,
   }));
 
-  return [...staticRoutes, ...caseStudyRoutes, ...blogRoutes];
+  return [...staticRoutes, ...serviceRoutes, ...caseStudyRoutes, ...blogRoutes];
 }

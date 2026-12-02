@@ -6,7 +6,7 @@
 ## Pages
 
 - [Home](https://thebrandthink.com/): Overview of BrandThink's growth systems for modern brands
-- [Services](https://thebrandthink.com/services/): MarTech Solutions, Brand Solutions, Media Solutions, Research Solutions, Product Photography & Videography
+- [Services](https://thebrandthink.com/services/): MarTech Solutions, Brand Solutions, Media Solutions, Product Photography & Videography
 - [Case Studies](https://thebrandthink.com/case-studies/): Real client work — BJP, Britannia, Fixderma and more
 - [Technology](https://thebrandthink.com/technology/): Tech stack and MarTech capabilities
 - [About](https://thebrandthink.com/about/): Company story, team, and values
