@@ -68,11 +68,16 @@ const organizationJsonLd = {
   "@context": "https://schema.org",
   "@type": "ProfessionalService",
   name: "BrandThink",
+  // Other names people search for, so Google treats them as this company.
+  alternateName: ["The BrandThink", "thebrandthink"],
   url: SITE_URL,
   logo: `${SITE_URL}/icon.png`,
   image: `${SITE_URL}/og-image.jpg`,
   description: SITE_DESCRIPTION,
   email: siteInfo.email,
+  telephone: siteInfo.phone,
+  // The company's own social profiles.
+  sameAs: siteInfo.socials.map((social) => social.href),
   address: {
     "@type": "PostalAddress",
     addressLocality: siteInfo.addressLocality,

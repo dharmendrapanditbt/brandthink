@@ -11,9 +11,25 @@ export const metadata: Metadata = {
   alternates: { canonical: "/" },
 };
 
+const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? "https://thebrandthink.com";
+
+// Asks Google to label search results "BrandThink" instead of the domain.
+// Google reads this from the homepage only.
+const websiteJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  name: "BrandThink",
+  alternateName: ["The BrandThink", "thebrandthink"],
+  url: `${SITE_URL}/`,
+};
+
 export default function Home() {
   return (
     <main>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteJsonLd) }}
+      />
       <HeroSection />
       <Clients />
       {/* <ShowReel /> */}
