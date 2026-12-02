@@ -123,10 +123,7 @@ export default async function ServiceDetailPage({
 
       <section className="bg-off-grey px-6 py-24 md:px-12 lg:px-20">
         <div className="mx-auto max-w-4xl">
-          <p
-            className="glitch-hover mb-4 text-xs uppercase tracking-[0.2em] text-bt-red"
-            data-text="What We Do"
-          >
+          <p className="mb-4 text-xs uppercase tracking-[0.2em] text-bt-red">
             What We Do
           </p>
 
@@ -140,10 +137,7 @@ export default async function ServiceDetailPage({
 
       <section className="bg-dark-grey px-6 py-24 md:px-12 lg:px-20">
         <div className="mx-auto max-w-4xl">
-          <p
-            className="glitch-hover mb-4 text-xs uppercase tracking-[0.2em] text-bt-red"
-            data-text="FAQs"
-          >
+          <p className="mb-4 text-xs uppercase tracking-[0.2em] text-bt-red">
             FAQs
           </p>
 

@@ -8,22 +8,26 @@
     {
       "number": "01",
       "title": "MARTECH & AI",
-      "image": "/ourservices/Martech_Ai.gif"
+      "image": "/ourservices/Martech_Ai.gif",
+      "href": "/services/martech-solutions"
     },
     {
       "number": "02",
       "title": "BRAND SOLUTIONS",
-      "image": "/ourservices/Brand_Solution.gif"
+      "image": "/ourservices/Brand_Solution.gif",
+      "href": "/services/brand-solutions"
     },
     {
       "number": "03",
       "title": "MEDIA SOLUTIONS",
-      "image": "/ourservices/Media_Solutions.gif"
+      "image": "/ourservices/Media_Solutions.gif",
+      "href": "/services/media-solutions"
     },
     {
       "number": "04",
       "title": "PRODUCTION & VISUALS",
-      "image": "/ourservices/Production_Visual.gif"
+      "image": "/ourservices/Production_Visual.gif",
+      "href": "/services/product-photography-videography"
     }
   ]
 }

@@ -196,7 +196,14 @@ export default function Problem() {
                   </div>
 
                   <h3 className="text-lg font-semibold text-white">
-                    {item.title}
+                    {/* The link's ::after stretches over the whole card, so
+                        clicking anywhere on the card opens the service page. */}
+                    <Link
+                      href={item.href}
+                      className="after:absolute after:inset-0"
+                    >
+                      {item.title}
+                    </Link>
                   </h3>
                 </div>
               </div>
