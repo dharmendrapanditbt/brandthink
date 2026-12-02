@@ -41,6 +41,7 @@ const nextConfig: NextConfig = {
       { source: "/home/", destination: "/", permanent: true },
       { source: "/blogs/", destination: "/blog/", permanent: true },
       { source: "/our-portfolio/", destination: "/case-studies/", permanent: true },
+      { source: "/project_cat/our-projects/", destination: "/case-studies/", permanent: true },
     ];
   },
 };
