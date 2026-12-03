@@ -6,526 +6,572 @@
   },
   "intro": "The marketing landscape keeps moving. Here, we explore the thinking, technology and changing behaviours that are rewriting the rules of modern marketing.",
   "featured": {
-    "category": "Technology",
-    "categoryColor": "#2dd4ff",
-    "readTime": "8 min read",
-    "title": "Google AI Mode Changes the SEO Game: What Should Brands Optimise for Next?",
-    "metaTitle": "Google AI Mode Changes the SEO Game: What Should Brands Optimise for Next?",
-    "metaDescription": "Google Search is changing, and brands need to rethink how they approach SEO. Ranking on the first page is still valuable, but is it enough when Google can answer a user's question directly?",
-    "excerpt": "Google Search is changing, and brands need to rethink how they approach SEO. Ranking on the first page is still valuable, but is it enough when Google can answer a user's question directly?",
-    "date": "18 Nov 2026",
-    "slug": "google-ai-mode-seo-what-should-brands-optimise-for-next",
-    "image": "/images/blog15_1.webp",
+    "category": "Performance",
+    "categoryColor": "#E8000E",
+    "readTime": "9 min read",
+    "title": "The Next Performance Marketing Metric Isn’t ROAS - It’s Incrementality!",
+    "metaTitle": "Incrementality vs ROAS: The Next Performance Marketing Metric",
+    "metaDescription": "ROAS shows what your ads get credit for, not what they actually cause. Learn how incrementality testing and incremental ROAS measure real business growth.",
+    "excerpt": "ROAS shows what your ads get credit for, not what they actually cause. Learn how incrementality testing and incremental ROAS measure real business growth.",
+    "date": "3 Dec 2026",
+    "slug": "incrementality-vs-roas-performance-marketing",
+    "image": "/images/blog16_1.webp",
     "sections": [
       {
         "type": "paragraph",
-        "text": "Google Search is changing, and brands need to rethink how they approach SEO. With AI Mode becoming a bigger part of the search experience, users can now ask detailed questions, compare different options and get AI-generated answers without opening multiple websites. This shift makes Google AI Mode SEO an important topic for businesses that want to maintain their search visibility. Ranking on the first page is still valuable, but is it enough when Google can answer a user's question directly?"
+        "text": "For years, marketers have used Return on Ad Spend (ROAS) to decide whether their advertising campaigns are working. A campaign generates sales, the platform reports conversions, and the marketing team considers it successful. But is every reported conversion actually coming from the advertisement? Not necessarily. This is where incrementality marketing comes into the picture. It helps businesses understand whether their campaigns are generating additional sales or simply taking credit for purchases that would have happened anyway."
       },
       {
         "type": "paragraph",
-        "text": "The way people search is changing. Instead of typing short keywords like \"best digital marketing agency\", users may ask, \"Which digital marketing agency offers SEO and GEO services, what should I look for before hiring one, and how can I measure results?\""
+        "text": "As privacy changes, signal loss and platform-based reporting continue to affect digital advertising, marketers need a better way to measure campaign performance. ROAS still has a place in reporting, but it cannot explain the complete impact of advertising."
       },
       {
         "type": "paragraph",
-        "text": "Google AI Mode can explore different parts of such questions and generate a response with links to supporting websites."
-      },
-      {
-        "type": "paragraph",
-        "text": "For brands, this means content needs to do more than include keywords. It needs to answer questions, provide useful information and give people a reason to trust the source."
-      },
-      {
-        "type": "paragraph",
-        "text": "Let's understand what this means for SEO and what brands should focus on next."
+        "text": "The bigger question is simple: Would your business have generated those conversions even without running the campaign?"
       },
       {
         "type": "heading",
-        "text": "1. What Is Google AI Mode and Why Does It Matter for SEO?"
+        "text": "1. Why ROAS Is No Longer Enough to Measure Campaign Success"
       },
       {
         "type": "paragraph",
-        "text": "Google AI Mode is an AI-powered search experience that helps users explore complex questions through conversational answers."
+        "text": "ROAS measures the revenue generated against advertising spend."
       },
       {
         "type": "paragraph",
-        "text": "Unlike traditional search, where users receive a list of website links, AI Mode can generate a detailed response with supporting links to relevant websites."
+        "text": "For example, if you spend ₹50,000 on Google Ads and generate ₹2,00,000 in reported revenue, your ROAS is 4x."
       },
       {
         "type": "paragraph",
-        "text": "For example, someone looking for a digital marketing agency might ask:"
+        "text": "That looks like a good result. But there is another side to the calculation."
+      },
+      {
+        "type": "paragraph",
+        "text": "What if some customers had already planned to purchase your product? What if they searched for your brand directly and clicked an advertisement only because it appeared at the top of Google?"
+      },
+      {
+        "type": "paragraph",
+        "text": "The advertising platform might still receive conversion credit."
+      },
+      {
+        "type": "paragraph",
+        "text": "This creates three common measurement problems:"
       },
       {
         "type": "list",
         "items": [
-          "Which SEO services should a growing business consider?",
-          "What is the difference between SEO and GEO?",
-          "How can a brand improve its visibility on AI platforms?",
-          "How long does SEO usually take to show results?"
+          "Branded search conversions: Customers who already know your brand may click paid advertisements before purchasing.",
+          "Retargeting conversions: Someone who was already interested in buying might see a reminder advertisement and complete the purchase.",
+          "Organic demand: Customers may discover your business through organic search, social media or referrals before converting through a paid channel."
         ]
       },
       {
         "type": "paragraph",
-        "text": "Instead of treating these as completely separate searches, AI Mode can explore different parts of the same topic."
+        "text": "ROAS tells you what the platform attributes to advertising. It does not automatically tell you what advertising actually caused."
       },
       {
         "type": "paragraph",
-        "text": "This changes how brands should approach content."
-      },
-      {
-        "type": "paragraph",
-        "text": "A website should not only target one primary keyword. It should also cover related questions, comparisons and supporting information that users may need before making a decision."
-      },
-      {
-        "type": "paragraph",
-        "text": "Businesses looking to improve their search presence can also explore BrandThink's digital marketing and brand solutions to understand how different digital services support online visibility."
+        "text": "If you want to understand this problem in more detail, read our related article on [why your ROAS looks great but your business isn't growing](/blog/roas-looks-great-why-isnt-business-growing/)."
       },
       {
         "type": "heading",
-        "text": "2. Understand Query Fan-Out and How It Changes Content Strategy"
+        "text": "2. What Is Incrementality Marketing?"
       },
       {
         "type": "paragraph",
-        "text": "Query fan-out is one of the most interesting parts of Google's AI search experience."
+        "text": "Incrementality marketing measures the additional results generated by a marketing activity that would not have happened without that activity."
       },
       {
         "type": "paragraph",
-        "text": "In simple terms, Google breaks a user's main question into multiple related searches. It then explores different subtopics and sources to build a more complete answer."
+        "text": "In simple terms, it answers one question:"
       },
       {
         "type": "paragraph",
-        "text": "For example, consider the search query:"
+        "text": "**How many additional customers, sales or enquiries did your campaign actually generate?**"
       },
       {
         "type": "paragraph",
-        "text": "\"How can a business improve its website's AI visibility?\""
-      },
-      {
-        "type": "paragraph",
-        "text": "Google may explore related questions such as:"
+        "text": "For example, imagine an e-commerce business runs a retargeting campaign."
       },
       {
         "type": "list",
         "items": [
-          "What is Generative Engine Optimization?",
-          "How does Answer Engine Optimization work?",
-          "How do AI platforms discover website content?",
-          "Does structured data help search engines understand a brand?",
-          "How can businesses monitor AI search visibility?"
+          "The campaign reaches 10,000 potential customers.",
+          "The platform reports 500 conversions.",
+          "A controlled experiment estimates that 350 customers would have purchased without seeing the advertisement.",
+          "Only 150 purchases represent additional conversions."
         ]
       },
       {
         "type": "paragraph",
-        "text": "These supporting searches help Google understand the topic from different angles."
+        "text": "In this example, the campaign generated 500 attributed conversions, but its incremental contribution was 150 conversions."
       },
       {
         "type": "paragraph",
-        "text": "Google also explains this process in its official documentation on AI features and websites."
+        "text": "That is a significant difference."
+      },
+      {
+        "type": "paragraph",
+        "text": "This approach helps marketers understand the actual contribution of advertising instead of depending entirely on platform-reported numbers."
+      },
+      {
+        "type": "heading",
+        "text": "3. Incrementality vs ROAS vs Marketing Attribution"
+      },
+      {
+        "type": "paragraph",
+        "text": "These three measurement approaches answer different questions. Understanding the difference helps you avoid making budget decisions based on incomplete information."
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Measurement",
+          "What it tells you",
+          "Main limitation"
+        ],
+        "rows": [
+          [
+            "ROAS",
+            "Revenue attributed to ad spend",
+            "Cannot establish causation on its own"
+          ],
+          [
+            "Marketing attribution",
+            "Which touchpoints receive conversion credit",
+            "Depends on tracking and attribution rules"
+          ],
+          [
+            "Incrementality",
+            "Additional results caused by marketing",
+            "Requires suitable experiments or causal models"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Marketing attribution helps identify customer touchpoints."
+      },
+      {
+        "type": "paragraph",
+        "text": "For example, a customer might discover your business through Instagram, visit your website through Google and finally purchase after receiving an email."
+      },
+      {
+        "type": "paragraph",
+        "text": "An attribution model distributes conversion credit across these interactions."
+      },
+      {
+        "type": "paragraph",
+        "text": "Incrementality asks something different. Would that customer have purchased without the Instagram advertisement or email campaign?"
+      },
+      {
+        "type": "paragraph",
+        "text": "This distinction matters when you decide where to spend your next advertising budget."
+      },
+      {
+        "type": "heading",
+        "text": "4. How Incrementality Testing Separates Real Growth From Attributed Conversions"
+      },
+      {
+        "type": "paragraph",
+        "text": "Incrementality testing helps marketers compare what happens when people receive an advertisement with what happens when similar people do not receive it."
+      },
+      {
+        "type": "paragraph",
+        "text": "The difference between these groups provides an estimate of the campaign's additional impact."
+      },
+      {
+        "type": "paragraph",
+        "text": "Here are four common testing methods."
       },
       {
         "type": "subheading",
-        "text": "What should brands do?"
+        "text": "A. Holdout Testing"
       },
       {
         "type": "paragraph",
-        "text": "Instead of creating separate, repetitive articles for every keyword variation, build content around related search intent."
+        "text": "A holdout group does not receive the campaign being tested."
       },
       {
         "type": "paragraph",
-        "text": "For example, a digital marketing agency can create:"
-      },
-      {
-        "type": "list",
-        "items": [
-          "A detailed guide to technical SEO.",
-          "An article explaining SEO vs GEO.",
-          "A guide to improving AI search visibility.",
-          "A blog about schema markup and structured data.",
-          "FAQs about AI-powered search."
-        ]
-      },
-      {
-        "type": "paragraph",
-        "text": "Each article should answer a different question and provide information that genuinely helps the reader."
-      },
-      {
-        "type": "paragraph",
-        "text": "This approach gives Google more useful information to understand your website's subject expertise."
-      },
-      {
-        "type": "heading",
-        "text": "3. Create Answer-Ready Content for AI Overviews and AI Mode"
-      },
-      {
-        "type": "paragraph",
-        "text": "AI-generated answers often pull together information from multiple sources. Therefore, your content should make important information easy to understand."
-      },
-      {
-        "type": "paragraph",
-        "text": "This is where Answer Engine Optimization (AEO) becomes useful."
-      },
-      {
-        "type": "paragraph",
-        "text": "AEO focuses on creating content that directly answers the questions people ask."
-      },
-      {
-        "type": "paragraph",
-        "text": "Here are a few practical ways to improve your content."
-      },
-      {
-        "type": "subheading",
-        "text": "Start sections with direct answers"
-      },
-      {
-        "type": "paragraph",
-        "text": "Don't make readers go through five paragraphs before finding the answer."
+        "text": "The remaining audience receives the advertisement. Marketers then compare conversion rates between both groups."
       },
       {
         "type": "paragraph",
         "text": "For example:"
       },
       {
-        "type": "paragraph",
-        "text": "Question: What is technical SEO?"
+        "type": "list",
+        "items": [
+          "Test group: 1,000 people exposed to advertising.",
+          "Control group: 1,000 people not exposed to advertising.",
+          "Test group conversions: 120.",
+          "Control group conversions: 90."
+        ]
       },
       {
         "type": "paragraph",
-        "text": "Direct answer: Technical SEO focuses on improving a website's crawling, indexing, site structure and technical performance so search engines can access and understand its pages."
-      },
-      {
-        "type": "paragraph",
-        "text": "You can explain the topic in greater detail below this answer."
+        "text": "The campaign generated 30 additional conversions in the test group, assuming both groups were comparable and the experiment was properly conducted."
       },
       {
         "type": "subheading",
-        "text": "Use descriptive headings"
+        "text": "B. A/B Testing"
       },
       {
         "type": "paragraph",
-        "text": "Write headings that clearly explain what the section covers."
+        "text": "A/B testing compares two versions of a campaign, landing page, advertisement or customer experience."
       },
       {
         "type": "paragraph",
-        "text": "Instead of using \"Benefits\", try \"How AI Mode Changes the Way Users Discover Brands\"."
-      },
-      {
-        "type": "subheading",
-        "text": "Add useful FAQs"
-      },
-      {
-        "type": "paragraph",
-        "text": "Include questions that people genuinely ask about your products, services or industry."
-      },
-      {
-        "type": "paragraph",
-        "text": "Avoid adding random questions just to increase keyword coverage."
-      },
-      {
-        "type": "subheading",
-        "text": "Use lists and comparison tables"
-      },
-      {
-        "type": "paragraph",
-        "text": "When discussing features, pricing, processes or service differences, organise the information clearly."
-      },
-      {
-        "type": "paragraph",
-        "text": "This makes your content easier for both readers and search systems to understand."
-      },
-      {
-        "type": "paragraph",
-        "text": "Brands looking to improve their organic visibility should also focus on combining traditional SEO with GEO practices. Explore BrandThink's brand solutions to learn more about its digital marketing services."
-      },
-      {
-        "type": "heading",
-        "text": "4. Build Strong E-E-A-T Signals to Earn User Trust"
-      },
-      {
-        "type": "paragraph",
-        "text": "Google uses E-E-A-T to describe four important qualities of helpful content:"
+        "text": "For example, you can compare:"
       },
       {
         "type": "list",
         "items": [
-          "Experience: Does the content show first-hand experience?",
-          "Expertise: Does the writer understand the subject?",
-          "Authoritativeness: Is the website recognised as a reliable source?",
-          "Trustworthiness: Can readers trust the information?"
+          "One audience receiving a discount advertisement.",
+          "Another audience receiving a product-benefit advertisement."
         ]
       },
       {
         "type": "paragraph",
-        "text": "One clarification: E-E-A-T is not a standalone Google ranking algorithm or a single ranking factor. Google's systems use multiple signals to identify helpful and trustworthy content."
+        "text": "This helps you understand which variation produces better results."
       },
       {
         "type": "paragraph",
-        "text": "Still, these qualities matter when creating content that people can rely on."
+        "text": "A/B testing is useful for creative and conversion experiments. Still, it does not automatically measure incrementality unless the experiment includes an appropriate control or comparison."
       },
       {
         "type": "subheading",
-        "text": "How can brands improve E-E-A-T?"
+        "text": "C. Geo-Lift Testing"
+      },
+      {
+        "type": "paragraph",
+        "text": "Geo-lift testing compares results across different geographic locations."
+      },
+      {
+        "type": "paragraph",
+        "text": "For example, a business can run an advertising campaign in Mumbai and Pune while keeping a comparable market as a control."
+      },
+      {
+        "type": "paragraph",
+        "text": "Marketers then compare sales, enquiries or other business outcomes."
+      },
+      {
+        "type": "paragraph",
+        "text": "This method can help when user-level experimentation is difficult or when campaigns cover large audiences."
+      },
+      {
+        "type": "subheading",
+        "text": "D. Conversion Lift Studies"
+      },
+      {
+        "type": "paragraph",
+        "text": "Advertising platforms may offer conversion lift experiments that compare exposed and control audiences."
+      },
+      {
+        "type": "paragraph",
+        "text": "These studies can help estimate the additional conversions associated with advertising exposure."
+      },
+      {
+        "type": "paragraph",
+        "text": "Google and Meta provide different measurement options, although availability and experimental design depend on the campaign and account."
+      },
+      {
+        "type": "paragraph",
+        "text": "For a useful measurement approach, marketers should select the testing method based on the business question, audience size and available data."
+      },
+      {
+        "type": "heading",
+        "text": "5. Why Incrementality Matters More in a Privacy-First Advertising Environment"
+      },
+      {
+        "type": "paragraph",
+        "text": "Digital advertising has changed considerably."
+      },
+      {
+        "type": "paragraph",
+        "text": "Privacy restrictions, cookie limitations, consent requirements and reduced tracking signals have made it harder to follow every customer interaction."
+      },
+      {
+        "type": "paragraph",
+        "text": "As a result, marketers may not see the complete customer journey."
+      },
+      {
+        "type": "paragraph",
+        "text": "Here are three reasons why traditional measurement needs additional support."
+      },
+      {
+        "type": "subheading",
+        "text": "1. Reduced tracking visibility"
+      },
+      {
+        "type": "paragraph",
+        "text": "Customers move between devices, browsers and platforms. Some interactions cannot be connected reliably to the final purchase."
+      },
+      {
+        "type": "subheading",
+        "text": "2. Platform-reported conversions"
+      },
+      {
+        "type": "paragraph",
+        "text": "Advertising platforms use their own attribution settings and measurement methods. Their reported results may overlap when multiple platforms claim credit for the same conversion."
+      },
+      {
+        "type": "subheading",
+        "text": "3. Automated campaign optimisation"
+      },
+      {
+        "type": "paragraph",
+        "text": "Advertising platforms increasingly optimise delivery towards the conversion events they receive. If those signals do not reflect genuine business value, campaign performance can become difficult to assess."
+      },
+      {
+        "type": "paragraph",
+        "text": "Our article on building a measurement stack that survives the next privacy change explores why businesses need better tracking, first-party data and independent measurement methods."
+      },
+      {
+        "type": "paragraph",
+        "text": "Incrementality provides another way to evaluate campaign impact. It does not replace tracking or attribution, but it helps validate whether reported performance translates into additional business results."
+      },
+      {
+        "type": "heading",
+        "text": "6. How to Calculate Incremental Lift and Incremental ROAS"
+      },
+      {
+        "type": "paragraph",
+        "text": "You do not need an overly complicated model to understand the basic calculation."
+      },
+      {
+        "type": "paragraph",
+        "text": "Start with the difference between conversions in your test and control groups."
+      },
+      {
+        "type": "paragraph",
+        "text": "**Incremental Conversions = Test Group Conversions − Expected Control Group Conversions**"
+      },
+      {
+        "type": "paragraph",
+        "text": "For example:"
       },
       {
         "type": "list",
         "items": [
-          "Add genuine author information and relevant qualifications.",
-          "Include real product experiences and customer insights.",
-          "Support factual claims with reliable sources.",
-          "Publish original research, case studies and examples.",
-          "Keep important business information accurate.",
-          "Update outdated articles when information changes.",
-          "Make contact details and company information easy to find."
+          "Test group conversions: 500",
+          "Expected control group conversions: 350",
+          "Incremental conversions: 150"
         ]
       },
       {
         "type": "paragraph",
-        "text": "For example, a digital marketing agency can publish a case study explaining how it improved a website's organic traffic."
+        "text": "You can also calculate incremental lift."
       },
       {
         "type": "paragraph",
-        "text": "Rather than simply claiming that its SEO services work, it can share the original problem, actions taken, results and lessons learned."
+        "text": "**Incremental Lift (%) = (Test Conversion Rate − Control Conversion Rate) ÷ Control Conversion Rate × 100**"
       },
       {
         "type": "paragraph",
-        "text": "That gives readers something concrete to evaluate."
+        "text": "Suppose your test group has a conversion rate of 12% and your control group has a conversion rate of 10%."
+      },
+      {
+        "type": "paragraph",
+        "text": "The incremental lift is 20%."
+      },
+      {
+        "type": "paragraph",
+        "text": "For revenue-based measurement, use incremental ROAS."
+      },
+      {
+        "type": "paragraph",
+        "text": "**Incremental ROAS = Incremental Revenue ÷ Advertising Spend**"
+      },
+      {
+        "type": "paragraph",
+        "text": "If a campaign generates ₹3,00,000 in incremental revenue against ₹75,000 in advertising spend, incremental ROAS is 4x."
+      },
+      {
+        "type": "paragraph",
+        "text": "This gives you a clearer picture of the additional revenue associated with your advertising investment."
+      },
+      {
+        "type": "paragraph",
+        "text": "Remember to account for sample size, statistical uncertainty, campaign overlap and other factors that could influence the results."
       },
       {
         "type": "heading",
-        "text": "5. Focus on Entity Clarity and Brand Mentions"
+        "text": "7. The Role of Causal Measurement in Future Performance Marketing"
       },
       {
         "type": "paragraph",
-        "text": "Search engines need to understand what your brand does, which products or services it offers and how it relates to other topics."
+        "text": "Causal measurement helps marketers understand whether a specific marketing activity caused a change in business results."
       },
       {
         "type": "paragraph",
-        "text": "This is where entity clarity becomes important."
+        "text": "It goes beyond identifying a relationship between advertising and sales."
       },
       {
         "type": "paragraph",
-        "text": "An entity is a clearly identifiable person, organisation, product, place or concept."
+        "text": "For example, sales might increase during a campaign because of a festive offer, seasonal demand or a competitor running out of stock."
       },
       {
         "type": "paragraph",
-        "text": "For example, if your business offers Shopify development, your website should clearly explain:"
+        "text": "If you credit the entire sales increase to advertising, your measurement will be misleading."
+      },
+      {
+        "type": "paragraph",
+        "text": "Causal measurement attempts to separate the campaign's contribution from these other factors."
+      },
+      {
+        "type": "paragraph",
+        "text": "This is why performance teams should consider:"
       },
       {
         "type": "list",
         "items": [
-          "What Shopify development services you provide.",
-          "Which businesses you work with.",
-          "What problems your services solve.",
-          "Which industries you serve.",
-          "What makes your experience relevant."
+          "Randomised experiments wherever practical.",
+          "Control groups that represent the target audience.",
+          "Seasonal and promotional adjustments.",
+          "Consistent conversion definitions.",
+          "Statistical confidence and sample size.",
+          "Cross-channel campaign overlap."
         ]
       },
       {
         "type": "paragraph",
-        "text": "You should also maintain consistent business information across your website, Google Business Profile and relevant third-party platforms."
+        "text": "These methods help marketers understand what actually changed after launching a campaign."
+      },
+      {
+        "type": "heading",
+        "text": "8. How Performance Teams Can Prepare for the Next Measurement Model"
       },
       {
         "type": "paragraph",
-        "text": "Other useful steps include:"
+        "text": "Marketers do not need to abandon ROAS overnight. Instead, they should build a measurement system that combines platform reporting with independent evidence."
+      },
+      {
+        "type": "paragraph",
+        "text": "Here are five practical steps."
+      },
+      {
+        "type": "subheading",
+        "text": "Step 1. Audit your existing tracking"
+      },
+      {
+        "type": "paragraph",
+        "text": "Review Google Analytics 4, Google Ads, Meta Ads and your CRM. Check whether conversion events, revenue values and lead statuses are recorded correctly."
+      },
+      {
+        "type": "subheading",
+        "text": "Step 2. Identify your most important campaigns"
+      },
+      {
+        "type": "paragraph",
+        "text": "Start with campaigns that receive significant budgets or have high reported ROAS. Retargeting and branded search are useful places to investigate possible attribution inflation."
+      },
+      {
+        "type": "subheading",
+        "text": "Step 3. Define the business outcome"
+      },
+      {
+        "type": "paragraph",
+        "text": "Decide what you want to measure. It could be additional revenue, qualified enquiries, new customers or repeat purchases."
+      },
+      {
+        "type": "subheading",
+        "text": "Step 4. Run controlled experiments"
+      },
+      {
+        "type": "paragraph",
+        "text": "Choose a suitable holdout, A/B or geographic test. Define the test period, control group and success criteria before launching."
+      },
+      {
+        "type": "subheading",
+        "text": "Step 5. Connect campaign results with business data"
+      },
+      {
+        "type": "paragraph",
+        "text": "Compare advertising results with actual sales, CRM records, customer acquisition costs and lead quality."
+      },
+      {
+        "type": "paragraph",
+        "text": "You can also explore [BrandThink's performance marketing services](/services/media-solutions/) to understand how performance campaigns, media planning and measurement can work together."
+      },
+      {
+        "type": "heading",
+        "text": "9. What Will Performance Marketing Measurement Look Like in the Future?"
+      },
+      {
+        "type": "paragraph",
+        "text": "The next stage of performance marketing will require marketers to answer more than how much revenue an advertisement received credit for."
+      },
+      {
+        "type": "paragraph",
+        "text": "They will need to understand how much additional revenue it created."
+      },
+      {
+        "type": "paragraph",
+        "text": "This means performance teams will increasingly combine:"
       },
       {
         "type": "list",
         "items": [
-          "Maintain accurate Organization and LocalBusiness schema where relevant.",
-          "Create detailed service pages.",
-          "Link related articles and service pages internally.",
-          "Build genuine brand mentions on relevant websites.",
-          "Keep your company name, address and business details consistent."
+          "Marketing attribution for understanding customer journeys.",
+          "Incrementality experiments for estimating causal impact.",
+          "Marketing mix modelling for understanding channel-level contribution.",
+          "CRM and sales data for measuring actual business outcomes.",
+          "First-party data for improving measurement consistency."
         ]
       },
       {
         "type": "paragraph",
-        "text": "Schema markup can help search engines understand structured information. Still, adding schema alone does not guarantee AI visibility or inclusion in AI-generated answers."
+        "text": "Each method has a different purpose. No single metric can explain every part of marketing performance."
       },
       {
         "type": "paragraph",
-        "text": "The information should match what users can actually see on your website."
+        "text": "For example, marketing automation and attribution can help businesses connect customer interactions with campaign outcomes. Explore [BrandThink's MarTech solutions](/services/martech-solutions/) to learn more about connecting analytics, automation and marketing systems."
       },
       {
         "type": "paragraph",
-        "text": "Businesses that need help with their online presence can explore BrandThink's SEO and digital marketing services for support with search visibility, content and brand development."
+        "text": "For businesses, the goal should be to understand which campaigns generate additional demand, which channels assist existing demand and where advertising budgets produce the strongest business returns."
       },
       {
         "type": "heading",
-        "text": "6. Will Traditional Blue-Link SEO Disappear?"
+        "text": "10. Why Businesses Need a Measurement Audit Before Scaling Ad Spend"
       },
       {
         "type": "paragraph",
-        "text": "This is probably the biggest question for SEO professionals."
+        "text": "Increasing advertising budgets without understanding the quality of your measurement can lead to poor spending decisions."
       },
       {
         "type": "paragraph",
-        "text": "Will AI Mode replace traditional organic search results?"
+        "text": "A measurement audit helps identify gaps between reported performance and actual business outcomes."
       },
       {
         "type": "paragraph",
-        "text": "Not entirely."
-      },
-      {
-        "type": "paragraph",
-        "text": "Traditional blue links still matter because users often want to visit websites, check original sources, compare products and explore information in greater detail."
-      },
-      {
-        "type": "paragraph",
-        "text": "Google's AI features also provide links to supporting websites. This means brands still have opportunities to attract visitors through organic search."
-      },
-      {
-        "type": "paragraph",
-        "text": "However, the way users interact with search results may change."
-      },
-      {
-        "type": "paragraph",
-        "text": "Consider these possible differences:"
-      },
-      {
-        "type": "table",
-        "headers": [
-          "Traditional SEO",
-          "AI Search"
-        ],
-        "rows": [
-          [
-            "Focus on keyword rankings",
-            "Focus on relevant search visibility"
-          ],
-          [
-            "Individual search queries",
-            "Connected, conversational questions"
-          ],
-          [
-            "Website listings",
-            "AI-generated answers with supporting links"
-          ],
-          [
-            "Click-based discovery",
-            "Answer-based discovery and exploration"
-          ],
-          [
-            "Keyword-focused content",
-            "Topic coverage and clear answers"
-          ]
-        ]
-      },
-      {
-        "type": "paragraph",
-        "text": "Brands should not abandon traditional SEO."
-      },
-      {
-        "type": "paragraph",
-        "text": "Instead, they should combine keyword research, technical SEO, quality content and brand authority with AEO and GEO practices."
-      },
-      {
-        "type": "paragraph",
-        "text": "The goal is to remain discoverable, whether users search through a traditional results page or an AI-generated answer."
-      },
-      {
-        "type": "heading",
-        "text": "7. Seven Practical Areas Brands Should Optimise Next"
-      },
-      {
-        "type": "paragraph",
-        "text": "So, what should businesses actually work on?"
-      },
-      {
-        "type": "paragraph",
-        "text": "Here are seven areas worth prioritising."
-      },
-      {
-        "type": "subheading",
-        "text": "1. Search intent and topic coverage"
-      },
-      {
-        "type": "paragraph",
-        "text": "Understand the main questions your audience asks. Build useful content around those questions rather than publishing articles only to target keyword variations."
-      },
-      {
-        "type": "subheading",
-        "text": "2. Answer-ready content"
-      },
-      {
-        "type": "paragraph",
-        "text": "Give direct answers under relevant headings. Use simple explanations, examples and supporting details."
-      },
-      {
-        "type": "subheading",
-        "text": "3. First-hand experience"
-      },
-      {
-        "type": "paragraph",
-        "text": "Share original research, customer experiences, expert opinions and real case studies."
-      },
-      {
-        "type": "subheading",
-        "text": "4. Entity clarity"
-      },
-      {
-        "type": "paragraph",
-        "text": "Explain your brand, products, services and industry clearly across your website and relevant platforms."
-      },
-      {
-        "type": "subheading",
-        "text": "5. Technical SEO"
-      },
-      {
-        "type": "paragraph",
-        "text": "Check crawling, indexing, internal links, mobile usability, page speed and structured data."
-      },
-      {
-        "type": "subheading",
-        "text": "6. Third-party brand presence"
-      },
-      {
-        "type": "paragraph",
-        "text": "Build genuine mentions through relevant publications, industry websites, expert contributions and community discussions."
-      },
-      {
-        "type": "subheading",
-        "text": "7. AI search visibility tracking"
-      },
-      {
-        "type": "paragraph",
-        "text": "Monitor how your brand appears across Google AI Mode, AI Overviews and other AI search platforms. Track branded and non-branded questions, supporting sources and changes in organic traffic."
-      },
-      {
-        "type": "paragraph",
-        "text": "These activities should work together. Publishing more content without improving its usefulness will not solve visibility problems."
-      },
-      {
-        "type": "heading",
-        "text": "How Should Brands Measure Success in AI Search?"
-      },
-      {
-        "type": "paragraph",
-        "text": "Traditional keyword rankings are still worth tracking, but they don't tell the complete story."
-      },
-      {
-        "type": "paragraph",
-        "text": "Brands should also monitor:"
+        "text": "A practical audit should cover:"
       },
       {
         "type": "list",
         "items": [
-          "Organic clicks and impressions through Google Search Console.",
-          "Changes in organic traffic through Google Analytics 4.",
-          "Brand mentions across relevant AI search experiences.",
-          "Whether AI-generated answers mention the correct products and services.",
-          "Which website pages appear as supporting sources.",
-          "Leads, enquiries and conversions from organic search."
+          "Google Analytics 4 and advertising platform tracking.",
+          "Conversion event configuration.",
+          "Duplicate conversion reporting.",
+          "CRM and sales data consistency.",
+          "Attribution windows and reporting differences.",
+          "Retargeting and branded search performance.",
+          "Opportunities for incrementality testing.",
+          "Campaign-level reporting and budget allocation."
         ]
       },
       {
         "type": "paragraph",
-        "text": "Google includes traffic from AI Overviews and AI Mode within the overall Web search performance data in Search Console."
+        "text": "At BrandThink, we look at how technology, attribution, analytics and performance marketing connect with actual business outcomes."
       },
       {
         "type": "paragraph",
-        "text": "Therefore, businesses should look at their search performance alongside website engagement and conversions instead of depending on one visibility metric."
+        "text": "If your advertising reports show strong ROAS but your actual business growth tells a different story, it may be time to review your measurement setup."
       },
       {
         "type": "paragraph",
-        "text": "A brand appearing in an AI answer is useful, but the real question is whether that visibility helps people discover, trust and choose the business."
+        "text": "Get in touch with [BrandThink](/) for a measurement audit and identify what is driving genuine business growth."
       },
       {
         "type": "heading",
@@ -533,91 +579,107 @@
       },
       {
         "type": "subheading",
-        "text": "1. What is Google AI Mode SEO?"
+        "text": "1. What is incrementality marketing in simple terms?"
       },
       {
         "type": "paragraph",
-        "text": "Google AI Mode SEO refers to SEO practices that help websites remain discoverable in Google's AI-powered search experiences. It involves strong technical SEO, useful content, clear answers, topical relevance and trustworthy information."
+        "text": "Incrementality marketing measures the additional sales, leads or conversions generated because of a marketing campaign. It identifies results that would not have happened without the campaign."
       },
       {
         "type": "subheading",
-        "text": "2. How does query fan-out affect SEO?"
+        "text": "2. Why is incrementality better than ROAS?"
       },
       {
         "type": "paragraph",
-        "text": "Query fan-out allows Google to explore multiple related searches when answering one complex question. As a result, brands should cover relevant subtopics and user questions instead of focusing only on one exact keyword."
+        "text": "Incrementality provides evidence of additional business results, while ROAS measures revenue attributed to advertising spend. Both are useful, but incrementality helps marketers understand whether advertising actually caused additional growth."
       },
       {
         "type": "subheading",
-        "text": "3. Are AI Overviews and AI Mode the same?"
+        "text": "3. What is incrementality testing?"
       },
       {
         "type": "paragraph",
-        "text": "No. AI Overviews provide AI-generated summaries for selected searches, while AI Mode offers a more conversational experience for complex questions, deeper exploration and follow-up searches."
+        "text": "Incrementality testing is a measurement method that compares an advertising-exposed group with a suitable control group. It estimates the additional impact of a campaign by examining differences in their outcomes."
       },
       {
         "type": "subheading",
-        "text": "4. Does E-E-A-T help websites appear in AI search results?"
+        "text": "4. How do you measure incremental conversions?"
       },
       {
         "type": "paragraph",
-        "text": "E-E-A-T represents experience, expertise, authoritativeness and trustworthiness. Google uses various signals to identify helpful content. Demonstrating these qualities can help build content quality and user trust, although E-E-A-T itself is not a standalone ranking factor."
+        "text": "Subtract the expected conversions in the control group from the conversions in the test group. The result estimates the additional conversions generated by the campaign, provided the groups are comparable."
       },
       {
         "type": "subheading",
-        "text": "5. Will traditional SEO become irrelevant because of AI Mode?"
+        "text": "5. What is the difference between incrementality and attribution?"
       },
       {
         "type": "paragraph",
-        "text": "No. Traditional SEO remains important because Google's AI search features rely on its existing search and quality systems. Technical SEO, indexing, relevant content and website authority continue to matter."
+        "text": "Attribution assigns conversion credit to marketing touchpoints. Incrementality measures the additional results caused by marketing activity. Attribution explains where credit goes, while incrementality investigates what actually changed."
       },
       {
         "type": "subheading",
-        "text": "6. Does schema markup improve AI search visibility?"
+        "text": "6. Can small businesses use incrementality testing?"
       },
       {
         "type": "paragraph",
-        "text": "Structured data helps search engines understand information on a page. It should accurately represent visible content. Still, there is no special AI Mode schema that guarantees inclusion in AI-generated answers."
+        "text": "Yes. Small businesses can start with simple controlled experiments, suitable audience holdouts or geographic comparisons. The testing method should match the available budget, audience size and conversion volume."
       },
       {
         "type": "subheading",
-        "text": "7. How can a business improve its AI search visibility?"
+        "text": "7. Does incrementality replace marketing attribution?"
       },
       {
         "type": "paragraph",
-        "text": "Start by improving technical SEO, publishing helpful content, answering relevant questions, demonstrating real expertise and maintaining consistent brand information. Also, monitor brand mentions and supporting links across AI search experiences."
+        "text": "No. Attribution helps marketers understand customer journeys, while incrementality evaluates additional impact. Using both gives performance teams a more complete view of campaign results."
+      },
+      {
+        "type": "subheading",
+        "text": "8. What metrics should marketers track beyond ROAS?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Marketers should consider incremental revenue, incremental conversions, incremental ROAS, customer acquisition cost, customer lifetime value, qualified lead volume and conversion rates. The right metrics depend on the business objective."
+      },
+      {
+        "type": "subheading",
+        "text": "9. How does privacy affect performance marketing measurement?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Privacy restrictions and reduced tracking signals can limit the ability to connect customer interactions across platforms. This makes independent experiments, first-party data and causal measurement more useful when evaluating campaign performance."
+      },
+      {
+        "type": "subheading",
+        "text": "10. When should a business conduct an incrementality test?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Businesses should consider testing when they plan to increase advertising budgets, evaluate retargeting campaigns, compare paid channels or investigate a gap between platform-reported conversions and actual sales."
       },
       {
         "type": "heading",
-        "text": "Final Thoughts"
+        "text": "Final Takeaway"
       },
       {
         "type": "paragraph",
-        "text": "Google AI Mode is changing how people discover information, but the basic purpose of SEO hasn't changed. Your website still needs to provide useful information, answer real questions and give people a reason to trust your brand."
+        "text": "ROAS is still useful, but it should not be the only measure of advertising success."
       },
       {
         "type": "paragraph",
-        "text": "The biggest shift is that brands now need to think beyond individual keywords."
+        "text": "A campaign can report impressive returns without generating the same amount of additional business growth. That is the gap marketers need to understand."
       },
       {
         "type": "paragraph",
-        "text": "A well-written article, a clear service page, a genuine case study and accurate business information can all help search engines understand what your brand offers."
+        "text": "With incrementality testing, better conversion tracking and causal measurement, businesses can make more informed decisions about their advertising budgets."
       },
       {
         "type": "paragraph",
-        "text": "Start by reviewing your existing content. Are you answering the questions your audience actually asks? Does your website explain your expertise clearly? Can people find reliable information about your business?"
+        "text": "The next performance marketing question is not just how much revenue your ads generated."
       },
       {
         "type": "paragraph",
-        "text": "These are the areas worth working on next."
-      },
-      {
-        "type": "paragraph",
-        "text": "**Need help preparing your brand for AI-first search?**"
-      },
-      {
-        "type": "paragraph",
-        "text": "Explore BrandThink for support with SEO, GEO, content strategy and AI search visibility. Build an AI search strategy that helps your brand stay discoverable as search continues to change."
+        "text": "It is how much additional revenue your ads actually created."
       }
     ]
   },
@@ -644,6 +706,1396 @@
     }
   ],
   "posts": [
+    {
+      "category": "Technology",
+      "categoryColor": "#2dd4ff",
+      "readTime": "9 min read",
+      "title": "When Customers Ask AI What to Buy: Is Your Product Ready for Agentic Commerce?",
+      "metaTitle": "Agentic Commerce: Is Your Product Ready for AI Shopping?",
+      "metaDescription": "Customers now ask AI what to buy. Learn how product data, product feeds, schema markup and reviews help AI shopping assistants understand your products.",
+      "excerpt": "Customers now ask AI what to buy. Learn how product data, product feeds, schema markup and reviews help AI shopping assistants understand your products.",
+      "date": "3 Dec 2026",
+      "slug": "agentic-commerce-ai-shopping-product-ready",
+      "image": "/images/blog17_1.webp",
+      "sections": [
+        {
+          "type": "paragraph",
+          "text": "Imagine someone asking an AI assistant, \"Find me a good moisturiser for dry skin under ₹500. It should have gentle ingredients and good customer reviews.\""
+        },
+        {
+          "type": "paragraph",
+          "text": "Instead of browsing ten websites, the customer receives a shortlist of products with prices, features and recommendations. They might even ask the AI to compare two options before making a purchase."
+        },
+        {
+          "type": "paragraph",
+          "text": "This is where AI shopping optimization is becoming relevant. Customers are starting to use AI tools to research products, compare prices and narrow down their choices. As these tools gain shopping capabilities, brands need to prepare their product information for a different kind of discovery."
+        },
+        {
+          "type": "paragraph",
+          "text": "The change is not limited to how people search. It also affects how products get recommended."
+        },
+        {
+          "type": "paragraph",
+          "text": "So, is your product information ready for an AI assistant to understand, compare and recommend it?"
+        },
+        {
+          "type": "heading",
+          "text": "1. What Is Agentic Commerce and Why Should Brands Care?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Agentic commerce refers to a shopping experience where AI agents help customers discover, evaluate and sometimes purchase products on their behalf."
+        },
+        {
+          "type": "paragraph",
+          "text": "Think about the traditional shopping journey."
+        },
+        {
+          "type": "list",
+          "items": [
+            "A customer searches for a product on Google.",
+            "They visit different websites.",
+            "They compare features and prices.",
+            "They read customer reviews.",
+            "Finally, they make a purchase."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Now, an AI shopping assistant can help with several of these steps through one conversation."
+        },
+        {
+          "type": "paragraph",
+          "text": "For example, a customer might ask:"
+        },
+        {
+          "type": "paragraph",
+          "text": "\"Find me running shoes under ₹4,000 for daily walking. I need something comfortable and suitable for Indian weather.\""
+        },
+        {
+          "type": "paragraph",
+          "text": "The AI assistant can interpret the requirements, identify relevant products, compare specifications and present suitable options."
+        },
+        {
+          "type": "paragraph",
+          "text": "The customer still makes the final decision in many shopping experiences. In more advanced setups, an AI agent may also help complete the transaction."
+        },
+        {
+          "type": "paragraph",
+          "text": "This shift connects with another change in digital marketing. Read our article on [The Marketing Agent Is Here and What Brands Should Actually Let AI Do](/blog/the-marketing-agent-is-here-what-should-brands-let-ai-do/) to understand how AI agents are changing the way businesses work."
+        },
+        {
+          "type": "heading",
+          "text": "2. How AI Is Changing the Way Customers Discover Products"
+        },
+        {
+          "type": "paragraph",
+          "text": "Product discovery used to depend heavily on search engines, advertisements, marketplaces and social media."
+        },
+        {
+          "type": "paragraph",
+          "text": "Now, customers can ask conversational questions."
+        },
+        {
+          "type": "paragraph",
+          "text": "Consider these examples:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Which baby lotion is suitable for everyday moisturisation?",
+            "Compare three wireless headphones under ₹5,000.",
+            "Which skincare products are suitable for oily skin?",
+            "Find a laptop for video editing under ₹70,000.",
+            "Which perfume lasts longer for everyday use?"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "These questions contain more information than a traditional keyword search."
+        },
+        {
+          "type": "paragraph",
+          "text": "An AI assistant needs to understand:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "What the customer wants.",
+            "Their budget.",
+            "Their preferred features.",
+            "Product specifications.",
+            "Reviews and ratings.",
+            "Availability and delivery information."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "This is why brands should pay attention to AI product discovery."
+        },
+        {
+          "type": "paragraph",
+          "text": "A product page that only says \"Premium Wireless Headphones\" may not provide enough information."
+        },
+        {
+          "type": "paragraph",
+          "text": "A better page explains battery life, connectivity, sound features, compatibility, warranty and intended use."
+        },
+        {
+          "type": "paragraph",
+          "text": "The more accurate and useful your product information is, the easier it becomes for shopping systems to evaluate your offering."
+        },
+        {
+          "type": "paragraph",
+          "text": "For a wider understanding of this change, read [SEO Is No Longer the Whole Search Journey and Where Do Indians Ask AI Instead](/blog/where-do-indians-ask-ai-instead-of-seo/)."
+        },
+        {
+          "type": "heading",
+          "text": "3. Why Product Data Matters More Than Ever"
+        },
+        {
+          "type": "paragraph",
+          "text": "Your product information is one of the first things an AI shopping system needs to understand."
+        },
+        {
+          "type": "paragraph",
+          "text": "Imagine an online store selling 200 skincare products. If the product names, ingredients, prices and descriptions are inconsistent, comparing those products becomes difficult."
+        },
+        {
+          "type": "paragraph",
+          "text": "The same problem can affect AI recommendations."
+        },
+        {
+          "type": "paragraph",
+          "text": "Start by reviewing these important product attributes:"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Product information",
+            "What you should provide"
+          ],
+          "rows": [
+            [
+              "Product name",
+              "Clear and specific product name"
+            ],
+            [
+              "Description",
+              "Actual features and benefits"
+            ],
+            [
+              "Price",
+              "Correct selling price and currency"
+            ],
+            [
+              "Availability",
+              "In stock or out of stock"
+            ],
+            [
+              "Images",
+              "Clear product images"
+            ],
+            [
+              "Specifications",
+              "Size, material, ingredients or technical details"
+            ],
+            [
+              "Reviews",
+              "Genuine customer feedback"
+            ],
+            [
+              "Brand",
+              "Correct brand information"
+            ],
+            [
+              "Variants",
+              "Available colours, sizes and quantities"
+            ],
+            [
+              "Delivery",
+              "Shipping and delivery information"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "For example, instead of using a product name like \"Glow Cream 02\", use a descriptive name that identifies the product and its purpose."
+        },
+        {
+          "type": "paragraph",
+          "text": "Also, keep product details consistent across your website, marketplace listings and product feeds."
+        },
+        {
+          "type": "heading",
+          "text": "4. How to Make Your Product Pages AI-Friendly"
+        },
+        {
+          "type": "paragraph",
+          "text": "Your product page should answer the questions a customer might ask before buying."
+        },
+        {
+          "type": "paragraph",
+          "text": "This is where AI shopping optimization becomes part of your ecommerce content strategy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Here are five practical improvements."
+        },
+        {
+          "type": "subheading",
+          "text": "A. Write Descriptive Product Titles"
+        },
+        {
+          "type": "paragraph",
+          "text": "Avoid product titles that are too short or unclear."
+        },
+        {
+          "type": "paragraph",
+          "text": "For example:"
+        },
+        {
+          "type": "paragraph",
+          "text": "Weak title: Daily Care Cream"
+        },
+        {
+          "type": "paragraph",
+          "text": "Better title: Daily Moisturising Cream for Dry Skin – 100g"
+        },
+        {
+          "type": "paragraph",
+          "text": "The second title provides more useful information about the product."
+        },
+        {
+          "type": "subheading",
+          "text": "B. Add Complete Product Descriptions"
+        },
+        {
+          "type": "paragraph",
+          "text": "Explain what the product does, who it is suitable for and what makes it different."
+        },
+        {
+          "type": "paragraph",
+          "text": "Include:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Main product features.",
+            "Size and quantity.",
+            "Ingredients or materials.",
+            "Usage instructions.",
+            "Compatibility details.",
+            "Care instructions, where relevant."
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "C. Add Clear Product Specifications"
+        },
+        {
+          "type": "paragraph",
+          "text": "AI systems need factual details to compare products."
+        },
+        {
+          "type": "paragraph",
+          "text": "For electronics, include battery capacity, screen size, connectivity and warranty."
+        },
+        {
+          "type": "paragraph",
+          "text": "For skincare, include ingredients, product quantity, skin type suitability and usage instructions."
+        },
+        {
+          "type": "paragraph",
+          "text": "For fashion, include material, available sizes, fit and care instructions."
+        },
+        {
+          "type": "subheading",
+          "text": "D. Include Genuine Customer Reviews"
+        },
+        {
+          "type": "paragraph",
+          "text": "Reviews help customers understand how a product performs in real situations."
+        },
+        {
+          "type": "paragraph",
+          "text": "Encourage customers to share useful details such as product quality, fit, comfort, ease of use and value for money."
+        },
+        {
+          "type": "paragraph",
+          "text": "Keep reviews genuine and avoid publishing fabricated feedback."
+        },
+        {
+          "type": "subheading",
+          "text": "E. Answer Common Buying Questions"
+        },
+        {
+          "type": "paragraph",
+          "text": "Add FAQs to product pages."
+        },
+        {
+          "type": "paragraph",
+          "text": "For example:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Is this product suitable for everyday use?",
+            "What size should I choose?",
+            "Does the product come with a warranty?",
+            "What ingredients does it contain?",
+            "How long does delivery take?"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "These answers make product information easier for customers to understand."
+        },
+        {
+          "type": "heading",
+          "text": "5. Product Feeds Are Becoming Important for AI Shopping"
+        },
+        {
+          "type": "paragraph",
+          "text": "A product feed is a structured file containing information about your products. It usually includes product names, descriptions, prices, images, availability, identifiers and other attributes."
+        },
+        {
+          "type": "paragraph",
+          "text": "Platforms such as Google Merchant Center use product feeds to understand and display products across shopping experiences."
+        },
+        {
+          "type": "paragraph",
+          "text": "For ecommerce businesses, keeping these feeds accurate is a practical starting point for preparing for AI-assisted shopping."
+        },
+        {
+          "type": "paragraph",
+          "text": "Your product feed should include:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Unique product IDs.",
+            "Product titles and descriptions.",
+            "Correct prices.",
+            "Product image URLs.",
+            "Stock availability.",
+            "Brand names.",
+            "GTIN or MPN where applicable.",
+            "Product categories.",
+            "Product variants.",
+            "Shipping information."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "For example, imagine your website displays a product for ₹899, but your product feed still contains an old price of ₹1,099."
+        },
+        {
+          "type": "paragraph",
+          "text": "This creates inconsistent information."
+        },
+        {
+          "type": "paragraph",
+          "text": "A customer may lose trust when the shopping platform displays a different price from the actual product page."
+        },
+        {
+          "type": "paragraph",
+          "text": "Review your feeds regularly and make sure product changes reach connected platforms."
+        },
+        {
+          "type": "heading",
+          "text": "6. Why Structured Data and Schema Markup Matter"
+        },
+        {
+          "type": "paragraph",
+          "text": "Structured data helps search engines understand important information on your website."
+        },
+        {
+          "type": "paragraph",
+          "text": "For ecommerce websites, Product schema can describe details such as:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Product name.",
+            "Brand.",
+            "Description.",
+            "Image.",
+            "Price.",
+            "Currency.",
+            "Availability.",
+            "Ratings and reviews, where eligible."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "You can also use Offer and AggregateRating properties when they accurately represent the page content and meet Google's requirements."
+        },
+        {
+          "type": "paragraph",
+          "text": "For example, a product page selling a smartwatch should clearly communicate its price, brand, model and availability."
+        },
+        {
+          "type": "paragraph",
+          "text": "BreadcrumbList schema can also help explain the website's category structure."
+        },
+        {
+          "type": "paragraph",
+          "text": "Remember, adding schema does not guarantee that an AI assistant will recommend your product. It helps make information more structured and understandable for supported search systems."
+        },
+        {
+          "type": "paragraph",
+          "text": "You can also read our related article on [Why Does AI Cite One Brand and Ignore Another](/blog/why-ai-cites-one-brand-ignores-another-digital-evidence/) to understand why clear, verifiable information matters for AI visibility."
+        },
+        {
+          "type": "heading",
+          "text": "7. How E-E-A-T Can Help Build Trust in AI Product Recommendations"
+        },
+        {
+          "type": "paragraph",
+          "text": "When customers ask AI what to buy, they want recommendations they can trust."
+        },
+        {
+          "type": "paragraph",
+          "text": "A product with unclear claims, incomplete specifications or unreliable reviews may create doubts."
+        },
+        {
+          "type": "paragraph",
+          "text": "This is where Google's E-E-A-T framework becomes useful for your broader content and website quality."
+        },
+        {
+          "type": "paragraph",
+          "text": "E-E-A-T stands for:"
+        },
+        {
+          "type": "paragraph",
+          "text": "**Experience:** Show how the product works in real situations. Use original product photographs, demonstrations and genuine customer experiences."
+        },
+        {
+          "type": "paragraph",
+          "text": "**Expertise:** Provide accurate product information. For technical or specialised categories, include relevant expert explanations."
+        },
+        {
+          "type": "paragraph",
+          "text": "**Authoritativeness:** Build a clear brand presence through credible publications, relevant industry mentions and useful product information."
+        },
+        {
+          "type": "paragraph",
+          "text": "**Trustworthiness:** Display accurate prices, contact information, return policies, warranty details and genuine reviews."
+        },
+        {
+          "type": "paragraph",
+          "text": "E-E-A-T is not a separate ranking score or a direct guarantee of AI recommendations. It is a useful framework for creating trustworthy content and business information."
+        },
+        {
+          "type": "paragraph",
+          "text": "For more on this subject, explore [How Brands Can Improve Their Digital Evidence for AI Citations](/blog/why-ai-cites-one-brand-ignores-another-digital-evidence/)."
+        },
+        {
+          "type": "heading",
+          "text": "8. Will AI Agents Become the Next Product Discovery Channel?"
+        },
+        {
+          "type": "paragraph",
+          "text": "This is one of the biggest questions facing ecommerce businesses."
+        },
+        {
+          "type": "paragraph",
+          "text": "AI-assisted shopping is growing, but fully autonomous purchasing is still developing."
+        },
+        {
+          "type": "paragraph",
+          "text": "Customers may be comfortable asking AI to research and compare products, even if they are not ready to let it purchase everything automatically."
+        },
+        {
+          "type": "paragraph",
+          "text": "Therefore, brands should prepare for two stages."
+        },
+        {
+          "type": "subheading",
+          "text": "Stage 1 – AI-assisted shopping"
+        },
+        {
+          "type": "paragraph",
+          "text": "AI helps customers:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Discover relevant products.",
+            "Compare different brands.",
+            "Understand product features.",
+            "Find prices and offers.",
+            "Read and summarise reviews."
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Stage 2 – Agent-led purchasing"
+        },
+        {
+          "type": "paragraph",
+          "text": "AI agents may increasingly help customers:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Check product availability.",
+            "Compare sellers.",
+            "Build shopping carts.",
+            "Apply purchase preferences.",
+            "Complete approved transactions."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The second stage depends on reliable payment systems, merchant infrastructure, consumer permissions and trust."
+        },
+        {
+          "type": "paragraph",
+          "text": "For now, brands should focus on making product information accurate and accessible rather than assuming every AI assistant will complete purchases independently."
+        },
+        {
+          "type": "heading",
+          "text": "9. How Ecommerce Brands Can Prepare for Agentic Commerce"
+        },
+        {
+          "type": "paragraph",
+          "text": "You do not need to change your entire ecommerce website immediately."
+        },
+        {
+          "type": "paragraph",
+          "text": "Start with these practical steps."
+        },
+        {
+          "type": "subheading",
+          "text": "Step 1. Audit your product pages"
+        },
+        {
+          "type": "paragraph",
+          "text": "Check product titles, descriptions, specifications, images, prices and availability."
+        },
+        {
+          "type": "subheading",
+          "text": "Step 2. Improve your product feeds"
+        },
+        {
+          "type": "paragraph",
+          "text": "Review Google Merchant Center and other connected shopping platforms. Fix missing attributes and outdated information."
+        },
+        {
+          "type": "subheading",
+          "text": "Step 3. Add relevant structured data"
+        },
+        {
+          "type": "paragraph",
+          "text": "Use Product, Offer and BreadcrumbList schema where appropriate. Validate your markup using Google's Rich Results Test."
+        },
+        {
+          "type": "subheading",
+          "text": "Step 4. Improve product content"
+        },
+        {
+          "type": "paragraph",
+          "text": "Write descriptions that answer real customer questions. Avoid vague product claims and unnecessary keyword repetition."
+        },
+        {
+          "type": "subheading",
+          "text": "Step 5. Strengthen your review strategy"
+        },
+        {
+          "type": "paragraph",
+          "text": "Collect genuine customer reviews and display relevant feedback clearly."
+        },
+        {
+          "type": "subheading",
+          "text": "Step 6. Check your AI visibility"
+        },
+        {
+          "type": "paragraph",
+          "text": "Test realistic product questions across AI assistants. Check whether your brand appears, which products get recommended and what information the systems use."
+        },
+        {
+          "type": "subheading",
+          "text": "Step 7. Monitor product information regularly"
+        },
+        {
+          "type": "paragraph",
+          "text": "Set a process to review prices, stock, product descriptions, images and feed errors."
+        },
+        {
+          "type": "paragraph",
+          "text": "If you want to understand how AI visibility fits into your wider SEO strategy, explore [BrandThink's GEO and SEO services](/services/brand-solutions/)."
+        },
+        {
+          "type": "heading",
+          "text": "10. Why Your Business Needs an AI Commerce Readiness Audit"
+        },
+        {
+          "type": "paragraph",
+          "text": "Having an ecommerce website does not automatically make your business ready for agentic commerce."
+        },
+        {
+          "type": "paragraph",
+          "text": "Your product information, technical setup and shopping experience all need to work together."
+        },
+        {
+          "type": "paragraph",
+          "text": "An AI commerce readiness audit should review:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Product page quality.",
+            "Product feed completeness.",
+            "Schema markup.",
+            "Product naming and descriptions.",
+            "Price and availability accuracy.",
+            "Reviews and trust signals.",
+            "Website crawlability and indexability.",
+            "AI product discovery visibility.",
+            "Marketplace information consistency.",
+            "Customer questions and purchase experience."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "You can also explore [BrandThink's MarTech and technology stack](/tech-stack/) to understand how analytics, AI tools, automation and connected systems support modern marketing operations."
+        },
+        {
+          "type": "paragraph",
+          "text": "If your customers are starting to ask AI what to buy, your products need to be ready with clear, accurate and useful information."
+        },
+        {
+          "type": "paragraph",
+          "text": "Get in touch with [BrandThink](/) for an AI commerce readiness audit and find out where your ecommerce business stands."
+        },
+        {
+          "type": "heading",
+          "text": "Frequently Asked Questions"
+        },
+        {
+          "type": "subheading",
+          "text": "1. What is agentic commerce in simple terms?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Agentic commerce is a shopping experience where AI agents help customers discover, compare, evaluate and sometimes purchase products based on their preferences."
+        },
+        {
+          "type": "subheading",
+          "text": "2. How does AI help customers choose products?"
+        },
+        {
+          "type": "paragraph",
+          "text": "AI assistants interpret customer requirements, compare product specifications, review available information and suggest suitable options based on factors such as price, features and customer needs."
+        },
+        {
+          "type": "subheading",
+          "text": "3. What is AI shopping optimization?"
+        },
+        {
+          "type": "paragraph",
+          "text": "AI shopping optimization involves improving product information, descriptions, structured data and product feeds so AI-powered shopping systems can better understand and evaluate products."
+        },
+        {
+          "type": "subheading",
+          "text": "4. Why are product feeds important for AI shopping?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Product feeds provide structured information about products, including prices, descriptions, images and availability. Accurate feeds help connected shopping platforms access consistent product details."
+        },
+        {
+          "type": "subheading",
+          "text": "5. How can I make my ecommerce website ready for AI shopping?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Start by improving product descriptions, adding complete specifications, maintaining accurate product feeds, implementing relevant structured data and publishing genuine customer reviews."
+        },
+        {
+          "type": "subheading",
+          "text": "6. Does product schema help AI recommend products?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Product schema helps supported systems understand product information. It does not guarantee AI recommendations, but it can improve the clarity and structure of product data."
+        },
+        {
+          "type": "subheading",
+          "text": "7. Will AI agents replace traditional ecommerce websites?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Not necessarily. Ecommerce websites will continue to play an important role in product information, brand experience, customer service and transactions. AI agents may become another way customers discover and purchase products."
+        },
+        {
+          "type": "subheading",
+          "text": "8. Is agentic commerce already being used?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Yes. AI-assisted product discovery and comparison are already happening. Fully autonomous shopping and purchasing are developing at a different pace because of trust, payment and technical requirements."
+        },
+        {
+          "type": "subheading",
+          "text": "9. What is the difference between AI shopping and agentic commerce?"
+        },
+        {
+          "type": "paragraph",
+          "text": "AI shopping can involve using AI to research and compare products. Agentic commerce goes further by allowing AI agents to perform actions on behalf of customers, potentially including approved purchases."
+        },
+        {
+          "type": "subheading",
+          "text": "10. How can brands measure AI product discovery?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Brands can track AI referral traffic, brand mentions, product recommendations, relevant AI search visibility, product feed performance and conversions from identifiable AI-driven visits."
+        },
+        {
+          "type": "heading",
+          "text": "Final Thoughts"
+        },
+        {
+          "type": "paragraph",
+          "text": "Customers do not always want to visit ten websites to find one suitable product. Sometimes, they simply want to ask a question and receive a useful recommendation."
+        },
+        {
+          "type": "paragraph",
+          "text": "That is what makes agentic commerce worth watching."
+        },
+        {
+          "type": "paragraph",
+          "text": "Brands that maintain accurate product information, clear descriptions, complete product feeds and genuine customer reviews will be better prepared for this change."
+        },
+        {
+          "type": "paragraph",
+          "text": "AI may not make every purchase decision today. But it is already becoming part of how customers research and compare products."
+        },
+        {
+          "type": "paragraph",
+          "text": "The question is whether your product information is ready when someone asks an AI assistant what to buy."
+        }
+      ]
+    },
+    {
+      "category": "Technology",
+      "categoryColor": "#2dd4ff",
+      "readTime": "8 min read",
+      "title": "Google AI Mode Changes the SEO Game: What Should Brands Optimise for Next?",
+      "metaTitle": "Google AI Mode Changes the SEO Game: What Should Brands Optimise for Next?",
+      "metaDescription": "Google Search is changing, and brands need to rethink how they approach SEO. Ranking on the first page is still valuable, but is it enough when Google can answer a user's question directly?",
+      "excerpt": "Google Search is changing, and brands need to rethink how they approach SEO. Ranking on the first page is still valuable, but is it enough when Google can answer a user's question directly?",
+      "date": "18 Nov 2026",
+      "slug": "google-ai-mode-seo-what-should-brands-optimise-for-next",
+      "image": "/images/blog15_1.webp",
+      "sections": [
+        {
+          "type": "paragraph",
+          "text": "Google Search is changing, and brands need to rethink how they approach SEO. With AI Mode becoming a bigger part of the search experience, users can now ask detailed questions, compare different options and get AI-generated answers without opening multiple websites. This shift makes Google AI Mode SEO an important topic for businesses that want to maintain their search visibility. Ranking on the first page is still valuable, but is it enough when Google can answer a user's question directly?"
+        },
+        {
+          "type": "paragraph",
+          "text": "The way people search is changing. Instead of typing short keywords like \"best digital marketing agency\", users may ask, \"Which digital marketing agency offers SEO and GEO services, what should I look for before hiring one, and how can I measure results?\""
+        },
+        {
+          "type": "paragraph",
+          "text": "Google AI Mode can explore different parts of such questions and generate a response with links to supporting websites."
+        },
+        {
+          "type": "paragraph",
+          "text": "For brands, this means content needs to do more than include keywords. It needs to answer questions, provide useful information and give people a reason to trust the source."
+        },
+        {
+          "type": "paragraph",
+          "text": "Let's understand what this means for SEO and what brands should focus on next."
+        },
+        {
+          "type": "heading",
+          "text": "1. What Is Google AI Mode and Why Does It Matter for SEO?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Google AI Mode is an AI-powered search experience that helps users explore complex questions through conversational answers."
+        },
+        {
+          "type": "paragraph",
+          "text": "Unlike traditional search, where users receive a list of website links, AI Mode can generate a detailed response with supporting links to relevant websites."
+        },
+        {
+          "type": "paragraph",
+          "text": "For example, someone looking for a digital marketing agency might ask:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Which SEO services should a growing business consider?",
+            "What is the difference between SEO and GEO?",
+            "How can a brand improve its visibility on AI platforms?",
+            "How long does SEO usually take to show results?"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Instead of treating these as completely separate searches, AI Mode can explore different parts of the same topic."
+        },
+        {
+          "type": "paragraph",
+          "text": "This changes how brands should approach content."
+        },
+        {
+          "type": "paragraph",
+          "text": "A website should not only target one primary keyword. It should also cover related questions, comparisons and supporting information that users may need before making a decision."
+        },
+        {
+          "type": "paragraph",
+          "text": "Businesses looking to improve their search presence can also explore BrandThink's digital marketing and brand solutions to understand how different digital services support online visibility."
+        },
+        {
+          "type": "heading",
+          "text": "2. Understand Query Fan-Out and How It Changes Content Strategy"
+        },
+        {
+          "type": "paragraph",
+          "text": "Query fan-out is one of the most interesting parts of Google's AI search experience."
+        },
+        {
+          "type": "paragraph",
+          "text": "In simple terms, Google breaks a user's main question into multiple related searches. It then explores different subtopics and sources to build a more complete answer."
+        },
+        {
+          "type": "paragraph",
+          "text": "For example, consider the search query:"
+        },
+        {
+          "type": "paragraph",
+          "text": "\"How can a business improve its website's AI visibility?\""
+        },
+        {
+          "type": "paragraph",
+          "text": "Google may explore related questions such as:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "What is Generative Engine Optimization?",
+            "How does Answer Engine Optimization work?",
+            "How do AI platforms discover website content?",
+            "Does structured data help search engines understand a brand?",
+            "How can businesses monitor AI search visibility?"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "These supporting searches help Google understand the topic from different angles."
+        },
+        {
+          "type": "paragraph",
+          "text": "Google also explains this process in its official documentation on AI features and websites."
+        },
+        {
+          "type": "subheading",
+          "text": "What should brands do?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Instead of creating separate, repetitive articles for every keyword variation, build content around related search intent."
+        },
+        {
+          "type": "paragraph",
+          "text": "For example, a digital marketing agency can create:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "A detailed guide to technical SEO.",
+            "An article explaining SEO vs GEO.",
+            "A guide to improving AI search visibility.",
+            "A blog about schema markup and structured data.",
+            "FAQs about AI-powered search."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Each article should answer a different question and provide information that genuinely helps the reader."
+        },
+        {
+          "type": "paragraph",
+          "text": "This approach gives Google more useful information to understand your website's subject expertise."
+        },
+        {
+          "type": "heading",
+          "text": "3. Create Answer-Ready Content for AI Overviews and AI Mode"
+        },
+        {
+          "type": "paragraph",
+          "text": "AI-generated answers often pull together information from multiple sources. Therefore, your content should make important information easy to understand."
+        },
+        {
+          "type": "paragraph",
+          "text": "This is where Answer Engine Optimization (AEO) becomes useful."
+        },
+        {
+          "type": "paragraph",
+          "text": "AEO focuses on creating content that directly answers the questions people ask."
+        },
+        {
+          "type": "paragraph",
+          "text": "Here are a few practical ways to improve your content."
+        },
+        {
+          "type": "subheading",
+          "text": "Start sections with direct answers"
+        },
+        {
+          "type": "paragraph",
+          "text": "Don't make readers go through five paragraphs before finding the answer."
+        },
+        {
+          "type": "paragraph",
+          "text": "For example:"
+        },
+        {
+          "type": "paragraph",
+          "text": "Question: What is technical SEO?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Direct answer: Technical SEO focuses on improving a website's crawling, indexing, site structure and technical performance so search engines can access and understand its pages."
+        },
+        {
+          "type": "paragraph",
+          "text": "You can explain the topic in greater detail below this answer."
+        },
+        {
+          "type": "subheading",
+          "text": "Use descriptive headings"
+        },
+        {
+          "type": "paragraph",
+          "text": "Write headings that clearly explain what the section covers."
+        },
+        {
+          "type": "paragraph",
+          "text": "Instead of using \"Benefits\", try \"How AI Mode Changes the Way Users Discover Brands\"."
+        },
+        {
+          "type": "subheading",
+          "text": "Add useful FAQs"
+        },
+        {
+          "type": "paragraph",
+          "text": "Include questions that people genuinely ask about your products, services or industry."
+        },
+        {
+          "type": "paragraph",
+          "text": "Avoid adding random questions just to increase keyword coverage."
+        },
+        {
+          "type": "subheading",
+          "text": "Use lists and comparison tables"
+        },
+        {
+          "type": "paragraph",
+          "text": "When discussing features, pricing, processes or service differences, organise the information clearly."
+        },
+        {
+          "type": "paragraph",
+          "text": "This makes your content easier for both readers and search systems to understand."
+        },
+        {
+          "type": "paragraph",
+          "text": "Brands looking to improve their organic visibility should also focus on combining traditional SEO with GEO practices. Explore BrandThink's brand solutions to learn more about its digital marketing services."
+        },
+        {
+          "type": "heading",
+          "text": "4. Build Strong E-E-A-T Signals to Earn User Trust"
+        },
+        {
+          "type": "paragraph",
+          "text": "Google uses E-E-A-T to describe four important qualities of helpful content:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Experience: Does the content show first-hand experience?",
+            "Expertise: Does the writer understand the subject?",
+            "Authoritativeness: Is the website recognised as a reliable source?",
+            "Trustworthiness: Can readers trust the information?"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "One clarification: E-E-A-T is not a standalone Google ranking algorithm or a single ranking factor. Google's systems use multiple signals to identify helpful and trustworthy content."
+        },
+        {
+          "type": "paragraph",
+          "text": "Still, these qualities matter when creating content that people can rely on."
+        },
+        {
+          "type": "subheading",
+          "text": "How can brands improve E-E-A-T?"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Add genuine author information and relevant qualifications.",
+            "Include real product experiences and customer insights.",
+            "Support factual claims with reliable sources.",
+            "Publish original research, case studies and examples.",
+            "Keep important business information accurate.",
+            "Update outdated articles when information changes.",
+            "Make contact details and company information easy to find."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "For example, a digital marketing agency can publish a case study explaining how it improved a website's organic traffic."
+        },
+        {
+          "type": "paragraph",
+          "text": "Rather than simply claiming that its SEO services work, it can share the original problem, actions taken, results and lessons learned."
+        },
+        {
+          "type": "paragraph",
+          "text": "That gives readers something concrete to evaluate."
+        },
+        {
+          "type": "heading",
+          "text": "5. Focus on Entity Clarity and Brand Mentions"
+        },
+        {
+          "type": "paragraph",
+          "text": "Search engines need to understand what your brand does, which products or services it offers and how it relates to other topics."
+        },
+        {
+          "type": "paragraph",
+          "text": "This is where entity clarity becomes important."
+        },
+        {
+          "type": "paragraph",
+          "text": "An entity is a clearly identifiable person, organisation, product, place or concept."
+        },
+        {
+          "type": "paragraph",
+          "text": "For example, if your business offers Shopify development, your website should clearly explain:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "What Shopify development services you provide.",
+            "Which businesses you work with.",
+            "What problems your services solve.",
+            "Which industries you serve.",
+            "What makes your experience relevant."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "You should also maintain consistent business information across your website, Google Business Profile and relevant third-party platforms."
+        },
+        {
+          "type": "paragraph",
+          "text": "Other useful steps include:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Maintain accurate Organization and LocalBusiness schema where relevant.",
+            "Create detailed service pages.",
+            "Link related articles and service pages internally.",
+            "Build genuine brand mentions on relevant websites.",
+            "Keep your company name, address and business details consistent."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Schema markup can help search engines understand structured information. Still, adding schema alone does not guarantee AI visibility or inclusion in AI-generated answers."
+        },
+        {
+          "type": "paragraph",
+          "text": "The information should match what users can actually see on your website."
+        },
+        {
+          "type": "paragraph",
+          "text": "Businesses that need help with their online presence can explore BrandThink's SEO and digital marketing services for support with search visibility, content and brand development."
+        },
+        {
+          "type": "heading",
+          "text": "6. Will Traditional Blue-Link SEO Disappear?"
+        },
+        {
+          "type": "paragraph",
+          "text": "This is probably the biggest question for SEO professionals."
+        },
+        {
+          "type": "paragraph",
+          "text": "Will AI Mode replace traditional organic search results?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Not entirely."
+        },
+        {
+          "type": "paragraph",
+          "text": "Traditional blue links still matter because users often want to visit websites, check original sources, compare products and explore information in greater detail."
+        },
+        {
+          "type": "paragraph",
+          "text": "Google's AI features also provide links to supporting websites. This means brands still have opportunities to attract visitors through organic search."
+        },
+        {
+          "type": "paragraph",
+          "text": "However, the way users interact with search results may change."
+        },
+        {
+          "type": "paragraph",
+          "text": "Consider these possible differences:"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Traditional SEO",
+            "AI Search"
+          ],
+          "rows": [
+            [
+              "Focus on keyword rankings",
+              "Focus on relevant search visibility"
+            ],
+            [
+              "Individual search queries",
+              "Connected, conversational questions"
+            ],
+            [
+              "Website listings",
+              "AI-generated answers with supporting links"
+            ],
+            [
+              "Click-based discovery",
+              "Answer-based discovery and exploration"
+            ],
+            [
+              "Keyword-focused content",
+              "Topic coverage and clear answers"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Brands should not abandon traditional SEO."
+        },
+        {
+          "type": "paragraph",
+          "text": "Instead, they should combine keyword research, technical SEO, quality content and brand authority with AEO and GEO practices."
+        },
+        {
+          "type": "paragraph",
+          "text": "The goal is to remain discoverable, whether users search through a traditional results page or an AI-generated answer."
+        },
+        {
+          "type": "heading",
+          "text": "7. Seven Practical Areas Brands Should Optimise Next"
+        },
+        {
+          "type": "paragraph",
+          "text": "So, what should businesses actually work on?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Here are seven areas worth prioritising."
+        },
+        {
+          "type": "subheading",
+          "text": "1. Search intent and topic coverage"
+        },
+        {
+          "type": "paragraph",
+          "text": "Understand the main questions your audience asks. Build useful content around those questions rather than publishing articles only to target keyword variations."
+        },
+        {
+          "type": "subheading",
+          "text": "2. Answer-ready content"
+        },
+        {
+          "type": "paragraph",
+          "text": "Give direct answers under relevant headings. Use simple explanations, examples and supporting details."
+        },
+        {
+          "type": "subheading",
+          "text": "3. First-hand experience"
+        },
+        {
+          "type": "paragraph",
+          "text": "Share original research, customer experiences, expert opinions and real case studies."
+        },
+        {
+          "type": "subheading",
+          "text": "4. Entity clarity"
+        },
+        {
+          "type": "paragraph",
+          "text": "Explain your brand, products, services and industry clearly across your website and relevant platforms."
+        },
+        {
+          "type": "subheading",
+          "text": "5. Technical SEO"
+        },
+        {
+          "type": "paragraph",
+          "text": "Check crawling, indexing, internal links, mobile usability, page speed and structured data."
+        },
+        {
+          "type": "subheading",
+          "text": "6. Third-party brand presence"
+        },
+        {
+          "type": "paragraph",
+          "text": "Build genuine mentions through relevant publications, industry websites, expert contributions and community discussions."
+        },
+        {
+          "type": "subheading",
+          "text": "7. AI search visibility tracking"
+        },
+        {
+          "type": "paragraph",
+          "text": "Monitor how your brand appears across Google AI Mode, AI Overviews and other AI search platforms. Track branded and non-branded questions, supporting sources and changes in organic traffic."
+        },
+        {
+          "type": "paragraph",
+          "text": "These activities should work together. Publishing more content without improving its usefulness will not solve visibility problems."
+        },
+        {
+          "type": "heading",
+          "text": "How Should Brands Measure Success in AI Search?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Traditional keyword rankings are still worth tracking, but they don't tell the complete story."
+        },
+        {
+          "type": "paragraph",
+          "text": "Brands should also monitor:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Organic clicks and impressions through Google Search Console.",
+            "Changes in organic traffic through Google Analytics 4.",
+            "Brand mentions across relevant AI search experiences.",
+            "Whether AI-generated answers mention the correct products and services.",
+            "Which website pages appear as supporting sources.",
+            "Leads, enquiries and conversions from organic search."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Google includes traffic from AI Overviews and AI Mode within the overall Web search performance data in Search Console."
+        },
+        {
+          "type": "paragraph",
+          "text": "Therefore, businesses should look at their search performance alongside website engagement and conversions instead of depending on one visibility metric."
+        },
+        {
+          "type": "paragraph",
+          "text": "A brand appearing in an AI answer is useful, but the real question is whether that visibility helps people discover, trust and choose the business."
+        },
+        {
+          "type": "heading",
+          "text": "Frequently Asked Questions"
+        },
+        {
+          "type": "subheading",
+          "text": "1. What is Google AI Mode SEO?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Google AI Mode SEO refers to SEO practices that help websites remain discoverable in Google's AI-powered search experiences. It involves strong technical SEO, useful content, clear answers, topical relevance and trustworthy information."
+        },
+        {
+          "type": "subheading",
+          "text": "2. How does query fan-out affect SEO?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Query fan-out allows Google to explore multiple related searches when answering one complex question. As a result, brands should cover relevant subtopics and user questions instead of focusing only on one exact keyword."
+        },
+        {
+          "type": "subheading",
+          "text": "3. Are AI Overviews and AI Mode the same?"
+        },
+        {
+          "type": "paragraph",
+          "text": "No. AI Overviews provide AI-generated summaries for selected searches, while AI Mode offers a more conversational experience for complex questions, deeper exploration and follow-up searches."
+        },
+        {
+          "type": "subheading",
+          "text": "4. Does E-E-A-T help websites appear in AI search results?"
+        },
+        {
+          "type": "paragraph",
+          "text": "E-E-A-T represents experience, expertise, authoritativeness and trustworthiness. Google uses various signals to identify helpful content. Demonstrating these qualities can help build content quality and user trust, although E-E-A-T itself is not a standalone ranking factor."
+        },
+        {
+          "type": "subheading",
+          "text": "5. Will traditional SEO become irrelevant because of AI Mode?"
+        },
+        {
+          "type": "paragraph",
+          "text": "No. Traditional SEO remains important because Google's AI search features rely on its existing search and quality systems. Technical SEO, indexing, relevant content and website authority continue to matter."
+        },
+        {
+          "type": "subheading",
+          "text": "6. Does schema markup improve AI search visibility?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Structured data helps search engines understand information on a page. It should accurately represent visible content. Still, there is no special AI Mode schema that guarantees inclusion in AI-generated answers."
+        },
+        {
+          "type": "subheading",
+          "text": "7. How can a business improve its AI search visibility?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Start by improving technical SEO, publishing helpful content, answering relevant questions, demonstrating real expertise and maintaining consistent brand information. Also, monitor brand mentions and supporting links across AI search experiences."
+        },
+        {
+          "type": "heading",
+          "text": "Final Thoughts"
+        },
+        {
+          "type": "paragraph",
+          "text": "Google AI Mode is changing how people discover information, but the basic purpose of SEO hasn't changed. Your website still needs to provide useful information, answer real questions and give people a reason to trust your brand."
+        },
+        {
+          "type": "paragraph",
+          "text": "The biggest shift is that brands now need to think beyond individual keywords."
+        },
+        {
+          "type": "paragraph",
+          "text": "A well-written article, a clear service page, a genuine case study and accurate business information can all help search engines understand what your brand offers."
+        },
+        {
+          "type": "paragraph",
+          "text": "Start by reviewing your existing content. Are you answering the questions your audience actually asks? Does your website explain your expertise clearly? Can people find reliable information about your business?"
+        },
+        {
+          "type": "paragraph",
+          "text": "These are the areas worth working on next."
+        },
+        {
+          "type": "paragraph",
+          "text": "**Need help preparing your brand for AI-first search?**"
+        },
+        {
+          "type": "paragraph",
+          "text": "Explore BrandThink for support with SEO, GEO, content strategy and AI search visibility. Build an AI search strategy that helps your brand stay discoverable as search continues to change."
+        }
+      ]
+    },
     {
       "category": "Intelligence",
       "categoryColor": "#fbbf24",

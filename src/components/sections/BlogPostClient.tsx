@@ -46,9 +46,21 @@ interface BlogPostClientProps {
 
 function renderFormattedText(text?: string) {
   if (!text) return null;
-  // Splits by **bold** or <strong>...</strong> or <b>...</b>
-  const parts = text.split(/(\*\*.*?\*\*|<strong>.*?<\/strong>|<b>.*?<\/b>)/g);
+  // Splits by **bold** or <strong>...</strong> or <b>...</b> or [link text](/url)
+  const parts = text.split(/(\*\*.*?\*\*|<strong>.*?<\/strong>|<b>.*?<\/b>|\[[^\]]+\]\([^)\s]+\))/g);
   return parts.map((part, i) => {
+    const link = part.match(/^\[([^\]]+)\]\(([^)\s]+)\)$/);
+    if (link) {
+      return (
+        <Link
+          key={i}
+          href={link[2]}
+          className="text-bt-red underline underline-offset-4 transition-colors hover:text-white"
+        >
+          {link[1]}
+        </Link>
+      );
+    }
     if (part.startsWith("**") && part.endsWith("**")) {
       return (
         <strong key={i} className="font-bold text-white">
