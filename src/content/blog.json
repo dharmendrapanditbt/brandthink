@@ -5,12 +5,13 @@
     "highlight": "Playbook."
   },
   "intro": "The marketing landscape keeps moving. Here, we explore the thinking, technology and changing behaviours that are rewriting the rules of modern marketing.",
+  "author": "BT Team",
   "featured": {
     "category": "Performance",
     "categoryColor": "#E8000E",
     "readTime": "9 min read",
     "title": "The Next Performance Marketing Metric Isn’t ROAS - It’s Incrementality!",
-    "metaTitle": "Incrementality vs ROAS: The Next Performance Marketing Metric",
+    "metaTitle": "Incrementality vs ROAS: Measuring Real Ad Growth",
     "metaDescription": "ROAS shows what your ads get credit for, not what they actually cause. Learn how incrementality testing and incremental ROAS measure real business growth.",
     "excerpt": "ROAS shows what your ads get credit for, not what they actually cause. Learn how incrementality testing and incremental ROAS measure real business growth.",
     "date": "3 Dec 2026",
@@ -711,7 +712,7 @@
       "categoryColor": "#2dd4ff",
       "readTime": "9 min read",
       "title": "The Rise of the Marketing Engineer: Why Modern Marketers Need to Think Like Systems Builders!",
-      "metaTitle": "What Is a Marketing Engineer? Role, Skills and AI Workflows",
+      "metaTitle": "What Is a Marketing Engineer? Role and Skills",
       "metaDescription": "Marketing engineers connect marketing, data, automation and AI agents. Learn what the role involves, the skills it needs and how to build your first workflows.",
       "excerpt": "Marketing engineers connect marketing, data, automation and AI agents. Learn what the role involves, the skills it needs and how to build your first workflows.",
       "date": "4 Dec 2026",
@@ -1384,7 +1385,7 @@
       "categoryColor": "#fbbf24",
       "readTime": "9 min read",
       "title": "Your Reviews Are Feeding AI Search: Are You Managing Them Like a Search Asset?",
-      "metaTitle": "Reviews and AI Search: Manage Reviews Like a Search Asset",
+      "metaTitle": "Reviews and AI Search: Manage Them as a Search Asset",
       "metaDescription": "Customer reviews now feed AI search on Google, ChatGPT and Perplexity. Learn 7 ways to manage reviews as a search asset and track your AI visibility.",
       "excerpt": "Customer reviews now feed AI search on Google, ChatGPT and Perplexity. Learn 7 ways to manage reviews as a search asset and track your AI visibility.",
       "date": "4 Dec 2026",
@@ -2079,7 +2080,7 @@
       "categoryColor": "#2dd4ff",
       "readTime": "9 min read",
       "title": "When Customers Ask AI What to Buy: Is Your Product Ready for Agentic Commerce?",
-      "metaTitle": "Agentic Commerce: Is Your Product Ready for AI Shopping?",
+      "metaTitle": "Agentic Commerce: Is Your Product AI-Shopping Ready?",
       "metaDescription": "Customers now ask AI what to buy. Learn how product data, product feeds, schema markup and reviews help AI shopping assistants understand your products.",
       "excerpt": "Customers now ask AI what to buy. Learn how product data, product feeds, schema markup and reviews help AI shopping assistants understand your products.",
       "date": "3 Dec 2026",
@@ -2853,8 +2854,8 @@
       "categoryColor": "#2dd4ff",
       "readTime": "8 min read",
       "title": "Google AI Mode Changes the SEO Game: What Should Brands Optimise for Next?",
-      "metaTitle": "Google AI Mode Changes the SEO Game: What Should Brands Optimise for Next?",
-      "metaDescription": "Google Search is changing, and brands need to rethink how they approach SEO. Ranking on the first page is still valuable, but is it enough when Google can answer a user's question directly?",
+      "metaTitle": "Google AI Mode SEO: What Brands Should Optimise Next",
+      "metaDescription": "Google AI Mode answers questions directly in search. Learn what it changes for SEO and what brands should optimise to stay visible in AI results.",
       "excerpt": "Google Search is changing, and brands need to rethink how they approach SEO. Ranking on the first page is still valuable, but is it enough when Google can answer a user's question directly?",
       "date": "18 Nov 2026",
       "slug": "google-ai-mode-seo-what-should-brands-optimise-for-next",
@@ -3469,8 +3470,8 @@
       "categoryColor": "#fbbf24",
       "readTime": "8 min read",
       "title": "Reddit, Quora and Niche Communities: Where Brands Find the Conversations Search Data Misses!",
-      "metaTitle": "Reddit, Quora and Niche Communities: Where Brands Find the Conversations Search Data Misses!",
-      "metaDescription": "Keyword research tells you what people search for. But does it tell you what they actually think, what stops them from buying, or why they choose one brand over another? Not always.",
+      "metaTitle": "Reddit and Quora: Conversations Search Data Misses",
+      "metaDescription": "Keyword research shows what people search for, not what they think. See how Reddit, Quora and niche communities reveal buying objections.",
       "excerpt": "Keyword research tells you what people search for. But does it tell you what they actually think, what stops them from buying, or why they choose one brand over another? Not always.",
       "date": "12 Nov 2026",
       "slug": "reddit-quora-niche-communities-conversations-search-data-misses",
@@ -4124,8 +4125,8 @@
       "categoryColor": "#fbbf24",
       "readTime": "7 min read",
       "title": "The 24-Hour Trend Window: Can Brands Spot a Cultural Moment Before It Peaks?",
-      "metaTitle": "The 24-Hour Trend Window: Can Brands Spot a Cultural Moment Before It Peaks?",
-      "metaDescription": "A cultural trend rarely becomes popular overnight. Before a topic reaches millions of people, it usually starts with a small conversation, a creator's post, a community discussion, or a change in how people express themselves online.",
+      "metaTitle": "The 24-Hour Trend Window: Spot Trends Before Peak",
+      "metaDescription": "Cultural trends start small, in a creator post or a community thread. Learn how brands can spot a trend early and act within the 24-hour window.",
       "excerpt": "A cultural trend rarely becomes popular overnight. Before a topic reaches millions of people, it usually starts with a small conversation, a creator's post, a community discussion, or a change in how people express themselves online.",
       "date": "6 Nov 2026",
       "slug": "24-hour-trend-window-spot-cultural-moment-before-it-peaks",
@@ -4675,17 +4676,12 @@
       "categoryColor": "#2dd4ff",
       "readTime": "8 min read",
       "title": "What Happens When Your CRM Can Take Action Instead of Just Store Data?",
-      "metaTitle": "What Happens When Your CRM Can Take Action Instead of Just Store Data?",
-      "metaDescription": "For years, businesses have used CRM systems to store customer details, track sales activity, and manage follow-ups. But storing information is only one part of the job.",
+      "metaTitle": "Agentic CRM: When Your CRM Can Take Action",
+      "metaDescription": "CRMs have long stored customer details and tracked follow-ups. Learn what changes when an agentic CRM can act on that data, not just store it.",
       "excerpt": "For years, businesses have used CRM systems to store customer details, track sales activity, and manage follow-ups. But storing information is only one part of the job.",
       "date": "27 Oct 2026",
       "slug": "agentic-crm-take-action-instead-of-store-data",
       "image": "/images/blog12_1.webp",
-      "author": {
-        "name": "Dharmendra Pandit",
-        "role": "Founder & Head of Strategy",
-        "avatar": "/icon.png"
-      },
       "sections": [
         {
           "type": "paragraph",
@@ -5350,17 +5346,12 @@
       "categoryColor": "#2dd4ff",
       "readTime": "8 min read",
       "title": "Why Does AI Cite One Brand and Ignore Another? The New Battle for Digital Evidence!",
-      "metaTitle": "Why Does AI Cite One Brand and Ignore Another? The New Battle for Digital Evidence!",
+      "metaTitle": "Why AI Cites One Brand and Ignores Another",
       "metaDescription": "Have you ever searched for your brand on ChatGPT, Gemini, or Perplexity and wondered why a competitor keeps getting mentioned while your business gets ignored?",
       "excerpt": "Have you ever searched for your brand on ChatGPT, Gemini, or Perplexity and wondered why a competitor keeps getting mentioned while your business gets ignored?",
       "date": "27 Oct 2026",
       "slug": "why-ai-cites-one-brand-ignores-another-digital-evidence",
       "image": "/images/blog11_1.webp",
-      "author": {
-        "name": "Dharmendra Pandit",
-        "role": "Founder & Head of Strategy",
-        "avatar": "/icon.png"
-      },
       "sections": [
         {
           "type": "paragraph",
@@ -6158,17 +6149,12 @@
       "categoryColor": "#fbbf24",
       "readTime": "8 min read",
       "title": "Can AI Actually Understand What People Mean Online? The Problem With Sentiment Scores!",
-      "metaTitle": "Can AI Actually Understand What People Mean Online? The Problem With Sentiment Scores!",
+      "metaTitle": "AI Sentiment Analysis: Why Sentiment Scores Mislead",
       "metaDescription": "AI sentiment analysis can tell you whether an online comment sounds positive, negative, or neutral. But can it actually understand what a person means?",
       "excerpt": "AI sentiment analysis can tell you whether an online comment sounds positive, negative, or neutral. But can it actually understand what a person means?",
       "date": "27 Oct 2026",
       "slug": "can-ai-understand-what-people-mean-sentiment-scores",
       "image": "/images/blog10_1.webp",
-      "author": {
-        "name": "Dharmendra Pandit",
-        "role": "Founder & Head of Strategy",
-        "avatar": "/icon.png"
-      },
       "sections": [
         {
           "type": "paragraph",
@@ -7109,17 +7095,12 @@
       "categoryColor": "#E8000E",
       "readTime": "8 min read",
       "title": "Your ROAS Looks Great. So Why Isn’t the Business Growing?",
-      "metaTitle": "Your ROAS Looks Great. So Why Isn’t the Business Growing?",
-      "metaDescription": "Your ROAS looks great. Your ad campaigns are bringing in sales, your dashboards show positive numbers, and your marketing team seems to be doing everything right.",
+      "metaTitle": "Great ROAS but No Business Growth? Here's Why",
+      "metaDescription": "Your ROAS looks great and your dashboards look positive, yet the business isn't growing. Learn why ROAS can mislead and what to measure instead.",
       "excerpt": "Your ROAS looks great. Your ad campaigns are bringing in sales, your dashboards show positive numbers, and your marketing team seems to be doing everything right.",
       "date": "27 Oct 2026",
       "slug": "roas-looks-great-why-isnt-business-growing",
       "image": "/images/blog9_1.webp",
-      "author": {
-        "name": "Dharmendra Pandit",
-        "role": "Founder & Head of Strategy",
-        "avatar": "/icon.png"
-      },
       "sections": [
         {
           "type": "paragraph",
@@ -7860,17 +7841,12 @@
       "categoryColor": "#E8000E",
       "readTime": "8 min read",
       "title": "The Ad Creative Arms Race What Happens When Every Brand Can Generate 1,000 Creatives?",
-      "metaTitle": "The Ad Creative Arms Race What Happens When Every Brand Can Generate 1,000 Creatives?",
-      "metaDescription": "AI ad creative testing is changing how brands develop, test, and improve their advertising. A team that once spent days creating a handful of ad variations can now generate hundreds of headlines, visuals, product angles, and video concepts in a much shorter time.",
+      "metaTitle": "AI Ad Creative Testing: The 1,000-Creative Arms Race",
+      "metaDescription": "Generative AI lets brands create hundreds of ad variations fast. Learn how AI ad creative testing works and what still sets winning brands apart.",
       "excerpt": "AI ad creative testing is changing how brands develop, test, and improve their advertising. A team that once spent days creating a handful of ad variations can now generate hundreds of headlines, visuals, product angles, and video concepts in a much shorter time.",
       "date": "8 Oct 2026",
       "slug": "ad-creative-arms-race-generative-ai-creatives",
       "image": "/images/blog8_1.webp",
-      "author": {
-        "name": "Dharmendra Pandit",
-        "role": "Founder & Head of Strategy",
-        "avatar": "/icon.png"
-      },
       "sections": [
         {
           "type": "paragraph",
@@ -8478,17 +8454,12 @@
       "categoryColor": "#a78bfa",
       "readTime": "8 min read",
       "title": "Brand vs Performance Is an Old Debate. The Real Question Is Who Owns the Customer Memory?",
-      "metaTitle": "Brand vs Performance Is an Old Debate. The Real Question Is Who Owns the Customer Memory?",
-      "metaDescription": "Brand and performance marketing have often been treated as two separate activities. One builds awareness and trust, while the other drives clicks, leads, and sales. But the real value comes when both work together.",
+      "metaTitle": "Brand vs Performance: Who Owns Customer Memory?",
+      "metaDescription": "Brand and performance marketing are often run separately. Learn why the real question is who owns customer memory, and how both work together.",
       "excerpt": "Brand and performance marketing have often been treated as two separate activities. One builds awareness and trust, while the other drives clicks, leads, and sales. But the real value comes when both work together.",
       "date": "8 Oct 2026",
       "slug": "brand-vs-performance-who-owns-customer-memory",
       "image": "/images/blog7_1.webp",
-      "author": {
-        "name": "Dharmendra Pandit",
-        "role": "Founder & Head of Strategy",
-        "avatar": "/icon.png"
-      },
       "sections": [
         {
           "type": "paragraph",
@@ -9135,17 +9106,12 @@
       "categoryColor": "#E8000E",
       "readTime": "7 min read",
       "title": "Blinkit, Zepto, Swiggy Instamart and Amazon Now: Is Quick Commerce Becoming a Media Channel?",
-      "metaTitle": "Blinkit, Zepto, Swiggy Instamart and Amazon Now: Is Quick Commerce Becoming a Media Channel?",
-      "metaDescription": "Quick commerce started with a simple promise. Order what you need, and get it delivered in minutes. Now, apps like Blinkit, Zepto and Swiggy Instamart are changing how people discover products, compare brands and make buying decisions.",
+      "metaTitle": "Quick Commerce Marketing: Blinkit, Zepto, Instamart",
+      "metaDescription": "Blinkit, Zepto, Swiggy Instamart and Amazon now shape how people find and compare products. Learn how quick commerce is becoming a media channel.",
       "excerpt": "Quick commerce started with a simple promise. Order what you need, and get it delivered in minutes. Now, apps like Blinkit, Zepto and Swiggy Instamart are changing how people discover products, compare brands and make buying decisions.",
       "date": "8 Oct 2026",
       "slug": "quick-commerce-media-channel-blinkit-zepto-swiggy-amazon",
       "image": "/images/blog6_1.webp",
-      "author": {
-        "name": "Dharmendra Pandit",
-        "role": "Founder & Head of Strategy",
-        "avatar": "/icon.png"
-      },
       "sections": [
         {
           "type": "heading",
@@ -9639,17 +9605,12 @@
       "categoryColor": "#fbbf24",
       "readTime": "8 min read",
       "title": "Google Results Are No Longer the Only Reputation Layer: Welcome to AI Reputation Management!",
-      "metaTitle": "Google Results Are No Longer the Only Reputation Layer: Welcome to AI Reputation Management!",
-      "metaDescription": "People no longer rely only on Google search results to decide whether a brand is trustworthy. Explore AI reputation management, GEO ORM, and how to maintain brand credibility in AI answers.",
+      "metaTitle": "AI Reputation Management: Beyond Google Results",
+      "metaDescription": "People no longer judge brands by Google results alone. Learn how AI reputation management and GEO ORM keep your brand credible in AI answers.",
       "excerpt": "People no longer rely only on Google search results to decide whether a brand is trustworthy. Explore AI reputation management, GEO ORM, and how to maintain brand credibility in AI answers.",
       "date": "8 Oct 2026",
       "slug": "google-results-no-longer-only-reputation-layer-ai-reputation-management",
       "image": "/images/blog5_1.webp",
-      "author": {
-        "name": "Dharmendra Pandit",
-        "role": "Founder & Head of Strategy",
-        "avatar": "/icon.png"
-      },
       "sections": [
         {
           "type": "paragraph",
@@ -10306,17 +10267,12 @@
       "categoryColor": "#a78bfa",
       "readTime": "8 min read",
       "title": "The Marketing Agent Is Here: What Should Brands Actually Let AI Do?",
-      "metaTitle": "The Marketing Agent Is Here: What Should Brands Actually Let AI Do?",
+      "metaTitle": "AI Marketing Agents: What Should Brands Let AI Do?",
       "metaDescription": "AI agents for marketing are moving from experiments to everyday work. What should we actually allow an AI agent to do without asking a human every five minutes?",
       "excerpt": "AI agents for marketing are moving from experiments to everyday work. What should we actually allow an AI agent to do without asking a human every five minutes?",
       "date": "8 Oct 2026",
       "slug": "the-marketing-agent-is-here-what-should-brands-let-ai-do",
       "image": "/images/blog4_1.webp",
-      "author": {
-        "name": "Dharmendra Pandit",
-        "role": "Founder & Head of Strategy",
-        "avatar": "/icon.png"
-      },
       "sections": [
         {
           "type": "paragraph",
@@ -10761,17 +10717,12 @@
       "categoryColor": "#2dd4ff",
       "readTime": "8 min read",
       "title": "SEO Is No Longer the Whole Search Journey: Where Do Indians Ask AI Instead?",
-      "metaTitle": "SEO Is No Longer the Whole Search Journey: Where Do Indians Ask AI Instead?",
-      "metaDescription": "AI search in India is now becoming part of how people discover information, compare choices and decide what to do next across search engines, AI assistants, maps and marketplaces.",
+      "metaTitle": "Where Do Indians Ask AI Instead of Google Search?",
+      "metaDescription": "Indians now search across Google, AI assistants, maps and marketplaces. Learn where people ask AI instead of searching, and what it means for SEO.",
       "excerpt": "AI search in India is now becoming part of how people discover information, compare choices and decide what to do next across search engines, AI assistants, maps and marketplaces.",
       "date": "8 Oct 2026",
       "slug": "where-do-indians-ask-ai-instead-of-seo",
       "image": "/images/blog3_1.webp",
-      "author": {
-        "name": "Dharmendra Pandit",
-        "role": "Founder & Head of Strategy",
-        "avatar": "/icon.png"
-      },
       "sections": [
         {
           "type": "paragraph",
@@ -11181,17 +11132,12 @@
       "categoryColor": "#fbbf24",
       "readTime": "7 min read",
       "title": "Social Listening Is Becoming AI Consumer Intelligence - Here’s What Changes!",
-      "metaTitle": "7 Powerful Ways AI Social Listening Turns Conversations Into Consumer Intelligence",
-      "metaDescription": "Discover how AI social listening turns millions of conversations into consumer intelligence, themes, needs and early signals for smarter marketing and product decisions.",
+      "metaTitle": "AI Social Listening for Consumer Intelligence",
+      "metaDescription": "AI social listening turns millions of conversations into consumer intelligence: themes, needs and early signals for smarter marketing decisions.",
       "excerpt": "Discover how AI social listening turns millions of conversations into consumer intelligence, themes, needs and early signals for smarter marketing and product decisions.",
       "date": "8 Oct 2026",
       "slug": "ai-social-listening-consumer-intelligence",
       "image": "/images/blog2_1.webp",
-      "author": {
-        "name": "Dharmendra Pandit",
-        "role": "Founder & Head of Strategy",
-        "avatar": "/icon.png"
-      },
       "sections": [
         {
           "type": "paragraph",
@@ -11710,17 +11656,12 @@
       "categoryColor": "#E8000E",
       "readTime": "8 min read",
       "title": "Are AI Ad Platforms Making Marketers Better at Performance - or Just Better at Spending?",
-      "metaTitle": "AI Ad Platforms in 2026: Ways They Change Performance Marketing",
-      "metaDescription": "Are AI ad platforms making marketers better or just spending faster? Explore AI performance marketing, automated bidding, AI optimisation, and smarter paid media.",
+      "metaTitle": "AI Ad Platforms: Better Performance or More Spend?",
+      "metaDescription": "Are AI ad platforms making marketers better or just spending faster? Explore AI performance marketing, automated bidding and smarter paid media.",
       "excerpt": "Are AI ad platforms making marketers better or just spending faster? Explore AI performance marketing, automated bidding, AI optimisation, and smarter paid media.",
       "date": "8 Oct 2026",
       "slug": "ai-ad-platforms-performance-vs-spending",
       "image": "/images/blog1_1.webp",
-      "author": {
-        "name": "Dharmendra Pandit",
-        "role": "Founder & Head of Strategy",
-        "avatar": "/icon.png"
-      },
       "sections": [
         {
           "type": "paragraph",

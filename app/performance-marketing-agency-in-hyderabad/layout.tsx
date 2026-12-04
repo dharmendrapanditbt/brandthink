@@ -4,7 +4,7 @@ import { Outfit, Montserrat, Kanit } from 'next/font/google';
 import '@/styles/landing.css';
 
 export const metadata: Metadata = {
-  title: 'Best Performance Marketing Agency in Hyderabad | Get A Quote Now',
+  title: 'Best Performance Marketing Agency in Hyderabad',
   description:
     'Top performance marketing agency in Hyderabad delivering measurable ROI through Google Ads, Meta Ads, and data-driven paid media campaigns.',
   robots: {
@@ -18,19 +18,12 @@ export const metadata: Metadata = {
   openGraph: {
     locale: 'en_US',
     type: 'article',
-    title: 'Best Performance Marketing Agency in Hyderabad | Get A Quote Now',
+    title: 'Best Performance Marketing Agency in Hyderabad',
     description:
       'Top performance marketing agency in Hyderabad delivering measurable ROI through Google Ads, Meta Ads, and data-driven paid media campaigns.',
     url: 'https://thebrandthink.com/performance-marketing-agency-in-hyderabad/',
     siteName: 'BrandThink',
-    images: [
-      {
-        url: 'https://thebrandthink.com/wp-content/uploads/2026/04/Google-Review-Logo-scaled.png',
-        width: 2560,
-        height: 1440,
-        type: 'image/png',
-      },
-    ],
+    images: [{ url: '/og-image.jpg', width: 1200, height: 630 }],
   },
   twitter: { card: 'summary_large_image' },
   icons: { icon: '/icon.png', shortcut: '/icon.png', apple: '/icon.png' },

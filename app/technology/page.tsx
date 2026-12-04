@@ -14,6 +14,7 @@ export const metadata: Metadata = {
     description:
       "Sentinel — BrandThink's proprietary narrative and reputation intelligence engine. Sentiment, press intelligence, crisis alerting, and AI-drafted counter-narratives.",
     url: "/technology",
+    images: ["/og-image.jpg"],
   },
 };
 

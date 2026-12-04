@@ -12,6 +12,7 @@ export const metadata: Metadata = {
     description:
       "Join BrandThink. We're hiring strategists, creatives, and growth marketers who want to build systems that turn attention into revenue.",
     url: "/careers",
+    images: ["/og-image.jpg"],
   },
 };
 

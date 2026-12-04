@@ -21,5 +21,13 @@
     { "label": "Technology", "href": "/technology" },
     { "label": "Services", "href": "/services" },
     { "label": "About", "href": "/about" }
+  ],
+  "locationPages": [
+    { "label": "India", "href": "/performance-marketing-agency-in-india" },
+    { "label": "Mumbai", "href": "/performance-marketing-agency-in-mumbai" },
+    { "label": "Bangalore", "href": "/performance-marketing-agency-in-bangalore" },
+    { "label": "Gurugram", "href": "/performance-marketing-agency-in-gurugram" },
+    { "label": "Hyderabad", "href": "/performance-marketing-agency-in-hyderabad" },
+    { "label": "Pune", "href": "/performace-marketing-agency-in-pune" }
   ]
 }

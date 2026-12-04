@@ -17,6 +17,7 @@ export const metadata: Metadata = {
     description:
       "Real growth systems, real outcomes. See how BrandThink helped brands fix rising CAC, weak pipelines, and stalled growth.",
     url: "/case-studies",
+    images: ["/og-image.jpg"],
   },
 };
 

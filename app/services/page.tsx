@@ -15,6 +15,7 @@ export const metadata: Metadata = {
     description:
       "MarTech, Brand, Media, and Production — the four connected capabilities BrandThink uses to build growth infrastructure.",
     url: "/services",
+    images: ["/og-image.jpg"],
   },
 };
 

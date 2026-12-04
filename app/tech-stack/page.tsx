@@ -22,6 +22,7 @@ export const metadata: Metadata = {
     description:
       "The tools and platforms BrandThink uses to build growth infrastructure — analytics, automation, creative, and AI tooling.",
     url: "/tech-stack",
+    images: ["/og-image.jpg"],
   },
 };
 

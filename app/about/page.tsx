@@ -14,6 +14,7 @@ export const metadata: Metadata = {
     description:
       "BrandThink is a growth infrastructure partner for ambitious brands — meet the team behind the work.",
     url: "/about",
+    images: ["/og-image.jpg"],
   },
 };
 

@@ -7,6 +7,8 @@ import CaseStudyVisual from "@/components/sections/CaseStudyVisual";
 import Reveal from "@/components/ui/Reveal";
 import AnimatedCounter from "@/components/ui/AnimatedCounter";
 
+const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? "https://thebrandthink.com";
+
 export function generateStaticParams() {
   return caseStudies.map((study) => ({ slug: study.slug }));
 }
@@ -24,7 +26,7 @@ export async function generateMetadata({
   }
 
   const title = `${study.title} — ${study.project}`;
-  const description = study.solution;
+  const description = study.metaDescription;
   const url = `/case-studies/${study.slug}`;
   const image = study.heroImage || "/og-image.jpg";
 
@@ -62,8 +64,22 @@ export default async function CaseStudyDetailPage({
 
   const otherStudies = caseStudies.filter((item) => item.slug !== slug);
 
+  const breadcrumbJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      { "@type": "ListItem", position: 1, name: "Home", item: `${SITE_URL}/` },
+      { "@type": "ListItem", position: 2, name: "Case Studies", item: `${SITE_URL}/case-studies/` },
+      { "@type": "ListItem", position: 3, name: study.title, item: `${SITE_URL}/case-studies/${study.slug}/` },
+    ],
+  };
+
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
+      />
       {study.heroImage ? (
         <div className="relative w-full overflow-hidden bg-dark-grey pt-20">
           {/* eslint-disable-next-line @next/next/no-img-element */}

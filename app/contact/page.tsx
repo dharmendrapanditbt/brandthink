@@ -12,6 +12,7 @@ export const metadata: Metadata = {
     description:
       "Get in touch with BrandThink. Tell us about your growth goals and we'll get back to you with a clear path forward.",
     url: "/contact",
+    images: ["/og-image.jpg"],
   },
 };
 

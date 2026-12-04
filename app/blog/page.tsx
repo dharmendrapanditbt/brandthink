@@ -16,6 +16,7 @@ export const metadata: Metadata = {
     description:
       "The marketing landscape keeps moving. Here, we explore the thinking, technology and changing behaviours that are rewriting the rules of modern marketing.",
     url: "/blog",
+    images: ["/og-image.jpg"],
   },
 };
 
