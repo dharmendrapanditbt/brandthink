@@ -35,15 +35,17 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
 
   if (!post) {
     return {
-      title: "Post Not Found | BrandThink",
+      title: { absolute: "Post Not Found | BrandThink" },
     };
   }
 
+  // The title already ends in "| BrandThink", so skip the layout's
+  // "%s | BrandThink" template.
   const title = post.metaTitle ? `${post.metaTitle} | BrandThink` : `${post.title} | BrandThink Blog`;
   const description = post.metaDescription || post.excerpt;
 
   return {
-    title,
+    title: { absolute: title },
     description,
     alternates: { canonical: `/blog/${post.slug}` },
     openGraph: {
