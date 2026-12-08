@@ -96,7 +96,7 @@ export default function BlogPostClient({ post, relatedPosts }: BlogPostClientPro
 
   const [copied, setCopied] = useState(false);
 
-  // Mobile Book a Call bar: shown once the header image has scrolled away,
+  // Sticky Book a Call bar: shown once the header image has scrolled away,
   // hidden again once the end-of-article CTA comes into view.
   const imageRef = useRef<HTMLDivElement>(null);
   const endCtaRef = useRef<HTMLDivElement>(null);
@@ -413,9 +413,9 @@ export default function BlogPostClient({ post, relatedPosts }: BlogPostClientPro
         </Reveal>
       </section>
 
-      {/* Mobile-only Book a Call bar (desktop already has it in the navbar) */}
+      {/* Sticky Book a Call bar */}
       <div
-        className={`fixed inset-x-0 bottom-0 z-40 flex justify-center border-t border-grey-1 bg-dark-grey/90 px-6 pt-3 pb-[calc(0.75rem+env(safe-area-inset-bottom))] backdrop-blur transition-[translate,visibility] duration-300 motion-reduce:transition-none md:hidden ${
+        className={`fixed inset-x-0 bottom-0 z-40 flex justify-center border-t border-grey-1 bg-dark-grey/90 px-6 pt-3 pb-[calc(0.75rem+env(safe-area-inset-bottom))] backdrop-blur transition-[translate,visibility] duration-300 motion-reduce:transition-none ${
           showStickyCta ? "visible translate-y-0" : "invisible translate-y-full"
         }`}
       >
