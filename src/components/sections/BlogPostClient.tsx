@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { motion, useScroll, useSpring } from "framer-motion";
 import Reveal from "@/components/ui/Reveal";
@@ -96,6 +96,29 @@ export default function BlogPostClient({ post, relatedPosts }: BlogPostClientPro
 
   const [copied, setCopied] = useState(false);
 
+  // Mobile Book a Call bar: shown once the header image has scrolled away,
+  // hidden again once the end-of-article CTA comes into view.
+  const imageRef = useRef<HTMLDivElement>(null);
+  const endCtaRef = useRef<HTMLDivElement>(null);
+  const [showStickyCta, setShowStickyCta] = useState(false);
+
+  useEffect(() => {
+    const update = () => {
+      if (!imageRef.current || !endCtaRef.current) return;
+      const pastImage = imageRef.current.getBoundingClientRect().bottom < 0;
+      const beforeEndCta =
+        endCtaRef.current.getBoundingClientRect().top > window.innerHeight;
+      setShowStickyCta(pastImage && beforeEndCta);
+    };
+    update();
+    window.addEventListener("scroll", update, { passive: true });
+    window.addEventListener("resize", update);
+    return () => {
+      window.removeEventListener("scroll", update);
+      window.removeEventListener("resize", update);
+    };
+  }, []);
+
   const handleShare = () => {
     if (typeof window !== "undefined") {
       navigator.clipboard.writeText(window.location.href);
@@ -166,6 +189,7 @@ export default function BlogPostClient({ post, relatedPosts }: BlogPostClientPro
 
       {/* Featured Header Image */}
       <motion.div
+        ref={imageRef}
         initial={{ opacity: 0, y: 30 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.8, delay: 1.35 }}
@@ -285,7 +309,7 @@ export default function BlogPostClient({ post, relatedPosts }: BlogPostClientPro
         </div>
 
         {/* CTA right after the article text: opens the Book a Call popup */}
-        <div className="mt-12">
+        <div ref={endCtaRef} className="mt-12">
           <CaseStudiesCTA />
         </div>
 
@@ -388,6 +412,15 @@ export default function BlogPostClient({ post, relatedPosts }: BlogPostClientPro
           <CaseStudiesCTA label="Book Your Strategy Call →" />
         </Reveal>
       </section>
+
+      {/* Mobile-only Book a Call bar (desktop already has it in the navbar) */}
+      <div
+        className={`fixed inset-x-0 bottom-0 z-40 flex justify-center border-t border-grey-1 bg-dark-grey/90 px-6 pt-3 pb-[calc(0.75rem+env(safe-area-inset-bottom))] backdrop-blur transition-[translate,visibility] duration-300 motion-reduce:transition-none md:hidden ${
+          showStickyCta ? "visible translate-y-0" : "invisible translate-y-full"
+        }`}
+      >
+        <CaseStudiesCTA />
+      </div>
     </article>
   );
 }
