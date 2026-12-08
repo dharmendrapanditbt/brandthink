@@ -284,6 +284,11 @@ export default function BlogPostClient({ post, relatedPosts }: BlogPostClientPro
           )}
         </div>
 
+        {/* CTA right after the article text: opens the Book a Call popup */}
+        <div className="mt-12">
+          <CaseStudiesCTA />
+        </div>
+
         {/* Footer Navigation within Article */}
         <div className="mt-16 border-t border-grey-1 pt-8 flex flex-wrap items-center justify-between gap-4">
           <Link
