@@ -42,6 +42,8 @@ const nextConfig: NextConfig = {
       { source: "/blogs/", destination: "/blog/", permanent: true },
       { source: "/our-portfolio/", destination: "/case-studies/", permanent: true },
       { source: "/project_cat/our-projects/", destination: "/case-studies/", permanent: true },
+      // The services overview page was removed; each service keeps its own page.
+      { source: "/services/", destination: "/", permanent: true },
     ];
   },
 };

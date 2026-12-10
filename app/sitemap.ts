@@ -22,7 +22,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "",
     "/case-studies",
     "/blog",
-    "/services",
     "/technology",
     "/tech-stack",
     "/about",

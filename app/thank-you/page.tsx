@@ -71,7 +71,7 @@ export default function ThankYouPage() {
                 {[
                   { label: 'Home', href: 'https://thebrandthink.com/' },
                   { label: 'About', href: 'https://thebrandthink.com/about/' },
-                  { label: 'Services', href: 'https://thebrandthink.com/services/' },
+                  { label: 'Services', href: 'https://thebrandthink.com/' },
                   { label: 'Case Studies', href: 'https://thebrandthink.com/case-studies/' },
                   { label: 'Contact', href: 'https://thebrandthink.com/contact/' },
                 ].map(l => (

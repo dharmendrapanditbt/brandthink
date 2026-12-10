@@ -73,8 +73,8 @@ export default function Navbar() {
         <div className="hidden gap-10 text-sm uppercase tracking-[0.1em] text-light-grey md:flex">
           {navLinks.map((link) =>
             link.href === "/services" ? (
-              // Services opens a dropdown of every service on hover or
-              // keyboard focus; the link itself still goes to /services.
+              // Services only opens a dropdown of every service on hover or
+              // keyboard focus; it is not a link itself.
               <div
                 key={link.label}
                 className="relative"
@@ -90,10 +90,10 @@ export default function Navbar() {
                   if (e.key === "Escape") setServicesOpen(false);
                 }}
               >
-                <Link
-                  href={link.href}
+                <button
+                  type="button"
                   aria-expanded={servicesOpen}
-                  className="nav-underline inline-flex items-center gap-1 transition-colors hover:text-white"
+                  className="nav-underline inline-flex items-center gap-1 uppercase transition-colors hover:text-white"
                 >
                   {link.label}
                   <ChevronDown
@@ -103,7 +103,7 @@ export default function Navbar() {
                       servicesOpen ? "rotate-180" : ""
                     }`}
                   />
-                </Link>
+                </button>
 
                 {/* Always rendered (hidden when closed) so crawlers see the
                     service links in the HTML. pt bridges the gap down to the
@@ -197,16 +197,23 @@ export default function Navbar() {
         <div className="flex flex-col gap-1 border-t border-grey-1 bg-dark-grey px-6 py-6 md:hidden">
           {navLinks.map((link) => (
             <Fragment key={link.label}>
-              <Link
-                href={link.href}
-                onClick={(e) => {
-                  setIsOpen(false);
-                  handleNavLinkClick(e, link.href);
-                }}
-                className="py-3 text-sm uppercase tracking-[0.1em] text-light-grey transition-colors hover:text-white"
-              >
-                {link.label}
-              </Link>
+              {link.href === "/services" ? (
+                // A plain heading over the list of services, not a link.
+                <span className="py-3 text-sm uppercase tracking-[0.1em] text-light-grey">
+                  {link.label}
+                </span>
+              ) : (
+                <Link
+                  href={link.href}
+                  onClick={(e) => {
+                    setIsOpen(false);
+                    handleNavLinkClick(e, link.href);
+                  }}
+                  className="py-3 text-sm uppercase tracking-[0.1em] text-light-grey transition-colors hover:text-white"
+                >
+                  {link.label}
+                </Link>
+              )}
 
               {link.href === "/services" && (
                 <div className="mb-2 flex flex-col border-l border-grey-1 pl-4">

@@ -23,7 +23,6 @@ export function GET() {
     "## Pages",
     "",
     `- [Home](${SITE_URL}/): Overview of BrandThink's growth systems for modern brands`,
-    `- [Services](${SITE_URL}/services/): ${capabilities.items.map((item) => item.title).join(", ")}`,
     `- [Case Studies](${SITE_URL}/case-studies/): Real client work — ${caseStudies.map((study) => study.project).join(", ")}`,
     `- [Blog](${SITE_URL}/blog/): ${blogData.intro}`,
     `- [Technology](${SITE_URL}/technology/): Tech stack and MarTech capabilities`,

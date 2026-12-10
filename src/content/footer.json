@@ -14,7 +14,7 @@
   ],
   "company": [
     { "label": "About Us", "href": "/about" },
-    { "label": "Our Services", "href": "/services" },
+    { "label": "Our Services", "href": "/" },
     { "label": "Case Studies", "href": "/case-studies" },
     { "label": "Technology", "href": "/technology" },
     { "label": "Blog", "href": "/blog" },

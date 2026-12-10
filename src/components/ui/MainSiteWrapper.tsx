@@ -31,10 +31,9 @@ export default function MainSiteWrapper({ children }: { children: React.ReactNod
     <div className="border-l-4 border-bt-red">
       <BookCallModalProvider>
         <Navbar />
-        {/* One site-wide cursor effect, tuned to match the About page */}
+        {/* One site-wide cursor effect, in a random colour on each move */}
         <SplashCursor
-          RAINBOW_MODE={false}
-          COLOR="#460000"
+          RAINBOW_MODE={true}
           CURL={1}
           SPLAT_RADIUS={0.2}
           SPLAT_FORCE={8000}

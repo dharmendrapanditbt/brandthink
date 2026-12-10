@@ -13,6 +13,7 @@ import {
   type LucideIcon,
 } from "lucide-react";
 import DecryptText from "@/components/ui/DecryptText";
+import { serviceLinks } from "@/lib/services";
 import HoverFlipText from "@/components/ui/HoverFlipText";
 import content from "@/content/problem.json";
 
@@ -135,7 +136,7 @@ export default function Problem() {
 
           <div className="shrink-0">
             <Link
-              href="/services"
+              href={serviceLinks[0].href}
               className="btn-brand inline-block bg-bt-red text-white"
             >
               <HoverFlipText text="Go to Our Services" />
