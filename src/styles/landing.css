@@ -52,11 +52,12 @@
 .btl-root span, .btl-root a { overflow-wrap: break-word; }
 
 /* ── Restore native cursor — globals.css hides it for the custom-cursor
-   component, but that component is not rendered on the landing page ── */
+   component, but that component is not rendered on the landing page.
+   globals.css uses !important, so these need it too to win. ── */
 @media (hover: hover) and (pointer: fine) {
   .btl-root,
   .btl-root * {
-    cursor: auto;
+    cursor: auto !important;
   }
   .btl-root a,
   .btl-root button,
@@ -64,11 +65,11 @@
   .btl-root select,
   .btl-root input[type="submit"],
   .btl-root input[type="button"] {
-    cursor: pointer;
+    cursor: pointer !important;
   }
   .btl-root input:not([type="submit"]):not([type="button"]),
   .btl-root textarea {
-    cursor: text;
+    cursor: text !important;
   }
 }
 

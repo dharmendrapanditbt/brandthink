@@ -95,6 +95,14 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationJsonLd) }}
         />
         <meta name="google-site-verification" content="nI0TddYUZly_iSURipKMF1KNsC6yNlQ9t-LjhVtrDho" />
+        {/* Microsoft Clarity (zqqxtruwv4) — session recordings and heatmaps for every page */}
+        <Script id="ms-clarity" strategy="afterInteractive">{`
+  (function(c,l,a,r,i,t,y){
+      c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+      t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+      y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+  })(window, document, "clarity", "script", "zqqxtruwv4");
+`}</Script>
       </head>
       {/* Browser extensions like Grammarly add attributes to <body> before
           React loads; this stops that from showing as a hydration error. */}

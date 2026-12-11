@@ -135,22 +135,12 @@ function LeadForm({ primary = false, budgetOptions, location }: { primary?: bool
 
 /* ══ NAV ══════════════════════════════════════════════════════ */
 function Nav() {
-  const [open, setOpen] = useState(false);
-  const links = [{ label: 'About Us', href: '#about_us' }, { label: 'Services', href: '#services' }, { label: 'Our Clients', href: '#client' }];
   return (
     <nav className="btl-nav">
       <div className="btl-nav-inner">
-        <a href="#" className="btl-logo"><img src="/images/BrandThink_Logo.png" alt="BrandThink" /></a>
-        <ul className="btl-links">{links.map(l => <li key={l.label}><a href={l.href}>{l.label}</a></li>)}</ul>
+        <a href="#" className="btl-logo"><img src="/brandthink-logo.webp" alt="BrandThink" /></a>
         <a href="#form" className="btl-nav-cta">Get a Free Quote now</a>
-        <button className="btl-burger" onClick={() => setOpen(o => !o)} aria-label="Menu"><span /><span /><span /></button>
       </div>
-      {open && (
-        <div className="btl-mob">
-          {links.map(l => <a key={l.label} href={l.href} onClick={() => setOpen(false)}>{l.label}</a>)}
-          <a href="#form" className="btl-nav-cta" style={{ width: 'fit-content' }}>Get a Free Quote now</a>
-        </div>
-      )}
     </nav>
   );
 }
@@ -427,7 +417,7 @@ function FaqAndBooking({ config }: { config: LandingConfig }) {
 /* ══ ROOT EXPORT ══════════════════════════════════════════════════ */
 export default function LandingPage({ config }: { config: LandingConfig }) {
   return (
-    <div className="btl-root">
+    <div className="btl-root btl-site">
       <Nav />
       <Hero config={config} />
       <About config={config} />

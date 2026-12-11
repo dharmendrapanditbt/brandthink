@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 import Script from 'next/script';
-import { Outfit, Montserrat, Kanit } from 'next/font/google';
 import '@/styles/landing.css';
+import '@/styles/landing-site.css';
 
 export const metadata: Metadata = {
   title: 'Thank You - BrandThink',
@@ -20,13 +20,11 @@ export const metadata: Metadata = {
   twitter: { card: 'summary_large_image' },
 };
 
-const outfit = Outfit({ subsets: ['latin'], variable: '--font-o', weight: ['300','400','500','600','700'], display: 'swap' });
-const montserrat = Montserrat({ subsets: ['latin'], variable: '--font-m', weight: ['400','500','600','700'], display: 'swap' });
-const kanit = Kanit({ subsets: ['latin'], variable: '--font-k', weight: ['300','400','500','600','700'], display: 'swap' });
-
+// The page uses the main site's fonts (Bebas Neue + DM Sans, loaded by the
+// root layout), so this layout loads no fonts of its own.
 export default function ThankYouLayout({ children }: { children: React.ReactNode }) {
   return (
-    <div className={`${outfit.variable} ${montserrat.variable} ${kanit.variable}`}>
+    <div>
       {/* ── Base tracking (must load before conversion events below) ── */}
       <Script strategy="afterInteractive" src="https://www.googletagmanager.com/gtag/js?id=AW-11298616134" />
       <Script id="gads-init" strategy="afterInteractive">{`
@@ -51,17 +49,6 @@ export default function ThankYouLayout({ children }: { children: React.ReactNode
         <img height="1" width="1" style={{ display: 'none' }} alt=""
           src="https://www.facebook.com/tr?id=1022067106009344&ev=PageView&noscript=1" />
       </noscript>
-
-      <Script id="ms-clarity" strategy="afterInteractive">{`
-        (function(c,l,a,r,i,t,y){
-          c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
-          t=l.createElement(r);t.async=1;
-          t.src="https://www.clarity.ms/tag/"+i;
-          y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
-        })(window,document,"clarity","script","trj305ams6");
-      `}</Script>
-
-
 
       {/* ── Conversion events — fire only on this thank-you page ── */}
       <Script id="gads-conversion" strategy="afterInteractive">{`
