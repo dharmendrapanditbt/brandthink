@@ -1,6 +1,13 @@
 'use client';
 
-import React, { useState } from 'react';
+import React, { useState, useId } from 'react';
+import {
+  cleanPhoneInput,
+  focusFirstError,
+  text,
+  validateLandingLead,
+  type FieldErrors,
+} from '@/lib/formValidation';
 import { useRouter } from 'next/navigation';
 
 /* ══════════════════════════════════════════════════════════
@@ -106,30 +113,52 @@ const IcoCircleArrow = ({ up }: { up: boolean }) => (
   </svg>
 );
 
+/* Reads the lead form (its field names are the ones Zoho used) into the values the API checks. */
+function readLeadForm(form: HTMLFormElement) {
+  const data = new FormData(form);
+  return {
+    name: text(data.get('Last Name')),
+    email: text(data.get('Email')),
+    phone: text(data.get('Mobile')),
+    company: text(data.get('Company')),
+    budget: text(data.get('LEADCF1')),
+    message: text(data.get('Description')),
+  };
+}
+
 /* ══════════════════════════════════════════════════════════
    LEAD FORM — server-side POST to /api/lead → Zoho CRM
    ══════════════════════════════════════════════════════════ */
 function LeadForm({ primary = false }: { primary?: boolean }) {
   const [status, setStatus] = useState<'idle' | 'sending' | 'error'>('idle');
+  const [errors, setErrors] = useState<FieldErrors>({});
+  // Messages update as people type only after they have tried to send once.
+  const [tried, setTried] = useState(false);
+  const uid = useId(); // a page has two of these forms, so message ids must differ
+  const invalid = (key: string) => ({
+    'aria-invalid': !!errors[key],
+    'aria-describedby': errors[key] ? `${uid}-${key}` : undefined,
+  });
+  const message = (key: string) => errors[key] ? <p className="btl-err" id={`${uid}-${key}`}>{errors[key]}</p> : null;
   const router = useRouter();
 
   async function handleSubmit(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault();
     const form = e.currentTarget;
-    const data = new FormData(form);
+    const values = readLeadForm(form);
+    const found = validateLandingLead(values);
+    setTried(true);
+    setErrors(found);
+    if (Object.keys(found).length > 0) {
+      focusFirstError(form);
+      return;
+    }
     setStatus('sending');
     try {
       const res = await fetch('/api/lead', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({
-          name: data.get('Last Name'),
-          email: data.get('Email'),
-          phone: data.get('Mobile'),
-          company: data.get('Company'),
-          budget: data.get('LEADCF1'),
-          message: data.get('Description'),
-        }),
+        body: JSON.stringify(values),
       });
       if (!res.ok) throw new Error('Failed');
       router.push('/thank-you/');
@@ -139,36 +168,48 @@ function LeadForm({ primary = false }: { primary?: boolean }) {
   }
 
   return (
-    <form className="btl-form" onSubmit={handleSubmit}>
+    <form
+      className="btl-form"
+      onSubmit={handleSubmit}
+      onChange={(e) => { if (tried) setErrors(validateLandingLead(readLeadForm(e.currentTarget))); }}
+      noValidate
+    >
       <div className="btl-fg">
         <label className="btl-lbl" htmlFor="Last Name">Full Name <span className="btl-req">*</span></label>
-        <input id="Last Name" name="Last Name" className="btl-inp" required maxLength={80} disabled={status === 'sending'} />
+        <input id="Last Name" name="Last Name" className="btl-inp" required maxLength={80} {...invalid('name')} disabled={status === 'sending'} />
+        {message('name')}
       </div>
       <div className="btl-fg">
         <label className="btl-lbl" htmlFor="Email">Email <span className="btl-req">*</span></label>
-        <input id="Email" name="Email" type="email" className="btl-inp" required maxLength={100} disabled={status === 'sending'} />
+        <input id="Email" name="Email" type="email" className="btl-inp" required maxLength={100} {...invalid('email')} disabled={status === 'sending'} />
+        {message('email')}
       </div>
       <div className="btl-fg">
         <label className="btl-lbl" htmlFor="Mobile">Phone Number <span className="btl-req">*</span></label>
-        <input id="Mobile" name="Mobile" type="tel" className="btl-inp" required maxLength={30}
-          pattern="[0-9()#&+*\-=. ]+" title="Only numbers and phone characters are accepted." disabled={status === 'sending'} />
+        <input id="Mobile" name="Mobile" type="tel" inputMode="tel" autoComplete="tel" className="btl-inp" required
+          onChange={(e) => { e.currentTarget.value = cleanPhoneInput(e.currentTarget.value); }}
+          {...invalid('phone')} disabled={status === 'sending'} />
+        {message('phone')}
       </div>
       <div className="btl-fg">
         <label className="btl-lbl" htmlFor="LEADCF1">What&apos;s your monthly budget? <span className="btl-req">*</span></label>
-        <select id="LEADCF1" name="LEADCF1" className="btl-sel" required defaultValue="Below Rs. 1,00,000" disabled={status === 'sending'}>
+        <select id="LEADCF1" name="LEADCF1" className="btl-sel" required defaultValue="Below Rs. 1,00,000" {...invalid('budget')} disabled={status === 'sending'}>
           <option>Below Rs. 1,00,000</option>
           <option>Rs. 1,00,000 - Rs. 5,00,000</option>
           <option>Rs. 5,00,000 - Rs. 10,00,000</option>
           <option>Above Rs. 10,00,000</option>
         </select>
+        {message('budget')}
       </div>
       <div className="btl-fg">
         <label className="btl-lbl" htmlFor="Company">Company Name <span className="btl-req">*</span></label>
-        <input id="Company" name="Company" className="btl-inp" required maxLength={100} disabled={status === 'sending'} />
+        <input id="Company" name="Company" className="btl-inp" required maxLength={100} {...invalid('company')} disabled={status === 'sending'} />
+        {message('company')}
       </div>
       <div className="btl-fg">
         <label className="btl-lbl" htmlFor="Description">Tell Us About Your Project <span className="btl-req">*</span></label>
-        <textarea id="Description" name="Description" className="btl-ta" rows={4} required disabled={status === 'sending'} />
+        <textarea id="Description" name="Description" className="btl-ta" rows={4} required {...invalid('message')} disabled={status === 'sending'} />
+        {message('message')}
       </div>
       {status === 'error' && (
         <p style={{ color: '#e53e3e', fontSize: '0.85rem', marginBottom: '0.75rem' }}>

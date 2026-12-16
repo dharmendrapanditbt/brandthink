@@ -11,7 +11,15 @@ import {
 import { AnimatePresence, motion } from "framer-motion";
 import { X } from "lucide-react";
 import HoverFlipText from "@/components/ui/HoverFlipText";
+import FieldError, { fieldClass } from "@/components/ui/FieldError";
 import { getLenisInstance } from "@/lib/lenis";
+import {
+  cleanPhoneInput,
+  focusFirstError,
+  text,
+  validateStrategyCall,
+  type FieldErrors,
+} from "@/lib/formValidation";
 
 const BookCallModalContext = createContext<{ open: () => void } | null>(null);
 
@@ -31,9 +39,23 @@ const timeSlots = [
 
 type Status = "idle" | "sending" | "sent" | "error";
 
+function readForm(form: HTMLFormElement) {
+  const data = new FormData(form);
+  return {
+    name: text(data.get("name")),
+    email: text(data.get("email")),
+    phone: text(data.get("phone")),
+    company: text(data.get("company")),
+    preferredTime: text(data.get("preferredTime")),
+  };
+}
+
 export function BookCallModalProvider({ children }: { children: ReactNode }) {
   const [isOpen, setIsOpen] = useState(false);
   const [status, setStatus] = useState<Status>("idle");
+  const [errors, setErrors] = useState<FieldErrors>({});
+  // Messages update as people type only after they have tried to send once.
+  const [tried, setTried] = useState(false);
 
   useEffect(() => {
     if (!isOpen) return;
@@ -68,6 +90,12 @@ export function BookCallModalProvider({ children }: { children: ReactNode }) {
     };
   }, [isOpen]);
 
+  function open() {
+    setErrors({});
+    setTried(false);
+    setIsOpen(true);
+  }
+
   function close() {
     setIsOpen(false);
     setStatus("idle");
@@ -77,7 +105,14 @@ export function BookCallModalProvider({ children }: { children: ReactNode }) {
     e.preventDefault();
 
     const form = e.currentTarget;
-    const data = new FormData(form);
+    const values = readForm(form);
+    const found = validateStrategyCall(values);
+    setTried(true);
+    setErrors(found);
+    if (Object.keys(found).length > 0) {
+      focusFirstError(form);
+      return;
+    }
 
     setStatus("sending");
 
@@ -85,13 +120,7 @@ export function BookCallModalProvider({ children }: { children: ReactNode }) {
       const res = await fetch("/api/strategy-call", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          name: data.get("name"),
-          email: data.get("email"),
-          phone: data.get("phone"),
-          company: data.get("company"),
-          preferredTime: data.get("preferredTime"),
-        }),
+        body: JSON.stringify(values),
       });
 
       if (!res.ok) throw new Error("Failed");
@@ -103,7 +132,7 @@ export function BookCallModalProvider({ children }: { children: ReactNode }) {
   }
 
   return (
-    <BookCallModalContext.Provider value={{ open: () => setIsOpen(true) }}>
+    <BookCallModalContext.Provider value={{ open }}>
       {children}
 
       <AnimatePresence>
@@ -171,7 +200,14 @@ export function BookCallModalProvider({ children }: { children: ReactNode }) {
                     what's on your mind, and let's start a conversation.
                   </p>
 
-                  <form onSubmit={handleSubmit} className="space-y-6">
+                  <form
+                    onSubmit={handleSubmit}
+                    onChange={(e) => {
+                      if (tried) setErrors(validateStrategyCall(readForm(e.currentTarget)));
+                    }}
+                    noValidate
+                    className="space-y-6"
+                  >
                     <div className="grid gap-6 sm:grid-cols-2">
                       <div>
                         <label
@@ -186,8 +222,11 @@ export function BookCallModalProvider({ children }: { children: ReactNode }) {
                           name="name"
                           type="text"
                           required
-                          className="w-full border border-grey-1 bg-dark-grey px-4 py-3 text-sm text-white outline-none transition-colors focus:border-bt-red"
+                          aria-invalid={!!errors.name}
+                          aria-describedby={errors.name ? "book-name-error" : undefined}
+                          className={fieldClass(!!errors.name)}
                         />
+                        <FieldError id="book-name-error" message={errors.name} />
                       </div>
 
                       <div>
@@ -203,8 +242,11 @@ export function BookCallModalProvider({ children }: { children: ReactNode }) {
                           name="email"
                           type="email"
                           required
-                          className="w-full border border-grey-1 bg-dark-grey px-4 py-3 text-sm text-white outline-none transition-colors focus:border-bt-red"
+                          aria-invalid={!!errors.email}
+                          aria-describedby={errors.email ? "book-email-error" : undefined}
+                          className={fieldClass(!!errors.email)}
                         />
+                        <FieldError id="book-email-error" message={errors.email} />
                       </div>
                     </div>
 
@@ -220,12 +262,17 @@ export function BookCallModalProvider({ children }: { children: ReactNode }) {
                         id="book-phone"
                         name="phone"
                         type="tel"
+                        inputMode="tel"
+                        autoComplete="tel"
                         required
-                        maxLength={30}
-                        pattern="[0-9\(\)#&+*\-=. ]+"
-                        title="Only numbers and phone characters are accepted."
-                        className="w-full border border-grey-1 bg-dark-grey px-4 py-3 text-sm text-white outline-none transition-colors focus:border-bt-red"
+                        onChange={(e) => {
+                          e.currentTarget.value = cleanPhoneInput(e.currentTarget.value);
+                        }}
+                        aria-invalid={!!errors.phone}
+                        aria-describedby={errors.phone ? "book-phone-error" : undefined}
+                        className={fieldClass(!!errors.phone)}
                       />
+                      <FieldError id="book-phone-error" message={errors.phone} />
                     </div>
 
                     <div>
@@ -240,8 +287,11 @@ export function BookCallModalProvider({ children }: { children: ReactNode }) {
                         id="book-company"
                         name="company"
                         type="text"
-                        className="w-full border border-grey-1 bg-dark-grey px-4 py-3 text-sm text-white outline-none transition-colors focus:border-bt-red"
+                        aria-invalid={!!errors.company}
+                        aria-describedby={errors.company ? "book-company-error" : undefined}
+                        className={fieldClass(!!errors.company)}
                       />
+                      <FieldError id="book-company-error" message={errors.company} />
                     </div>
 
                     <div>
@@ -256,7 +306,9 @@ export function BookCallModalProvider({ children }: { children: ReactNode }) {
                         id="book-time"
                         name="preferredTime"
                         defaultValue=""
-                        className="w-full border border-grey-1 bg-dark-grey px-4 py-3 text-sm text-white outline-none transition-colors focus:border-bt-red"
+                        aria-invalid={!!errors.preferredTime}
+                        aria-describedby={errors.preferredTime ? "book-time-error" : undefined}
+                        className={fieldClass(!!errors.preferredTime)}
                       >
                         <option value="" disabled>
                           Select a time slot
@@ -267,6 +319,7 @@ export function BookCallModalProvider({ children }: { children: ReactNode }) {
                           </option>
                         ))}
                       </select>
+                      <FieldError id="book-time-error" message={errors.preferredTime} />
                     </div>
 
                     {status === "error" && (

@@ -1,6 +1,7 @@
 import { NextRequest, NextResponse } from 'next/server';
 import nodemailer from 'nodemailer';
 import { sendToPulse } from '@/lib/pulse';
+import { normalizePhone, text, validateContact } from '@/lib/formValidation';
 
 function makeTransport() {
   return nodemailer.createTransport({
@@ -16,11 +17,16 @@ function makeTransport() {
 
 export async function POST(req: NextRequest) {
   try {
-    const { name, email, phone, company, message } = await req.json() as Record<string, string>;
-
-    if (!name || !email || !message) {
-      return NextResponse.json({ error: 'Missing required fields' }, { status: 400 });
+    const body = await req.json() as Record<string, unknown>;
+    const fields = validateContact(body);
+    if (Object.keys(fields).length > 0) {
+      return NextResponse.json({ error: 'Invalid input', fields }, { status: 400 });
     }
+    const name = text(body.name);
+    const email = text(body.email);
+    const phone = normalizePhone(body.phone)!;
+    const company = text(body.company) || undefined;
+    const message = text(body.message);
 
     // Also record the message as a lead in BT Pulse. Best-effort: the email below goes out either way.
     await sendToPulse('contact', { name, email, phone, company, message, page: req.headers.get('referer') ?? undefined });

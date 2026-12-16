@@ -1,5 +1,7 @@
 import { NextRequest, NextResponse } from 'next/server';
 import nodemailer from 'nodemailer';
+import { sendToPulse } from '@/lib/pulse';
+import { normalizePhone, text, validateLandingLead } from '@/lib/formValidation';
 
 function makeTransport() {
   return nodemailer.createTransport({
@@ -31,11 +33,26 @@ async function getAccessToken(): Promise<string> {
 
 export async function POST(req: NextRequest) {
   try {
-    const { name, email, phone, company, budget, message, location } = await req.json() as Record<string, string>;
-
-    if (!name || !email || !phone || !company || !budget) {
-      return NextResponse.json({ error: 'Missing required fields' }, { status: 400 });
+    const body = await req.json() as Record<string, unknown>;
+    const fields = validateLandingLead(body);
+    if (Object.keys(fields).length > 0) {
+      return NextResponse.json({ error: 'Invalid input', fields }, { status: 400 });
     }
+    const name = text(body.name);
+    const email = text(body.email);
+    const phone = normalizePhone(body.phone)!;
+    const company = text(body.company);
+    const budget = text(body.budget);
+    const message = text(body.message);
+    const location = text(body.location).slice(0, 50) || undefined;
+
+    // Also record the lead in BT Pulse. Best-effort: Zoho and the email below go out either way.
+    // Only the India page sends no location.
+    await sendToPulse('landing', {
+      name, email, phone, company, budget, message,
+      city: location ?? 'India',
+      page: req.headers.get('referer') ?? undefined,
+    });
 
     // Zoho CRM push is best-effort. A credential or API failure must never
     // cost us the lead, so it is logged and the email notification still goes out.

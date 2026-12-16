@@ -1,7 +1,7 @@
 // Sends a website enquiry to BT Pulse (the lead CRM) as a lead. Never throws: returns false, and logs why, if it
 // did not work, so the form's email notification still goes out.
 export async function sendToPulse(
-  form: 'strategy-call' | 'contact',
+  form: 'strategy-call' | 'contact' | 'landing',
   fields: Record<string, string | undefined>,
 ): Promise<boolean> {
   const url = process.env.PULSE_INTAKE_URL;

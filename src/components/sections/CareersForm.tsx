@@ -1,23 +1,54 @@
 "use client";
 
-import { useState, type SyntheticEvent } from "react";
+import { useState, type ChangeEvent, type SyntheticEvent } from "react";
 import { useRouter } from "next/navigation";
 import content from "@/content/careersForm.json";
 import HoverFlipText from "@/components/ui/HoverFlipText";
+import FieldError, { fieldClass } from "@/components/ui/FieldError";
+import {
+  cleanPhoneInput,
+  focusFirstError,
+  text,
+  validateCareers,
+  type FieldErrors,
+} from "@/lib/formValidation";
 
 const { fields, fullWidthFields, resumeLabel, resumeHint, messageLabel, submitLabel } =
   content;
 
 type Status = "idle" | "sending" | "sent" | "error";
 
+function readForm(form: HTMLFormElement) {
+  const data = new FormData(form);
+  return {
+    name: text(data.get("name")),
+    email: text(data.get("email")),
+    phone: text(data.get("phone")),
+    role: text(data.get("role")),
+    portfolio: text(data.get("portfolio")),
+    resume: text(data.get("resume")),
+    message: text(data.get("message")),
+  };
+}
+
 export default function CareersForm() {
   const [status, setStatus] = useState<Status>("idle");
+  const [errors, setErrors] = useState<FieldErrors>({});
+  // Messages update as people type only after they have tried to send once.
+  const [tried, setTried] = useState(false);
   const router = useRouter();
 
   async function handleSubmit(e: SyntheticEvent<HTMLFormElement>) {
     e.preventDefault();
     const form = e.currentTarget;
-    const data = new FormData(form);
+    const values = readForm(form);
+    const found = validateCareers(values);
+    setTried(true);
+    setErrors(found);
+    if (Object.keys(found).length > 0) {
+      focusFirstError(form);
+      return;
+    }
 
     setStatus("sending");
 
@@ -25,15 +56,7 @@ export default function CareersForm() {
       const res = await fetch("/api/careers", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          name: data.get("name"),
-          email: data.get("email"),
-          phone: data.get("phone"),
-          role: data.get("role"),
-          portfolio: data.get("portfolio"),
-          resume: data.get("resume"),
-          message: data.get("message"),
-        }),
+        body: JSON.stringify(values),
       });
 
       if (!res.ok) throw new Error("Failed");
@@ -46,6 +69,10 @@ export default function CareersForm() {
   return (
     <form
       onSubmit={handleSubmit}
+      onChange={(e) => {
+        if (tried) setErrors(validateCareers(readForm(e.currentTarget)));
+      }}
+      noValidate
       className="border border-grey-1 bg-grey-2 p-8 md:p-10"
     >
       <div className="grid gap-6 sm:grid-cols-2">
@@ -71,8 +98,18 @@ export default function CareersForm() {
               name={field.name}
               type={field.type}
               required={field.required}
-              className="w-full border border-grey-1 bg-dark-grey px-4 py-3 text-sm text-white outline-none transition-colors focus:border-bt-red"
+              {...(field.type === "tel" && {
+                inputMode: "tel" as const,
+                autoComplete: "tel",
+                onChange: (e: ChangeEvent<HTMLInputElement>) => {
+                  e.currentTarget.value = cleanPhoneInput(e.currentTarget.value);
+                },
+              })}
+              aria-invalid={!!errors[field.name]}
+              aria-describedby={errors[field.name] ? `${field.name}-error` : undefined}
+              className={fieldClass(!!errors[field.name])}
             />
+            <FieldError id={`${field.name}-error`} message={errors[field.name]} />
           </div>
         ))}
       </div>
@@ -92,8 +129,11 @@ export default function CareersForm() {
           type="url"
           placeholder="https://drive.google.com/..."
           required
-          className="w-full border border-grey-1 bg-dark-grey px-4 py-3 text-sm text-white outline-none transition-colors focus:border-bt-red"
+          aria-invalid={!!errors.resume}
+          aria-describedby={errors.resume ? "resume-error" : undefined}
+          className={fieldClass(!!errors.resume)}
         />
+        <FieldError id="resume-error" message={errors.resume} />
 
         <p className="mt-2 text-xs text-light-grey">{resumeHint}</p>
       </div>
@@ -110,8 +150,11 @@ export default function CareersForm() {
           id="message"
           name="message"
           rows={5}
-          className="w-full resize-none border border-grey-1 bg-dark-grey px-4 py-3 text-sm text-white outline-none transition-colors focus:border-bt-red"
+          aria-invalid={!!errors.message}
+          aria-describedby={errors.message ? "message-error" : undefined}
+          className={`${fieldClass(!!errors.message)} resize-none`}
         />
+        <FieldError id="message-error" message={errors.message} />
       </div>
 
       {status === "error" && (

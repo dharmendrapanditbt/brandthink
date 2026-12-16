@@ -204,6 +204,11 @@
   background-repeat: no-repeat; background-position: right 16px center;
 }
 .btl-root.btl-site .btl-sel option { background: var(--site-card); color: #fff; }
+/* A field that needs fixing: red border and a message under it */
+.btl-root.btl-site .btl-inp[aria-invalid="true"],
+.btl-root.btl-site .btl-sel[aria-invalid="true"],
+.btl-root.btl-site .btl-ta[aria-invalid="true"] { border-color: var(--site-red); }
+.btl-root.btl-site .btl-err { margin-top: 6px; font-size: 12px; line-height: 1.4; color: var(--site-red); }
 
 /* ── TRUSTED BY ────────────────────────────────────────────── */
 .btl-root.btl-site .btl-trusted { background: var(--site-bg); padding: 8px 0 72px; }

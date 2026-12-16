@@ -1,6 +1,7 @@
 import { NextRequest, NextResponse } from 'next/server';
 import nodemailer from 'nodemailer';
 import { sendToPulse } from '@/lib/pulse';
+import { normalizePhone, text, validateStrategyCall } from '@/lib/formValidation';
 
 function makeTransport() {
   return nodemailer.createTransport({
@@ -16,11 +17,16 @@ function makeTransport() {
 
 export async function POST(req: NextRequest) {
   try {
-    const { name, email, phone, company, preferredTime } = await req.json() as Record<string, string>;
-
-    if (!name || !email) {
-      return NextResponse.json({ error: 'Missing required fields' }, { status: 400 });
+    const body = await req.json() as Record<string, unknown>;
+    const fields = validateStrategyCall(body);
+    if (Object.keys(fields).length > 0) {
+      return NextResponse.json({ error: 'Invalid input', fields }, { status: 400 });
     }
+    const name = text(body.name);
+    const email = text(body.email);
+    const phone = normalizePhone(body.phone)!;
+    const company = text(body.company) || undefined;
+    const preferredTime = text(body.preferredTime) || undefined;
 
     // The request is saved if either BT Pulse or the email notification gets it.
     const [savedInPulse, emailed] = await Promise.all([
