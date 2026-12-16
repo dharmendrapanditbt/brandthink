@@ -16,22 +16,22 @@ function makeTransport() {
 
 export async function POST(req: NextRequest) {
   try {
-    const { name, email, company, message } = await req.json() as Record<string, string>;
+    const { name, email, phone, company, message } = await req.json() as Record<string, string>;
 
     if (!name || !email || !message) {
       return NextResponse.json({ error: 'Missing required fields' }, { status: 400 });
     }
 
     // Also record the message as a lead in BT Pulse. Best-effort: the email below goes out either way.
-    await sendToPulse('contact', { name, email, company, message, page: req.headers.get('referer') ?? undefined });
+    await sendToPulse('contact', { name, email, phone, company, message, page: req.headers.get('referer') ?? undefined });
 
     makeTransport().sendMail({
       from: `"BrandThink Website" <${process.env.SMTP_USER}>`,
       to: [process.env.SMTP_TO ?? 'adityaraj@thebrandthink.com', 'ankit.rohilla@thebrandthink.com'],
       replyTo: email,
       subject: `Contact: ${name}${company ? ` — ${company}` : ''}`,
-      text: `Name: ${name}\nEmail: ${email}\nCompany: ${company ?? 'N/A'}\n\n${message}`,
-      html: `<p><b>Name:</b> ${name}</p><p><b>Email:</b> ${email}</p><p><b>Company:</b> ${company ?? 'N/A'}</p><hr><p>${message.replace(/\n/g, '<br>')}</p>`,
+      text: `Name: ${name}\nEmail: ${email}\nPhone: ${phone ?? 'N/A'}\nCompany: ${company ?? 'N/A'}\n\n${message}`,
+      html: `<p><b>Name:</b> ${name}</p><p><b>Email:</b> ${email}</p><p><b>Phone:</b> ${phone ?? 'N/A'}</p><p><b>Company:</b> ${company ?? 'N/A'}</p><hr><p>${message.replace(/\n/g, '<br>')}</p>`,
     }).catch(err => console.error('Contact email error:', err));
 
     return NextResponse.json({ success: true });

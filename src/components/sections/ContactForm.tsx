@@ -27,6 +27,7 @@ export default function ContactForm() {
         body: JSON.stringify({
           name: data.get("name"),
           email: data.get("email"),
+          phone: data.get("phone"),
           company: data.get("company"),
           message: data.get("message"),
         }),
@@ -46,10 +47,7 @@ export default function ContactForm() {
     >
       <div className="grid gap-6 sm:grid-cols-2">
         {fields.map((field) => (
-          <div
-            key={field.name}
-            className={field.name === "company" ? "sm:col-span-2" : ""}
-          >
+          <div key={field.name}>
             <label
               htmlFor={field.name}
               className="mb-2 block text-xs uppercase tracking-[0.2em] text-light-grey"
@@ -65,6 +63,11 @@ export default function ContactForm() {
               name={field.name}
               type={field.type}
               required={field.required}
+              {...(field.type === "tel" && {
+                maxLength: 30,
+                pattern: "[0-9\\(\\)#&+*\\-=. ]+",
+                title: "Only numbers and phone characters are accepted.",
+              })}
               className="w-full border border-grey-1 bg-dark-grey px-4 py-3 text-sm text-white outline-none transition-colors focus:border-bt-red"
             />
           </div>

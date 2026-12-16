@@ -88,6 +88,7 @@ export function BookCallModalProvider({ children }: { children: ReactNode }) {
         body: JSON.stringify({
           name: data.get("name"),
           email: data.get("email"),
+          phone: data.get("phone"),
           company: data.get("company"),
           preferredTime: data.get("preferredTime"),
         }),
@@ -205,6 +206,26 @@ export function BookCallModalProvider({ children }: { children: ReactNode }) {
                           className="w-full border border-grey-1 bg-dark-grey px-4 py-3 text-sm text-white outline-none transition-colors focus:border-bt-red"
                         />
                       </div>
+                    </div>
+
+                    <div>
+                      <label
+                        htmlFor="book-phone"
+                        className="mb-2 block text-xs uppercase tracking-[0.2em] text-light-grey"
+                      >
+                        Phone Number<span className="text-bt-red"> *</span>
+                      </label>
+
+                      <input
+                        id="book-phone"
+                        name="phone"
+                        type="tel"
+                        required
+                        maxLength={30}
+                        pattern="[0-9\(\)#&+*\-=. ]+"
+                        title="Only numbers and phone characters are accepted."
+                        className="w-full border border-grey-1 bg-dark-grey px-4 py-3 text-sm text-white outline-none transition-colors focus:border-bt-red"
+                      />
                     </div>
 
                     <div>
