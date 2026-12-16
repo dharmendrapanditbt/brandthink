@@ -1,12 +1,12 @@
 "use client";
 
-import { useState, type ChangeEvent, type SyntheticEvent } from "react";
+import { useState, type SyntheticEvent } from "react";
 import { useRouter } from "next/navigation";
 import content from "@/content/contactForm.json";
 import HoverFlipText from "@/components/ui/HoverFlipText";
-import FieldError, { fieldClass } from "@/components/ui/FieldError";
+import FieldError, { fieldClass, phoneCodeClass } from "@/components/ui/FieldError";
+import PhoneInput from "@/components/ui/PhoneInput";
 import {
-  cleanPhoneInput,
   focusFirstError,
   text,
   validateContact,
@@ -85,22 +85,27 @@ export default function ContactForm() {
               )}
             </label>
 
-            <input
-              id={field.name}
-              name={field.name}
-              type={field.type}
-              required={field.required}
-              {...(field.type === "tel" && {
-                inputMode: "tel" as const,
-                autoComplete: "tel",
-                onChange: (e: ChangeEvent<HTMLInputElement>) => {
-                  e.currentTarget.value = cleanPhoneInput(e.currentTarget.value);
-                },
-              })}
-              aria-invalid={!!errors[field.name]}
-              aria-describedby={errors[field.name] ? `${field.name}-error` : undefined}
-              className={fieldClass(!!errors[field.name])}
-            />
+            {field.type === "tel" ? (
+              <PhoneInput
+                id={field.name}
+                name={field.name}
+                required={field.required}
+                invalid={!!errors[field.name]}
+                describedBy={errors[field.name] ? `${field.name}-error` : undefined}
+                codeClassName={phoneCodeClass(!!errors[field.name])}
+                inputClassName={fieldClass(!!errors[field.name])}
+              />
+            ) : (
+              <input
+                id={field.name}
+                name={field.name}
+                type={field.type}
+                required={field.required}
+                aria-invalid={!!errors[field.name]}
+                aria-describedby={errors[field.name] ? `${field.name}-error` : undefined}
+                className={fieldClass(!!errors[field.name])}
+              />
+            )}
             <FieldError id={`${field.name}-error`} message={errors[field.name]} />
           </div>
         ))}

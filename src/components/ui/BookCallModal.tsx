@@ -11,10 +11,10 @@ import {
 import { AnimatePresence, motion } from "framer-motion";
 import { X } from "lucide-react";
 import HoverFlipText from "@/components/ui/HoverFlipText";
-import FieldError, { fieldClass } from "@/components/ui/FieldError";
+import FieldError, { fieldClass, phoneCodeClass } from "@/components/ui/FieldError";
+import PhoneInput from "@/components/ui/PhoneInput";
 import { getLenisInstance } from "@/lib/lenis";
 import {
-  cleanPhoneInput,
   focusFirstError,
   text,
   validateStrategyCall,
@@ -258,19 +258,14 @@ export function BookCallModalProvider({ children }: { children: ReactNode }) {
                         Phone Number<span className="text-bt-red"> *</span>
                       </label>
 
-                      <input
+                      <PhoneInput
                         id="book-phone"
                         name="phone"
-                        type="tel"
-                        inputMode="tel"
-                        autoComplete="tel"
                         required
-                        onChange={(e) => {
-                          e.currentTarget.value = cleanPhoneInput(e.currentTarget.value);
-                        }}
-                        aria-invalid={!!errors.phone}
-                        aria-describedby={errors.phone ? "book-phone-error" : undefined}
-                        className={fieldClass(!!errors.phone)}
+                        invalid={!!errors.phone}
+                        describedBy={errors.phone ? "book-phone-error" : undefined}
+                        codeClassName={phoneCodeClass(!!errors.phone)}
+                        inputClassName={fieldClass(!!errors.phone)}
                       />
                       <FieldError id="book-phone-error" message={errors.phone} />
                     </div>

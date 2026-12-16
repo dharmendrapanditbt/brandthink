@@ -1,6 +1,8 @@
 // Rules for the website's forms. The same checks run in the browser (to show a message under each field) and in
 // the API routes (so nothing invalid gets in by skipping the page).
 
+import { matchDial } from "./countryCodes";
+
 export type FieldErrors = Record<string, string>;
 
 /** A form value as trimmed text ("" when missing). */
@@ -9,23 +11,27 @@ export function text(value: unknown): string {
 }
 
 /**
- * What the phone box keeps while someone types or pastes: digits only, with an optional +91 or 0 in front, and at
- * most 10 digits of number. A pasted 91XXXXXXXXXX loses its 91.
+ * A phone value as it is saved: "+91 9876543210" or "+971 501234567", or null if it is not a valid number.
+ * The forms send "+<code> <number>". A value without a code is read as an Indian number (as the forms sent before
+ * the country picker). Indian numbers must be 10-digit mobiles starting 6–9; other countries 6–14 digits.
  */
-export function cleanPhoneInput(raw: string): string {
-  let value = raw.replace(/[^\d+]/g, "").replace(/(?!^)\+/g, "");
-  if (!value.startsWith("+") && value.length === 12 && value.startsWith("91")) value = value.slice(2);
-  const max = value.startsWith("+") ? 13 : value.startsWith("0") ? 11 : 10;
-  return value.slice(0, max);
-}
-
-/** The 10-digit Indian mobile number in a phone value (+91 or a leading 0 removed), or null if it is not one. */
 export function normalizePhone(value: unknown): string | null {
-  let phone = text(value).replace(/[\s\-().]/g, "");
-  if (phone.startsWith("+91")) phone = phone.slice(3);
-  else if (phone.length === 12 && phone.startsWith("91")) phone = phone.slice(2);
+  const raw = text(value);
+  if (!raw) return null;
+  if (raw.startsWith("+")) {
+    const digits = raw.slice(1).replace(/[\s\-().]/g, "");
+    if (!/^\d+$/.test(digits)) return null;
+    const dial = matchDial(digits);
+    if (!dial) return null;
+    let number = digits.slice(dial.length);
+    if (dial !== "39") number = number.replace(/^0/, ""); // a leading 0 is dropped when calling from abroad (not in Italy)
+    if (dial === "91") return /^[6-9]\d{9}$/.test(number) ? `+91 ${number}` : null;
+    return /^\d{6,14}$/.test(number) && dial.length + number.length <= 15 ? `+${dial} ${number}` : null;
+  }
+  let phone = raw.replace(/[\s\-().]/g, "");
+  if (phone.length === 12 && phone.startsWith("91")) phone = phone.slice(2);
   else if (phone.length === 11 && phone.startsWith("0")) phone = phone.slice(1);
-  return /^[6-9]\d{9}$/.test(phone) ? phone : null;
+  return /^[6-9]\d{9}$/.test(phone) ? `+91 ${phone}` : null;
 }
 
 function checkName(value: unknown): string | null {
@@ -47,8 +53,12 @@ function checkEmail(value: unknown): string | null {
 }
 
 function checkPhone(value: unknown, required: boolean): string | null {
-  if (!text(value)) return required ? "Please enter your phone number." : null;
-  return normalizePhone(value) ? null : "Enter a valid 10-digit mobile number.";
+  const phone = text(value);
+  if (!phone) return required ? "Please enter your phone number." : null;
+  if (normalizePhone(phone)) return null;
+  return phone.startsWith("+") && !phone.startsWith("+91")
+    ? "Enter a valid phone number for the country chosen."
+    : "Enter a valid 10-digit mobile number.";
 }
 
 function checkCompany(value: unknown, required: boolean): string | null {

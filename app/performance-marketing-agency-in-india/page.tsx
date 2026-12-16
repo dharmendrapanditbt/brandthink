@@ -1,8 +1,8 @@
 'use client';
 
 import React, { useState, useId } from 'react';
+import PhoneInput from '@/components/ui/PhoneInput';
 import {
-  cleanPhoneInput,
   focusFirstError,
   text,
   validateLandingLead,
@@ -186,9 +186,9 @@ function LeadForm({ primary = false }: { primary?: boolean }) {
       </div>
       <div className="btl-fg">
         <label className="btl-lbl" htmlFor="Mobile">Phone Number <span className="btl-req">*</span></label>
-        <input id="Mobile" name="Mobile" type="tel" inputMode="tel" autoComplete="tel" className="btl-inp" required
-          onChange={(e) => { e.currentTarget.value = cleanPhoneInput(e.currentTarget.value); }}
-          {...invalid('phone')} disabled={status === 'sending'} />
+        <PhoneInput id="Mobile" name="Mobile" required invalid={!!errors.phone}
+          describedBy={errors.phone ? `${uid}-phone` : undefined} disabled={status === 'sending'}
+          wrapperClassName="btl-phone" codeClassName="btl-code" inputClassName="btl-inp" />
         {message('phone')}
       </div>
       <div className="btl-fg">
