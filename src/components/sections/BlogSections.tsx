@@ -1,27 +1,37 @@
 "use client";
 
-import { useRef, useEffect } from "react";
+import { Fragment, useEffect, useRef, useState } from "react";
 import Link from "next/link";
-import { motion } from "framer-motion";
+import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
+import { ArrowRight } from "lucide-react";
 import gsap from "gsap";
-import { ScrollTrigger } from "gsap/ScrollTrigger";
 import Reveal from "@/components/ui/Reveal";
 import DecryptText from "@/components/ui/DecryptText";
-import HoverFlipText from "@/components/ui/HoverFlipText";
 import CaseStudiesCTA from "@/components/sections/CaseStudiesCTA";
-import content from "@/content/blog.json";
+import BlogCard, { CategoryChip, type BlogCardPost } from "@/components/sections/BlogCard";
+import { getLenisInstance } from "@/lib/lenis";
 
-if (typeof window !== "undefined") {
-  gsap.registerPlugin(ScrollTrigger);
-}
+// Same easing as the Book Call modal and the navbar menus.
+const EASE = [0.16, 1, 0.3, 1] as const;
+
+type Category = { label: string; color: string; slug: string };
 
 /* ─────────────────────────── Hero ─────────────────────────── */
 
-export function BlogHero() {
+export function BlogHero({
+  eyebrow,
+  heading,
+  intro,
+}: {
+  eyebrow: string;
+  heading: { line1: string; highlight: string };
+  intro: string;
+}) {
   const headingRef = useRef<HTMLHeadingElement>(null);
 
   useEffect(() => {
     if (!headingRef.current) return;
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
     const chars = headingRef.current.querySelectorAll(".hero-char");
 
     gsap.fromTo(
@@ -39,293 +49,248 @@ export function BlogHero() {
     );
   }, []);
 
+  // Letters flip in one by one; each word stays unbroken so lines wrap
+  // between words.
   const renderChars = (text: string) =>
-    text.split("").map((char, i) => (
-      <span
-        key={i}
-        className="hero-char inline-block"
-        style={{ display: char === " " ? "inline" : undefined }}
-      >
-        {char === " " ? "\u00A0" : char}
-      </span>
+    text.split(" ").map((word, wordIndex) => (
+      <Fragment key={wordIndex}>
+        {wordIndex > 0 && " "}
+        <span className="inline-block whitespace-nowrap">
+          {word.split("").map((char, i) => (
+            <span key={i} className="hero-char inline-block">
+              {char}
+            </span>
+          ))}
+        </span>
+      </Fragment>
     ));
 
   return (
-    <section className="bg-dark-grey pb-16 pt-40">
-      <div className="mx-auto flex flex-col items-center px-6 text-center md:px-12 lg:px-20">
+    <section className="relative overflow-hidden bg-dark-grey pb-16 pt-36 md:pt-44">
+      <div aria-hidden="true" className="hero-grid" />
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute -right-48 -top-56 h-[620px] w-[620px] rounded-full bg-bt-red/15 blur-[150px]"
+      />
+
+      <div className="relative mx-auto px-6 md:px-12 lg:px-20">
         <motion.p
           initial={{ opacity: 0, y: 12 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.5, delay: 1.0 }}
-          className="mb-4 text-sm uppercase tracking-[0.3em] text-bt-red"
+          className="mb-6 text-xs uppercase tracking-[0.3em] text-bt-red"
         >
-          {content.eyebrow}
+          {eyebrow}
         </motion.p>
 
-        <h1
-          ref={headingRef}
-          className="bebas mb-8 max-w-4xl text-4xl uppercase text-white sm:text-5xl md:text-6xl lg:text-7xl"
-          style={{ perspective: "600px" }}
-        >
-          {renderChars(content.heading.line1)}
-          <span className="block text-bt-red">
-            {renderChars(content.heading.highlight)}
-          </span>
-        </h1>
+        <div className="grid gap-10 lg:grid-cols-12 lg:items-end">
+          <h1
+            ref={headingRef}
+            className="bebas text-[clamp(3.5rem,9vw,8.5rem)] leading-[0.88] text-white lg:col-span-7"
+            style={{ perspective: "600px" }}
+          >
+            {renderChars(heading.line1)}
+            <span className="block text-bt-red">{renderChars(heading.highlight)}</span>
+          </h1>
 
-        <motion.p
-          initial={{ opacity: 0, y: 16 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.6, delay: 1.5 }}
-          className="max-w-2xl text-base text-light-grey sm:text-lg"
-        >
-          {content.intro}
-        </motion.p>
+          <motion.p
+            initial={{ opacity: 0, y: 16 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.6, delay: 1.5 }}
+            className="max-w-md text-base leading-relaxed text-white/65 sm:text-lg lg:col-span-5 lg:justify-self-end lg:pb-4"
+          >
+            {intro}
+          </motion.p>
+        </div>
       </div>
     </section>
   );
 }
 
-/* ───────────────────── Featured Post ──────────────────────── */
+/* ─────────────── Featured post, topic filter, grid ─────────────── */
 
-export function BlogFeatured() {
-  const cardRef = useRef<HTMLDivElement>(null);
-
-  useEffect(() => {
-    if (!cardRef.current) return;
-    gsap.fromTo(
-      cardRef.current,
-      { y: 60, opacity: 0 },
-      {
-        y: 0,
-        opacity: 1,
-        duration: 0.9,
-        delay: 0.2,
-        ease: "power3.out",
-        scrollTrigger: {
-          trigger: cardRef.current,
-          start: "top 85%",
-          once: true,
-        },
-      }
-    );
-  }, []);
-
-  const { featured } = content;
-
+function FeaturedPost({ post }: { post: BlogCardPost }) {
   return (
-    <section className="bg-dark-grey pb-20">
-      <div className="mx-auto px-6 md:px-12 lg:px-20">
-        <div
-          ref={cardRef}
-          className="glow-border scan-hover grid overflow-hidden border border-grey-1 bg-grey-2 lg:grid-cols-2"
-        >
-          {/* Image side */}
-          <Link href={`/blog/${featured.slug}`} className="relative aspect-[16/10] overflow-hidden block lg:aspect-auto">
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img
-              src={featured.image}
-              alt={featured.title}
-              width={1200}
-              height={675}
-              className="h-full w-full object-cover transition-transform duration-500 hover:scale-105"
-            />
-            <div className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/80 to-transparent p-6 lg:hidden">
-              <span
-                className="inline-block rounded-sm px-3 py-1 text-xs font-bold uppercase tracking-wider text-white"
-                style={{ backgroundColor: featured.categoryColor }}
-              >
-                {featured.category}
-              </span>
-            </div>
+    <article className="glow-border group relative grid overflow-hidden border border-grey-1 bg-grey-2 lg:grid-cols-12">
+      <div className="relative aspect-[16/10] overflow-hidden lg:col-span-7 lg:aspect-auto lg:min-h-[460px]">
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img
+          src={post.image}
+          alt={post.title}
+          width={1200}
+          height={675}
+          className="absolute inset-0 h-full w-full object-cover transition-transform duration-1000 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-[1.04] motion-reduce:transition-none"
+        />
+        <div className="absolute left-5 top-5">
+          <CategoryChip label={post.category} color={post.categoryColor} />
+        </div>
+      </div>
+
+      <div className="flex flex-col justify-center p-8 sm:p-10 lg:col-span-5 lg:p-12">
+        <p className="mb-6 flex flex-wrap gap-x-5 gap-y-1 text-xs text-light-grey">
+          <span>{post.date}</span>
+          <span>{post.readTime}</span>
+        </p>
+
+        <h2 className="bebas mb-5 text-3xl leading-[1.02] text-white sm:text-4xl xl:text-5xl">
+          <Link
+            href={`/blog/${post.slug}`}
+            className="title-sweep after:absolute after:inset-0 focus-visible:outline-none"
+          >
+            {post.title}
           </Link>
+        </h2>
 
-          {/* Text side */}
-          <div className="flex flex-col justify-center p-8 lg:p-12">
-            <div className="mb-4 hidden items-center gap-3 lg:flex">
-              <span
-                className="inline-block rounded-sm px-3 py-1 text-xs font-bold uppercase tracking-wider text-white"
-                style={{ backgroundColor: featured.categoryColor }}
-              >
-                {featured.category}
-              </span>
-              <span className="text-xs text-light-grey">
-                {featured.readTime}
-              </span>
-            </div>
+        <p className="mb-8 text-base leading-relaxed text-light-grey">{post.excerpt}</p>
 
-            <Link href={`/blog/${featured.slug}`} className="group">
-              <h2 className="bebas mb-4 text-2xl uppercase text-white transition-colors group-hover:text-bt-red sm:text-3xl lg:text-4xl">
-                {featured.title}
-              </h2>
-            </Link>
-
-            <p className="mb-6 text-sm leading-relaxed text-light-grey lg:text-base">
-              {featured.excerpt}
-            </p>
-
-            <div className="flex items-center justify-between">
-              <span className="font-mono text-xs text-light-grey">
-                {featured.date}
-              </span>
-              <Link
-                href={`/blog/${featured.slug}`}
-                className="group inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.15em] text-bt-red transition-colors hover:text-white"
-              >
-                <HoverFlipText text="Read Article" />
-                <span className="transition-transform group-hover:translate-x-1">
-                  →
-                </span>
-              </Link>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-  );
-}
-
-/* ──────────────── Category Pills / Cards ──────────────────── */
-
-export function BlogCategories() {
-  return (
-    <section className="bg-dark-grey pb-16">
-      <div className="mx-auto px-6 md:px-12 lg:px-20">
-        <div className="grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-5">
-          {content.categories.map((cat, i) => (
-            <Reveal key={cat.slug} delay={i * 0.06}>
-              <div
-                className="group relative overflow-hidden border border-grey-1 bg-grey-2 p-6 text-center transition-colors hover:border-grey-1 hover:bg-off-grey"
-              >
-                {/* Top color accent bar */}
-                <div
-                  className="absolute inset-x-0 top-0 h-1 transition-all group-hover:h-1.5"
-                  style={{ backgroundColor: cat.color }}
-                />
-                <p
-                  className="bebas text-lg uppercase sm:text-xl"
-                  style={{ color: cat.color }}
-                >
-                  {cat.label}
-                </p>
-              </div>
-            </Reveal>
-          ))}
-        </div>
-      </div>
-    </section>
-  );
-}
-
-/* ───────────────────── Blog Cards Grid ────────────────────── */
-
-export function BlogGrid() {
-  const gridRef = useRef<HTMLDivElement>(null);
-
-  useEffect(() => {
-    if (!gridRef.current) return;
-    const cards = gridRef.current.querySelectorAll(".blog-card");
-    if (cards.length === 0) return;
-
-    gsap.fromTo(
-      cards,
-      { y: 50, opacity: 0 },
-      {
-        y: 0,
-        opacity: 1,
-        stagger: 0.1,
-        duration: 0.7,
-        ease: "power2.out",
-        scrollTrigger: {
-          trigger: gridRef.current,
-          start: "top 80%",
-          once: true,
-        },
-      }
-    );
-  }, []);
-
-  return (
-    <section className="bg-dark-grey pb-24">
-      <div className="mx-auto px-6 md:px-12 lg:px-20">
-        <div
-          ref={gridRef}
-          className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3"
+        <span
+          aria-hidden="true"
+          className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.18em] text-bt-red transition-colors duration-300 group-hover:text-white"
         >
-          {content.posts.map((post, index) => (
-            <div
-              key={post.slug}
-              className="blog-card glow-border scan-hover flex flex-col border border-grey-1 bg-grey-2 transition-colors hover:border-grey-1 hover:bg-off-grey"
-              style={
-                {
-                  "--border-delay": `-${(index * 2.3) % 7}s`,
-                } as React.CSSProperties
-              }
+          Read Article
+          <ArrowRight
+            size={16}
+            className="transition-transform duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:translate-x-1.5 motion-reduce:transition-none"
+          />
+        </span>
+      </div>
+    </article>
+  );
+}
+
+export function BlogBrowser({
+  featured,
+  posts,
+  categories,
+}: {
+  featured: BlogCardPost;
+  posts: BlogCardPost[];
+  categories: Category[];
+}) {
+  const reduce = useReducedMotion();
+  const [active, setActive] = useState("all");
+  const topRef = useRef<HTMLDivElement>(null);
+
+  const rest = posts.filter((post) => post.slug !== featured.slug);
+  const all = [featured, ...rest];
+
+  // "All" shows the featured post on its own above the grid; a topic shows
+  // every post in it, featured one included, in the grid.
+  const visible = active === "all" ? rest : all.filter((post) => post.category === active);
+
+  const filters = [
+    { label: "All", value: "all", color: null as string | null, count: all.length },
+    ...categories.map((category) => ({
+      label: category.label,
+      value: category.label,
+      color: category.color as string | null,
+      count: all.filter((post) => post.category === category.label).length,
+    })),
+  ].filter((filter) => filter.count > 0);
+
+  const choose = (value: string) => {
+    setActive(value);
+
+    // When the bar is stuck under the navbar, bring the first results back
+    // into view instead of leaving the reader in the middle of the list.
+    const top = topRef.current;
+    if (!top || top.getBoundingClientRect().top >= 80) return;
+    // Both honour the page's 80px scroll-padding (the navbar's height).
+    const lenis = getLenisInstance();
+    if (lenis) {
+      lenis.scrollTo(top);
+    } else {
+      top.scrollIntoView({ behavior: reduce ? "auto" : "smooth" });
+    }
+  };
+
+  return (
+    <section className="bg-dark-grey pb-28">
+      <div ref={topRef} />
+
+      {/* Topic filter, stuck under the navbar while the list scrolls */}
+      <div className="sticky top-20 z-30 border-y border-grey-1 bg-dark-grey/85 backdrop-blur-md">
+        <div
+          role="group"
+          aria-label="Filter articles by topic"
+          className="no-scrollbar mx-auto flex gap-2 overflow-x-auto px-6 py-3 md:px-12 lg:px-20"
+        >
+          {filters.map((filter) => {
+            const isActive = active === filter.value;
+            return (
+              <button
+                key={filter.value}
+                type="button"
+                aria-pressed={isActive}
+                onClick={() => choose(filter.value)}
+                className={`relative shrink-0 px-5 py-2.5 text-xs font-semibold uppercase tracking-[0.18em] transition-colors duration-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-bt-red ${
+                  isActive ? "text-white" : "text-light-grey hover:text-white"
+                }`}
+              >
+                {/* The active outline slides from one topic to the next */}
+                {isActive && (
+                  <motion.span
+                    layoutId="blog-filter-active"
+                    aria-hidden="true"
+                    className="absolute inset-0 border border-bt-red bg-bt-red/15"
+                    transition={reduce ? { duration: 0 } : { type: "spring", stiffness: 420, damping: 36 }}
+                  />
+                )}
+                <span className="relative inline-flex items-center gap-2.5">
+                  {filter.color && (
+                    <span
+                      aria-hidden="true"
+                      className="h-1.5 w-1.5 rounded-full"
+                      style={{ backgroundColor: filter.color }}
+                    />
+                  )}
+                  {filter.label}
+                  <span className="text-[10px] tabular-nums text-white/40">{filter.count}</span>
+                </span>
+              </button>
+            );
+          })}
+        </div>
+      </div>
+
+      <div className="mx-auto px-6 pt-12 md:px-12 lg:px-20">
+        <AnimatePresence initial={false}>
+          {active === "all" && (
+            <motion.div
+              key="featured"
+              initial={reduce ? false : { opacity: 0, height: 0 }}
+              animate={{ opacity: 1, height: "auto" }}
+              exit={reduce ? { opacity: 0, transition: { duration: 0 } } : { opacity: 0, height: 0 }}
+              transition={{ duration: 0.5, ease: EASE }}
+              className="overflow-hidden"
             >
-              {/* Card Image */}
-              <Link href={`/blog/${post.slug}`} className="relative aspect-[16/10] overflow-hidden block">
-                {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img
-                  src={post.image}
-                  alt={post.title}
-                  width={1200}
-                  height={675}
-                  loading="lazy"
-                  className="h-full w-full object-cover transition-transform duration-500 hover:scale-105"
-                />
-                {/* Category badge overlay */}
-                <div className="absolute left-0 top-0 p-4">
-                  <span
-                    className="inline-block rounded-sm px-3 py-1 text-[10px] font-bold uppercase tracking-wider text-white"
-                    style={{ backgroundColor: post.categoryColor }}
-                  >
-                    {post.category}
-                  </span>
-                </div>
-              </Link>
-
-              {/* Card Body */}
-              <div className="flex flex-1 flex-col p-6 lg:p-8">
-                <div className="mb-3 flex items-center gap-3">
-                  <span
-                    className="text-xs uppercase tracking-[0.2em]"
-                    style={{ color: post.categoryColor }}
-                  >
-                    {post.category}
-                  </span>
-                  <span className="text-[10px] text-light-grey">•</span>
-                  <span className="text-[10px] text-light-grey">
-                    {post.readTime}
-                  </span>
-                </div>
-
-                <Link href={`/blog/${post.slug}`} className="group">
-                  <h3 className="bebas mb-3 text-xl uppercase text-white transition-colors group-hover:text-bt-red sm:text-2xl">
-                    {post.title}
-                  </h3>
-                </Link>
-
-                <p className="mb-6 flex-1 text-sm leading-relaxed text-light-grey">
-                  {post.excerpt}
-                </p>
-
-                <div className="mt-auto flex items-center justify-between border-t border-grey-1 pt-4">
-                  <span className="font-mono text-[11px] text-light-grey">
-                    {post.date}
-                  </span>
-                  <Link
-                    href={`/blog/${post.slug}`}
-                    className="group inline-flex items-center gap-2 text-[11px] font-semibold uppercase tracking-[0.15em] text-light-grey transition-colors hover:text-bt-red"
-                  >
-                    Read
-                    <span className="transition-transform group-hover:translate-x-1">
-                      →
-                    </span>
-                  </Link>
-                </div>
+              <div className="pb-6">
+                <FeaturedPost post={featured} />
               </div>
-            </div>
-          ))}
+            </motion.div>
+          )}
+        </AnimatePresence>
+
+        <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          <AnimatePresence mode="popLayout" initial={false}>
+            {visible.map((post, index) => (
+              <motion.div
+                key={post.slug}
+                layout={reduce ? false : "position"}
+                initial={reduce ? false : { opacity: 0, y: 28 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                exit={{ opacity: 0, scale: 0.96, transition: { duration: reduce ? 0 : 0.25 } }}
+                viewport={{ once: true, amount: 0.15 }}
+                transition={{
+                  default: { duration: 0.6, ease: EASE, delay: (index % 3) * 0.07 },
+                  layout: { duration: 0.5, ease: EASE },
+                }}
+                className="h-full"
+              >
+                <BlogCard post={post} />
+              </motion.div>
+            ))}
+          </AnimatePresence>
         </div>
       </div>
     </section>
@@ -334,28 +299,32 @@ export function BlogGrid() {
 
 /* ──────────────────────── CTA Section ─────────────────────── */
 
-export function BlogCTA() {
+export function BlogCTA({
+  cta,
+}: {
+  cta: { heading: { line1: string; highlight: string }; paragraph: string; buttonLabel: string };
+}) {
   return (
-    <section className="bg-off-grey py-24">
-      <div className="mx-auto px-6 text-center md:px-12 lg:px-20">
+    <section className="relative overflow-hidden border-t border-grey-1 bg-off-grey py-28">
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute -bottom-64 left-1/2 h-[480px] w-[900px] -translate-x-1/2 rounded-full bg-bt-red/20 blur-[140px]"
+      />
+
+      <div className="relative mx-auto px-6 text-center md:px-12 lg:px-20">
         <Reveal>
-          <h2 className="bebas mb-6 text-3xl uppercase text-white sm:text-4xl md:text-5xl">
-            {content.cta.heading.line1}
-            <DecryptText
-              text={content.cta.heading.highlight}
-              className="block text-bt-red"
-            />
+          <h2 className="bebas mb-6 text-4xl uppercase leading-[0.95] text-white sm:text-5xl md:text-6xl">
+            {cta.heading.line1}
+            <DecryptText text={cta.heading.highlight} className="block text-bt-red" />
           </h2>
         </Reveal>
 
         <Reveal delay={0.1}>
-          <p className="mx-auto mb-10 max-w-xl text-light-grey">
-            {content.cta.paragraph}
-          </p>
+          <p className="mx-auto mb-10 max-w-xl text-light-grey">{cta.paragraph}</p>
         </Reveal>
 
         <Reveal delay={0.15}>
-          <CaseStudiesCTA label={content.cta.buttonLabel} />
+          <CaseStudiesCTA label={cta.buttonLabel} />
         </Reveal>
       </div>
     </section>

@@ -2,6 +2,11 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import CaseStudiesCTA from "@/components/sections/CaseStudiesCTA";
 import ServiceAccordion from "@/components/sections/ServiceAccordion";
+import {
+  OtherServices,
+  ServiceHero,
+  SubServiceGrid,
+} from "@/components/sections/ServiceSections";
 import capabilities from "@/content/capabilities.json";
 import { serviceSlug } from "@/lib/services";
 
@@ -61,6 +66,15 @@ export default async function ServiceDetailPage({
     notFound();
   }
 
+  const otherServices = capabilities.items
+    .filter((item) => item.title !== service.title)
+    .map((item) => ({
+      title: item.title,
+      href: `/services/${serviceSlug(item.title)}`,
+      image: item.image,
+      description: item.description,
+    }));
+
   const jsonLd = {
     "@context": "https://schema.org",
     "@graph": [
@@ -99,71 +113,74 @@ export default async function ServiceDetailPage({
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
 
-      <section className="service-page bg-dark-grey px-6 pt-40 pb-16 md:px-12 lg:px-20">
-        <div className="mx-auto max-w-4xl">
-          <p className="mb-4 text-xs uppercase tracking-[0.2em] text-bt-red">
-            Our Services
-          </p>
+      <ServiceHero
+        title={service.title}
+        intro={service.intro}
+        image={service.image}
+        highlights={service.items}
+      />
 
-          <h1 className="bebas mb-6 text-5xl uppercase text-white sm:text-6xl md:text-7xl">
-            {service.title}
-          </h1>
+      <section className="bg-off-grey px-6 py-24 md:px-12 lg:px-20 lg:py-32">
+        <div className="mb-14 flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between lg:gap-16">
+          <div>
+            <p className="mb-4 text-xs uppercase tracking-[0.3em] text-bt-red">
+              What We Do
+            </p>
 
-          <p className="max-w-2xl text-lg leading-relaxed text-light-grey">
-            {service.intro}
+            <h2 className="bebas text-5xl leading-none text-white sm:text-6xl">
+              Sub-Services
+            </h2>
+          </div>
+
+          <p className="max-w-md text-base leading-relaxed text-light-grey">
+            {service.description}
           </p>
+        </div>
+
+        <SubServiceGrid items={service.subServices} />
+      </section>
+
+      <section className="bg-dark-grey px-6 py-24 md:px-12 lg:px-20 lg:py-32">
+        <div className="grid gap-12 lg:grid-cols-12 lg:gap-16">
+          <div className="lg:col-span-4">
+            <div className="lg:sticky lg:top-32">
+              <p className="mb-4 text-xs uppercase tracking-[0.3em] text-bt-red">
+                FAQs
+              </p>
+
+              <h2 className="bebas text-5xl leading-none text-white sm:text-6xl">
+                Frequently Asked Questions
+              </h2>
+            </div>
+          </div>
+
+          <div className="lg:col-span-8">
+            <ServiceAccordion
+              items={service.faqs.map((faq) => ({
+                title: faq.question,
+                description: faq.answer,
+              }))}
+            />
+          </div>
         </div>
       </section>
 
-      <section className="bg-dark-grey px-6 pb-24 md:px-12 lg:px-20">
-        <div className="mx-auto max-w-4xl">
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img
-            src={service.image}
-            alt={service.title}
-            width={1390}
-            height={1080}
-            className="w-full object-cover"
-          />
-        </div>
+      <section className="border-t border-grey-1 bg-off-grey px-6 py-24 md:px-12 lg:px-20">
+        <h2 className="bebas mb-12 text-4xl leading-none text-white sm:text-5xl">
+          Explore Other Services
+        </h2>
+
+        <OtherServices services={otherServices} />
       </section>
 
-      <section className="bg-off-grey px-6 py-24 md:px-12 lg:px-20">
-        <div className="mx-auto max-w-4xl">
-          <p className="mb-4 text-xs uppercase tracking-[0.2em] text-bt-red">
-            What We Do
-          </p>
+      <section className="relative overflow-hidden bg-dark-grey py-28">
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute -bottom-64 left-1/2 h-[480px] w-[900px] -translate-x-1/2 rounded-full bg-bt-red/20 blur-[140px]"
+        />
 
-          <h2 className="bebas mb-6 text-4xl uppercase text-white sm:text-5xl">
-            Sub-Services
-          </h2>
-
-          <ServiceAccordion items={service.subServices} />
-        </div>
-      </section>
-
-      <section className="bg-dark-grey px-6 py-24 md:px-12 lg:px-20">
-        <div className="mx-auto max-w-4xl">
-          <p className="mb-4 text-xs uppercase tracking-[0.2em] text-bt-red">
-            FAQs
-          </p>
-
-          <h2 className="bebas mb-6 text-4xl uppercase text-white sm:text-5xl">
-            Frequently Asked Questions
-          </h2>
-
-          <ServiceAccordion
-            items={service.faqs.map((faq) => ({
-              title: faq.question,
-              description: faq.answer,
-            }))}
-          />
-        </div>
-      </section>
-
-      <section className="bg-off-grey py-24">
-        <div className="mx-auto px-6 text-center md:px-12 lg:px-20">
-          <h2 className="bebas mb-6 text-3xl uppercase text-white sm:text-4xl md:text-5xl">
+        <div className="relative mx-auto px-6 text-center md:px-12 lg:px-20">
+          <h2 className="bebas mb-6 text-4xl uppercase leading-[0.95] text-white sm:text-5xl md:text-6xl">
             Ready To Become
             <span className="block text-bt-red">
               The Next Case Study?

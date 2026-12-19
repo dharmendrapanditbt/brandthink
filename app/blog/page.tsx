@@ -1,10 +1,11 @@
 import type { Metadata } from "next";
 import {
   BlogHero,
-  BlogFeatured,
-  BlogGrid,
+  BlogBrowser,
   BlogCTA,
 } from "@/components/sections/BlogSections";
+import { toBlogCardPost } from "@/components/sections/BlogCard";
+import content from "@/content/blog.json";
 
 export const metadata: Metadata = {
   title: "Blog",
@@ -21,12 +22,16 @@ export const metadata: Metadata = {
 };
 
 export default function BlogPage() {
+  // Only the card fields go to the browser, not every post's full text.
   return (
     <>
-      <BlogHero />
-      <BlogFeatured />
-      <BlogGrid />
-      <BlogCTA />
+      <BlogHero eyebrow={content.eyebrow} heading={content.heading} intro={content.intro} />
+      <BlogBrowser
+        featured={toBlogCardPost(content.featured)}
+        posts={content.posts.map(toBlogCardPost)}
+        categories={content.categories}
+      />
+      <BlogCTA cta={content.cta} />
     </>
   );
 }

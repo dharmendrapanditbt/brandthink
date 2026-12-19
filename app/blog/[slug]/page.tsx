@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import BlogPostClient, { BlogPostData } from "@/components/sections/BlogPostClient";
+import { toBlogCardPost } from "@/components/sections/BlogCard";
 import blogData from "@/content/blog.json";
 
 interface PageProps {
@@ -118,7 +119,15 @@ export default async function BlogPostPage({ params }: PageProps) {
     notFound();
   }
 
-  const relatedPosts = allPosts.filter((p) => p.slug !== post.slug).slice(0, 3);
+  // Posts on the same topic first, then the newest of the rest. Only the
+  // card fields are sent to the browser.
+  const others = allPosts.filter((p) => p.slug !== post.slug);
+  const relatedPosts = [
+    ...others.filter((p) => p.category === post.category),
+    ...others.filter((p) => p.category !== post.category),
+  ]
+    .slice(0, 3)
+    .map(toBlogCardPost);
 
   const postUrl = `${SITE_URL}/blog/${post.slug}/`;
   const faq = faqFromSections(post.sections);

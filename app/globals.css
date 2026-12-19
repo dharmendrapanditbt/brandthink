@@ -535,6 +535,76 @@ button:hover .hover-flip-char {
   transform: translateX(120%);
 }
 
+/* Soft red glow that follows the pointer across a card. The card's
+   pointermove handler sets --mx / --my. */
+.spotlight {
+  position: relative;
+  isolation: isolate;
+}
+
+.spotlight::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: radial-gradient(
+    420px circle at var(--mx, 50%) var(--my, 50%),
+    rgba(232, 0, 14, 0.14),
+    transparent 65%
+  );
+  opacity: 0;
+  transition: opacity 0.4s ease;
+  pointer-events: none;
+}
+
+.spotlight:hover::before {
+  opacity: 1;
+}
+
+/* Hairline grid behind a page hero, fading out towards the bottom.
+   Apply to an empty absolutely positioned element. */
+.hero-grid {
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+  background-size: 72px 72px;
+  mask-image: radial-gradient(ellipse 85% 75% at 65% 0%, #000 25%, transparent 75%);
+  pointer-events: none;
+}
+
+/* Outlined numerals that fill with brand red when their card is hovered */
+.num-outline {
+  color: transparent;
+  -webkit-text-stroke: 1px #4a4a4a;
+  transition:
+    color 0.5s cubic-bezier(0.16, 1, 0.3, 1),
+    -webkit-text-stroke-color 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.group:hover .num-outline {
+  color: var(--color-bt-red);
+  -webkit-text-stroke-color: var(--color-bt-red);
+}
+
+/* Underline that draws in under a (multi-line) title while its card is
+   hovered or focused. Apply to an inline element. */
+.title-sweep {
+  background-image: linear-gradient(var(--color-bt-red), var(--color-bt-red));
+  background-repeat: no-repeat;
+  background-position: 0 100%;
+  background-size: 0% 2px;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+  transition: background-size 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.group:hover .title-sweep,
+.group:focus-within .title-sweep {
+  background-size: 100% 2px;
+}
+
 /* Underline sweep on hover, for nav links */
 .nav-underline {
   position: relative;
@@ -617,7 +687,10 @@ button:hover .hover-flip-char {
   .box-wall,
   .box-wall__spark,
   .typewriter-cursor,
-  .hover-flip-char {
+  .hover-flip-char,
+  .spotlight::before,
+  .num-outline,
+  .title-sweep {
     animation: none !important;
     transition: none !important;
   }
