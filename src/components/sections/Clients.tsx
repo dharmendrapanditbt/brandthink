@@ -24,7 +24,7 @@ function LogoTile({ logo }: { logo: Logo }) {
       alt={logo.name}
       width={logo.width}
       height={logo.height}
-      className="h-8 w-auto max-w-[140px] shrink-0 object-contain grayscale transition-all group-hover:grayscale-0 sm:h-10"
+      className="h-14 w-auto max-w-[180px] shrink-0 object-contain transition-transform duration-500 group-hover:scale-105 motion-reduce:transition-none sm:h-16 lg:h-20 lg:max-w-[240px]"
     />
   ) : (
     <>
