@@ -24,7 +24,7 @@ function LogoTile({ logo }: { logo: Logo }) {
       alt={logo.name}
       width={logo.width}
       height={logo.height}
-      className="h-14 w-auto max-w-[180px] shrink-0 object-contain transition-transform duration-500 group-hover:scale-105 motion-reduce:transition-none sm:h-16 lg:h-20 lg:max-w-[240px]"
+      className="h-16 w-auto max-w-[200px] shrink-0 object-contain transition-transform duration-500 group-hover:scale-105 motion-reduce:transition-none sm:h-20 sm:max-w-[260px] lg:h-24 lg:max-w-[300px]"
     />
   ) : (
     <>
@@ -39,7 +39,7 @@ function LogoTile({ logo }: { logo: Logo }) {
   );
 
   const className =
-    "group flex shrink-0 items-center gap-3 border border-grey-1 bg-grey-2 px-6 py-5 transition-colors hover:border-bt-red hover:bg-off-grey sm:px-8 sm:py-6";
+    "group flex shrink-0 items-center gap-3 border border-grey-1 bg-grey-2 px-7 py-6 transition-colors hover:border-bt-red hover:bg-off-grey sm:px-9 sm:py-7 lg:px-10 lg:py-8";
 
   if ("slug" in logo && logo.slug) {
     return (
