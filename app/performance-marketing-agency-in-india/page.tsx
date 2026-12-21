@@ -692,7 +692,7 @@ function FaqAndBooking() {
           <a href="#booking-form" className="btl-plat-btn btl-faq-cta"><ArrowUpRight /><span>Request A Quote Today</span></a>
         </div>
         <aside className="btl-faq-right" id="booking-form">
-          <h1 className="btl-booking-h1">Book Your Free Consultation Now</h1>
+          <h2 className="btl-booking-h1">Book Your Free Consultation Now</h2>
           <div className="btl-booking-form"><LeadForm /></div>
         </aside>
       </div>

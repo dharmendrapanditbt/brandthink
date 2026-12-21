@@ -245,7 +245,7 @@ export function BlogBrowser({
                     />
                   )}
                   {filter.label}
-                  <span className="text-[10px] tabular-nums text-white/40">{filter.count}</span>
+                  <span className="text-[11px] tabular-nums text-white/60">{filter.count}</span>
                 </span>
               </button>
             );

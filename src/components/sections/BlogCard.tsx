@@ -22,7 +22,7 @@ export function toBlogCardPost(post: BlogCardPost): BlogCardPost {
 /** Topic label with its colour dot, laid over a post image. */
 export function CategoryChip({ label, color }: { label: string; color: string }) {
   return (
-    <span className="inline-flex items-center gap-2 border border-white/10 bg-black/60 px-3 py-1.5 text-[10px] font-semibold uppercase tracking-[0.18em] text-white backdrop-blur-md">
+    <span className="inline-flex items-center gap-2 border border-white/10 bg-black/60 px-3 py-1.5 text-[11px] font-semibold uppercase tracking-[0.18em] text-white backdrop-blur-md">
       <span aria-hidden="true" className="h-1.5 w-1.5 rounded-full" style={{ backgroundColor: color }} />
       {label}
     </span>

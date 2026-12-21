@@ -70,7 +70,7 @@ export default function Navbar() {
           />
         </Link>
 
-        <div className="hidden gap-10 text-sm uppercase tracking-[0.1em] text-light-grey md:flex">
+        <div className="hidden gap-10 text-sm uppercase tracking-[0.1em] text-light-grey lg:flex">
           {navLinks.map((link) =>
             link.href === "/services" ? (
               // Services only opens a dropdown of every service on hover or
@@ -178,7 +178,7 @@ export default function Navbar() {
         <button
           type="button"
           onClick={openBookCallModal}
-          className="btn-brand hidden bg-bt-red text-white md:inline-flex"
+          className="btn-brand hidden bg-bt-red text-white lg:inline-flex"
         >
           <HoverFlipText text={ctaLabel} />
         </button>
@@ -187,14 +187,20 @@ export default function Navbar() {
           type="button"
           aria-label={isOpen ? "Close menu" : "Open menu"}
           onClick={() => setIsOpen((open) => !open)}
-          className="text-white md:hidden"
+          aria-expanded={isOpen}
+          className="-mr-2.5 p-2.5 text-white lg:hidden"
         >
           {isOpen ? <X size={24} /> : <Menu size={24} />}
         </button>
       </div>
 
       {isOpen && (
-        <div className="flex flex-col gap-1 border-t border-grey-1 bg-dark-grey px-6 py-6 md:hidden">
+        // Scrolls on its own when the screen is shorter than the menu, such as a
+        // phone held sideways.
+        <div
+          data-lenis-prevent
+          className="flex max-h-[calc(100dvh-5rem)] flex-col gap-1 overflow-y-auto border-t border-grey-1 bg-dark-grey px-6 py-6 md:px-12 lg:hidden"
+        >
           {navLinks.map((link) => (
             <Fragment key={link.label}>
               {link.href === "/services" ? (
@@ -238,7 +244,7 @@ export default function Navbar() {
               setIsOpen(false);
               openBookCallModal();
             }}
-            className="btn-brand mt-4 bg-bt-red text-white"
+            className="btn-brand mt-4 shrink-0 bg-bt-red text-white"
           >
             <HoverFlipText text={ctaLabel} />
           </button>

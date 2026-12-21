@@ -129,7 +129,7 @@ export default function TechnologyShowcase() {
                   {content.product.dashboardLabel}
                 </span>
 
-                <span className="ml-auto flex items-center gap-2 text-[10px] uppercase tracking-[0.2em] text-green-500">
+                <span className="ml-auto flex items-center gap-2 text-[11px] uppercase tracking-[0.2em] text-green-500">
                   <span ref={liveDotRef} className="h-2 w-2 rounded-full bg-green-500" />
                   Live
                 </span>

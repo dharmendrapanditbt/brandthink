@@ -521,7 +521,7 @@ export default function BlogPostClient({ post, relatedPosts }: BlogPostClientPro
           <div className="mt-16 flex max-w-[720px] flex-wrap items-center justify-between gap-4 border-t border-grey-1 pt-8">
             <Link
               href="/blog"
-              className="group inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.15em] text-bt-red transition-colors hover:text-white"
+              className="group inline-flex items-center gap-2 py-2 text-xs font-semibold uppercase tracking-[0.15em] text-bt-red transition-colors hover:text-white"
             >
               <span className="transition-transform duration-300 group-hover:-translate-x-1 motion-reduce:transition-none">
                 ←
@@ -531,7 +531,7 @@ export default function BlogPostClient({ post, relatedPosts }: BlogPostClientPro
             <button
               type="button"
               onClick={handleShare}
-              className="inline-flex items-center gap-2 text-xs uppercase tracking-wider text-light-grey transition-colors hover:text-white"
+              className="inline-flex items-center gap-2 py-2 text-xs uppercase tracking-wider text-light-grey transition-colors hover:text-white"
             >
               {copied ? <Check size={14} aria-hidden="true" className="text-bt-red" /> : <Link2 size={14} aria-hidden="true" />}
               {copied ? "Copied to Clipboard!" : "Copy Post URL"}

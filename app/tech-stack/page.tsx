@@ -62,42 +62,45 @@ export default function TechStack() {
               const Icon = ICONS[category.icon] ?? Sparkles;
 
               return (
-                <Reveal
-                  key={category.title}
-                  delay={index * 0.08}
-                  className="scan-hover bg-grey-2 transition-colors duration-300 ease-in-out hover:bg-off-grey"
-                >
-                  <div className={`h-1 ${category.color}`} />
+                // The dark cell stays put while its content fades in, so the
+                // grid doesn't show as a solid grey block first.
+                <div key={category.title} className="bg-grey-2">
+                  <Reveal
+                    delay={index * 0.08}
+                    className="scan-hover h-full bg-grey-2 transition-colors duration-300 ease-in-out hover:bg-off-grey"
+                  >
+                    <div className={`h-1 ${category.color}`} />
 
-                  <div className="p-6">
-                    <Icon
-                      size={28}
-                      strokeWidth={1.5}
-                      className="mb-4 text-bt-red"
-                    />
+                    <div className="p-6">
+                      <Icon
+                        size={28}
+                        strokeWidth={1.5}
+                        className="mb-4 text-bt-red"
+                      />
 
-                    <h3 className="mb-3 text-xl bebas text-white sm:text-2xl">
-                      {category.title}
-                    </h3>
+                      <h3 className="mb-3 text-xl bebas text-white sm:text-2xl">
+                        {category.title}
+                      </h3>
 
-                    <p className="mb-4 text-sm leading-relaxed text-light-grey">
-                      {category.description}
-                    </p>
+                      <p className="mb-4 text-sm leading-relaxed text-light-grey">
+                        {category.description}
+                      </p>
 
-                    <div className="h-px bg-grey-1 mb-4" />
+                      <div className="h-px bg-grey-1 mb-4" />
 
-                    <ul className="space-y-2 text-sm text-light-grey">
-                      {category.tools.map((tool) => (
-                        <li key={tool}>
-                          <span className="text-bt-red font-bold">
-                            -&nbsp;&nbsp;
-                          </span>
-                          {tool}
-                        </li>
-                      ))}
-                    </ul>
-                  </div>
-                </Reveal>
+                      <ul className="space-y-2 text-sm text-light-grey">
+                        {category.tools.map((tool) => (
+                          <li key={tool}>
+                            <span className="text-bt-red font-bold">
+                              -&nbsp;&nbsp;
+                            </span>
+                            {tool}
+                          </li>
+                        ))}
+                      </ul>
+                    </div>
+                  </Reveal>
+                </div>
               );
             })}
           </div>

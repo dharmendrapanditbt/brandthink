@@ -30,8 +30,8 @@ export default function AboutPage() {
           </p>
 
           <h1 className="bebas mb-8 max-w-3xl text-4xl uppercase text-white sm:text-5xl md:text-6xl lg:text-7xl">
-            {aboutContent.heading.line1}
-            <span className="block text-bt-red">{aboutContent.heading.highlight}</span>
+            {aboutContent.heading.line1}{" "}
+            <span className="text-bt-red">{aboutContent.heading.highlight}</span>
           </h1>
 
           <div className="max-w-2xl space-y-4 text-base text-light-grey sm:text-lg">

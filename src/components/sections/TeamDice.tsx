@@ -172,6 +172,13 @@ function FacePanel({ member, color }: { member: Member; color: string }) {
         <span className="block text-center text-sm uppercase tracking-[0.15em] text-white">
           {member.name}
         </span>
+        {/* With a mouse the role follows the cursor; touch screens have no
+            hover, so it sits under the name instead. */}
+        {member.designation && (
+          <span className="mt-1 hidden text-center text-xs text-white/70 pointer-coarse:block">
+            {member.designation}
+          </span>
+        )}
       </div>
     </div>
   );
@@ -243,7 +250,7 @@ export default function TeamDice({ members }: { members: Member[] }) {
                   type="button"
                   onClick={() => handleNameClick(index)}
                   className={`bebas text-left text-4xl uppercase tracking-wide transition-colors hover:text-white ${
-                    index === activeIndex ? "text-bt-red" : "text-grey-1"
+                    index === activeIndex ? "text-bt-red" : "text-light-grey/70"
                   }`}
                 >
                   {member.name}

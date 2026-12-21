@@ -189,8 +189,9 @@ body:has(.service-page) {
 @media (max-width: 639px) {
   .btn-brand {
     gap: 0.5rem;
+    min-height: 44px;
     padding: 10px 20px;
-    font-size: 0.65rem;
+    font-size: 0.7rem;
   }
 }
 

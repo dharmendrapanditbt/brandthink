@@ -138,12 +138,12 @@ export default function Footer() {
           {`© ${new Date().getFullYear()} BrandThink. All Rights Reserved.`}
         </p>
 
-        <div className="flex gap-6 text-xs uppercase tracking-[0.2em] text-light-grey">
+        <div className="flex flex-wrap justify-center gap-x-6 text-xs uppercase tracking-[0.2em] text-light-grey">
           {socials.map((social) => (
             <a
               key={social.label}
               href={social.href}
-              className="transition-colors hover:text-white"
+              className="py-2 transition-colors hover:text-white"
             >
               {social.label}
             </a>

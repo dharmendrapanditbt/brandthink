@@ -102,7 +102,7 @@ export default async function CaseStudyDetailPage({
         <div className="mx-auto px-6 md:px-12 lg:px-20">
           <Link
             href="/case-studies"
-            className="mb-8 inline-block text-xs uppercase tracking-[0.2em] text-light-grey transition-colors hover:text-white"
+            className="-mt-2 mb-6 inline-block py-2 text-xs uppercase tracking-[0.2em] text-light-grey transition-colors hover:text-white"
           >
             ← All Case Studies
           </Link>

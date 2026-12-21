@@ -459,14 +459,25 @@
   font-size: 12px; color: var(--site-red);
   text-transform: uppercase; letter-spacing: .2em; margin-bottom: 14px;
 }
-.btl-root.btl-site .ty-footer-nav { display: flex; flex-direction: column; gap: 10px; }
+.btl-root.btl-site .ty-footer-nav { display: flex; flex-direction: column; }
 .btl-root.btl-site .ty-footer-link {
+  padding-block: 6px;
   font-size: 12px; color: var(--site-muted);
   text-transform: uppercase; letter-spacing: .15em; transition: color .3s ease;
 }
 .btl-root.btl-site .ty-footer-link:hover { color: #fff; }
 .btl-root.btl-site .ty-footer-hr { border: none; border-top: 1px solid var(--site-line); margin: 0 0 20px; }
 .btl-root.btl-site .ty-footer-copy { font-size: 12px; color: var(--site-muted); text-align: center; letter-spacing: .05em; }
+
+/* ── TOUCH SCREENS ─────────────────────────────────────────── */
+@media (pointer: coarse) {
+  /* iPhones zoom the page in when a field under 16px is tapped */
+  .btl-root.btl-site .btl-inp,
+  .btl-root.btl-site .btl-sel,
+  .btl-root.btl-site .btl-ta,
+  .btl-root.btl-site .btl-code { font-size: 16px; }
+  .btl-root.btl-site .btl-why-btn { padding-block: 8px; margin-block: -8px; }
+}
 
 /* ── PHONES ────────────────────────────────────────────────── */
 @media (max-width: 1100px) {
@@ -478,7 +489,7 @@
   .btl-root.btl-site .btl-logo img { height: 52px; }
   .btl-root.btl-site .btl-nav-cta,
   .btl-root.btl-site .btl-plat-btn,
-  .btl-root.btl-site .btl-link-btn { gap: .5rem; padding: 10px 20px; font-size: 10.5px; }
+  .btl-root.btl-site .btl-link-btn { gap: .5rem; min-height: 44px; padding: 10px 20px; font-size: 11px; }
   .btl-root.btl-site .btl-submit { padding: 14px 20px; }
   .btl-root.btl-site .btl-hero-inner { padding-top: 48px; }
   .btl-root.btl-site .btl-about,
