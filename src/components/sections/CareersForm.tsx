@@ -73,7 +73,7 @@ export default function CareersForm() {
         if (tried) setErrors(validateCareers(readForm(e.currentTarget)));
       }}
       noValidate
-      className="border border-grey-1 bg-grey-2 p-8 md:p-10"
+      className="border border-grey-1 bg-grey-2 p-6 md:p-10"
     >
       <div className="grid gap-6 sm:grid-cols-2">
         {fields.map((field) => (

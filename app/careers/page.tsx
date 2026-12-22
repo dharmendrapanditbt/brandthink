@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import CareersForm from "@/components/sections/CareersForm";
+import PageHero from "@/components/ui/PageHero";
+import Reveal from "@/components/ui/Reveal";
 import content from "@/content/careers.json";
 
 export const metadata: Metadata = {
@@ -18,32 +20,23 @@ export const metadata: Metadata = {
 
 export default function Careers() {
   return (
-    <section className="bg-dark-grey pb-32 pt-40">
+    <>
+      <PageHero
+        eyebrow={content.eyebrow}
+        line1={content.heading.line1}
+        highlight={content.heading.highlight}
+        intro={<p>{content.description}</p>}
+      />
+
+    <section className="bg-dark-grey pb-20 pt-12 md:pb-32 md:pt-16">
       <div className="mx-auto px-6 md:px-12 lg:px-20">
-        <p
-          className="mb-4 text-sm uppercase tracking-[0.3em] text-bt-red"
-        >
-          {content.eyebrow}
-        </p>
-
-        <h1 className="bebas mb-8 text-4xl uppercase text-white sm:text-5xl md:text-6xl lg:text-7xl">
-          {content.heading.line1}
-          <span className="block text-bt-red">
-            {content.heading.highlight}
-          </span>
-        </h1>
-
-        <p className="mb-16 max-w-2xl text-base text-light-grey sm:text-lg">
-          {content.description}
-        </p>
-
         <div className="grid gap-12 lg:grid-cols-3">
-          <div className="lg:col-span-2">
+          <Reveal className="lg:col-span-2">
             <CareersForm />
-          </div>
+          </Reveal>
 
-          <div className="flex flex-col gap-8">
-            <div className="border border-grey-1 bg-grey-2 p-8">
+          <Reveal delay={0.15} className="flex flex-col gap-8">
+            <div className="border border-grey-1 bg-grey-2 p-6 transition-colors duration-500 hover:border-bt-red/60 md:p-8">
               <p className="mb-6 text-xs uppercase tracking-[0.2em] text-bt-red">
                 How We Hire
               </p>
@@ -69,7 +62,7 @@ export default function Careers() {
               </div>
             </div>
 
-            <div className="border border-grey-1 bg-grey-2 p-8">
+            <div className="border border-grey-1 bg-grey-2 p-6 transition-colors duration-500 hover:border-bt-red/60 md:p-8">
               <p className="mb-4 text-xs uppercase tracking-[0.2em] text-bt-red">
                 {content.questionsLabel}
               </p>
@@ -81,9 +74,10 @@ export default function Careers() {
                 → {content.questionsEmail}
               </a>
             </div>
-          </div>
+          </Reveal>
         </div>
       </div>
     </section>
+    </>
   );
 }

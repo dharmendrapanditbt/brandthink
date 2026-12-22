@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { useBookCallModal } from "@/components/ui/BookCallModal";
+import Reveal from "@/components/ui/Reveal";
 import content from "@/content/footer.json";
 import siteInfo from "@/content/siteInfo.json";
 
@@ -24,9 +25,9 @@ export default function Footer() {
 
   return (
     <footer className="border-t-2 border-bt-red bg-dark-grey">
-      <div className="mx-auto px-6 py-16 md:px-12 lg:px-20 lg:py-20">
-        <div className="grid grid-cols-1 gap-12 sm:grid-cols-2 lg:grid-cols-[1.5fr_1fr_1fr_1fr]">
-          <div>
+      <div className="mx-auto px-6 py-12 md:px-12 md:py-16 lg:px-20 lg:py-20">
+        <div className="grid grid-cols-2 gap-x-6 gap-y-10 sm:gap-12 lg:grid-cols-[1.5fr_1fr_1fr_1fr]">
+          <Reveal className="max-sm:col-span-2">
             <h2
               className="bebas mb-4 text-2xl uppercase text-bt-red sm:text-3xl"
             >
@@ -43,7 +44,7 @@ export default function Footer() {
                   <li key={item.label}>
                     <Link
                       href={item.href}
-                      className="text-light-grey transition-colors hover:text-white"
+                      className="link-nudge text-light-grey hover:text-white"
                     >
                       → {item.label}
                     </Link>
@@ -55,9 +56,9 @@ export default function Footer() {
                 )
               )}
             </ul>
-          </div>
+          </Reveal>
 
-          <div>
+          <Reveal delay={0.08}>
             <p className="mb-4 text-xs uppercase tracking-[0.2em] text-bt-red">
               {columnLabels.services}
             </p>
@@ -67,16 +68,16 @@ export default function Footer() {
                 <li key={item.label}>
                   <Link
                     href={item.href}
-                    className="text-light-grey transition-colors hover:text-white"
+                    className="link-nudge text-light-grey hover:text-white"
                   >
                     {item.label}
                   </Link>
                 </li>
               ))}
             </ul>
-          </div>
+          </Reveal>
 
-          <div>
+          <Reveal delay={0.16}>
             <p className="mb-4 text-xs uppercase tracking-[0.2em] text-bt-red">
               {columnLabels.company}
             </p>
@@ -86,27 +87,27 @@ export default function Footer() {
                 <li key={item.label}>
                   <Link
                     href={item.href}
-                    className="text-light-grey transition-colors hover:text-white"
+                    className="link-nudge text-light-grey hover:text-white"
                   >
                     {item.label}
                   </Link>
                 </li>
               ))}
             </ul>
-          </div>
+          </Reveal>
 
-          <div>
+          <Reveal delay={0.24} className="max-sm:col-span-2">
             <p className="mb-4 text-xs uppercase tracking-[0.2em] text-bt-red">
               {columnLabels.connect}
             </p>
 
-            <ul className="space-y-3">
+            <ul className="max-sm:grid max-sm:grid-cols-2 max-sm:gap-x-6 max-sm:gap-y-3 sm:space-y-3">
               {footerLinks.connect.map((item) =>
                 item.href ? (
                   <li key={item.label}>
                     <Link
                       href={item.href}
-                      className="text-light-grey transition-colors hover:text-white"
+                      className="link-nudge text-light-grey hover:text-white"
                     >
                       {item.label}
                     </Link>
@@ -116,7 +117,7 @@ export default function Footer() {
                     <button
                       type="button"
                       onClick={openBookCallModal}
-                      className="text-light-grey transition-colors hover:text-white"
+                      className="link-nudge text-light-grey hover:text-white"
                     >
                       {item.label}
                     </button>
@@ -124,7 +125,7 @@ export default function Footer() {
                 )
               )}
             </ul>
-          </div>
+          </Reveal>
         </div>
       </div>
 

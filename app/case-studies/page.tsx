@@ -2,7 +2,8 @@ import type { CSSProperties } from "react";
 import type { Metadata } from "next";
 import Link from "next/link";
 import caseStudies from "@/content/caseStudies.json";
-import CaseStudiesCTA from "@/components/sections/CaseStudiesCTA";
+import ClosingCTA from "@/components/sections/ClosingCTA";
+import PageHero from "@/components/ui/PageHero";
 import CaseStudyVisual from "@/components/sections/CaseStudyVisual";
 import Reveal from "@/components/ui/Reveal";
 import AnimatedCounter from "@/components/ui/AnimatedCounter";
@@ -24,32 +25,24 @@ export const metadata: Metadata = {
 export default function CaseStudiesPage() {
   return (
     <>
-      <section className="bg-dark-grey pb-24 pt-40">
-        <div className="mx-auto flex flex-col items-center px-6 text-center md:px-12 lg:px-20">
-          <p
-            className="mb-4 text-sm uppercase tracking-[0.3em] text-bt-red"
-          >
-            Case Studies — Proof of System
+      <PageHero
+        eyebrow="Case Studies — Proof of System"
+        line1="Outcomes,"
+        highlight="Not Outputs."
+        align="center"
+        intro={
+          <p>
+            Every engagement starts with a broken system, not a content gap.
+            Here&apos;s what happens when we fix the system instead.
           </p>
+        }
+      />
 
-          <h1 className="bebas mb-8 text-4xl uppercase text-white sm:text-5xl md:text-6xl lg:text-7xl">
-            Outcomes,
-            <span className="block text-bt-red">Not Outputs.</span>
-          </h1>
-
-          <p className="max-w-2xl text-base text-light-grey sm:text-lg">
-            Every engagement starts with a broken system, not a
-            content gap. Here's what happens when we fix the system
-            instead.
-          </p>
-        </div>
-      </section>
-
-      <section className="bg-dark-grey pb-12">
+      <section className="bg-dark-grey py-12 md:py-16">
         <div className="mx-auto px-6 md:px-12 lg:px-20">
           <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {caseStudies.map((study, index) => (
-              <Reveal key={study.slug} delay={index * 0.06}>
+              <Reveal key={study.slug} delay={(index % 3) * 0.08}>
               <Link
                 href={`/case-studies/${study.slug}`}
                 className="glow-border scan-hover flex h-full flex-col border border-grey-1 bg-grey-2 transition-colors hover:border-grey-1 hover:bg-off-grey"
@@ -67,7 +60,7 @@ export default function CaseStudiesPage() {
                   clientName={study.project.replace(/^Project /, "")}
                 />
 
-                <div className="flex flex-1 flex-col p-8">
+                <div className="flex flex-1 flex-col p-6 md:p-8">
                   <p
                     className="mb-3 text-xs uppercase tracking-[0.2em]"
                     style={{ color: study.color }}
@@ -84,7 +77,7 @@ export default function CaseStudiesPage() {
                   </p>
 
                   <div className="mt-auto border-t border-grey-1 pt-6">
-                    <div className="flex flex-wrap gap-6">
+                    <div className="grid grid-cols-3 gap-3 md:flex md:flex-wrap md:gap-6">
                       {study.stats.map((stat) => (
                         <div key={stat.label}>
                           <div
@@ -109,23 +102,11 @@ export default function CaseStudiesPage() {
         </div>
       </section>
 
-      <section className="bg-off-grey py-24">
-        <div className="mx-auto px-6 text-center md:px-12 lg:px-20">
-          <h2 className="bebas mb-6 text-3xl uppercase text-white sm:text-4xl md:text-5xl">
-            Ready To Become
-            <span className="block text-bt-red">
-              The Next Case Study?
-            </span>
-          </h2>
-
-          <p className="mx-auto mb-10 max-w-xl text-light-grey">
-            No pitches. Just a diagnostic of your current growth
-            system and a clear path forward.
-          </p>
-
-          <CaseStudiesCTA />
-        </div>
-      </section>
+      <ClosingCTA
+        line1="Ready To Become"
+        highlight="The Next Case Study?"
+        paragraph="No pitches. Just a diagnostic of your current growth system and a clear path forward."
+      />
     </>
   );
 }

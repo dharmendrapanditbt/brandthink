@@ -47,13 +47,22 @@ export default function Problem() {
     const cards = cardRefs.current.filter((c): c is HTMLDivElement => !!c);
     if (!section || cards.length === 0) return;
 
-    if (
-      window.matchMedia("(prefers-reduced-motion: reduce)").matches ||
-      !window.matchMedia("(min-width: 1024px)").matches
-    ) {
-      gsap.set(cards, { clearProps: "all" });
-      gsap.set(panelRefs.current.filter(Boolean), { clearProps: "all" });
-      return;
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+
+    // Phones and tablets: the cards rise in one after another instead.
+    if (!window.matchMedia("(min-width: 1024px)").matches) {
+      const ctx = gsap.context(() => {
+        gsap.from(cards, {
+          y: 50,
+          opacity: 0,
+          duration: 0.8,
+          ease: "power3.out",
+          stagger: 0.12,
+          clearProps: "transform,opacity",
+          scrollTrigger: { trigger: cards[0], start: "top 85%", once: true },
+        });
+      }, section);
+      return () => ctx.revert();
     }
 
     const ctx = gsap.context(() => {
@@ -115,12 +124,12 @@ export default function Problem() {
   }
 
   return (
-    <section ref={sectionRef} className="overflow-hidden bg-dark-grey py-32">
+    <section ref={sectionRef} className="overflow-hidden bg-dark-grey py-16 md:py-32">
       <div className="mx-auto px-6 md:px-12 lg:px-20">
-        <div className="mb-16 flex flex-col gap-8 lg:flex-row lg:items-end lg:justify-between">
+        <div className="mb-10 flex flex-col gap-8 md:mb-16 lg:flex-row lg:items-end lg:justify-between">
           <div>
             <p
-              className="mb-4 text-sm uppercase tracking-[0.3em] text-bt-red"
+              className="mb-4 text-xs uppercase tracking-[0.3em] text-bt-red"
             >
               {content.eyebrow}
             </p>
@@ -144,7 +153,7 @@ export default function Problem() {
           </div>
         </div>
 
-        <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-4">
+        <div className="grid grid-cols-2 gap-3 md:gap-4 lg:grid-cols-4">
           {content.items.map((item, index) => {
             const Icon = ICONS[index % ICONS.length];
 
@@ -190,12 +199,12 @@ export default function Problem() {
                   className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/10 to-transparent"
                 />
 
-                <div className="relative z-10 flex h-full flex-col justify-end p-6">
-                  <div className="bebas mb-2 text-4xl text-white/70 sm:text-5xl">
+                <div className="relative z-10 flex h-full flex-col justify-end p-4 md:p-6">
+                  <div className="bebas mb-1 text-3xl text-white/70 sm:text-5xl md:mb-2">
                     {item.number}
                   </div>
 
-                  <h3 className="text-lg font-semibold text-white">
+                  <h3 className="text-sm leading-snug sm:text-lg font-semibold text-white">
                     {/* The link's ::after stretches over the whole card, so
                         clicking anywhere on the card opens the service page. */}
                     <Link

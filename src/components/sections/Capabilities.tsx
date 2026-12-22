@@ -80,7 +80,7 @@ export default function Capabilities() {
     <section id="services" className="overflow-hidden bg-off-grey py-24 lg:py-32">
       <div className="mx-auto mb-10 w-full px-6 md:px-12 lg:mb-16 lg:px-20">
         <p
-          className="mb-4 text-sm uppercase tracking-[0.3em] text-bt-red"
+          className="mb-4 text-xs uppercase tracking-[0.3em] text-bt-red"
         >
           {content.eyebrow}
         </p>

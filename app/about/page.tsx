@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
-import CaseStudiesCTA from "@/components/sections/CaseStudiesCTA";
+import ClosingCTA from "@/components/sections/ClosingCTA";
+import PageHero from "@/components/ui/PageHero";
+import Reveal from "@/components/ui/Reveal";
 import TeamDice from "@/components/sections/TeamDice";
 import aboutContent from "@/content/about-page.json";
 import content from "@/content/team.json";
@@ -21,37 +23,40 @@ export const metadata: Metadata = {
 export default function AboutPage() {
   return (
     <>
-      <section className="bg-dark-grey pb-16 pt-40">
-        <div className="mx-auto flex flex-col items-center border-b border-grey-1 px-6 pb-8 text-center md:px-12 lg:px-20">
-          <p
-            className="mb-4 text-sm uppercase tracking-[0.3em] text-bt-red"
-          >
-            {aboutContent.eyebrow}
-          </p>
+      <PageHero
+        eyebrow={aboutContent.eyebrow}
+        line1={aboutContent.heading.line1}
+        highlight={aboutContent.heading.highlight}
+        align="center"
+        intro={
+          <p>{aboutContent.paragraphs[0]}</p>
+        }
+      />
 
-          <h1 className="bebas mb-8 max-w-3xl text-4xl uppercase text-white sm:text-5xl md:text-6xl lg:text-7xl">
-            {aboutContent.heading.line1}{" "}
-            <span className="text-bt-red">{aboutContent.heading.highlight}</span>
-          </h1>
-
-          <div className="max-w-2xl space-y-4 text-base text-light-grey sm:text-lg">
-            {aboutContent.paragraphs.map((paragraph) => (
-              <p key={paragraph}>{paragraph}</p>
+      <section className="bg-dark-grey py-12 md:py-16">
+        <div className="mx-auto px-6 text-center md:px-12 lg:px-20">
+          <div className="mx-auto max-w-2xl space-y-5 text-base leading-relaxed text-light-grey sm:text-lg">
+            {aboutContent.paragraphs.slice(1).map((paragraph) => (
+              <Reveal key={paragraph}>
+                <p>{paragraph}</p>
+              </Reveal>
             ))}
-            <p className="font-bold">{aboutContent.closing}</p>
+            <Reveal>
+              <p className="font-bold text-white">{aboutContent.closing}</p>
+            </Reveal>
           </div>
         </div>
       </section>
 
-      <section className="bg-dark-grey pb-16">
-        <div className="mx-auto flex flex-col items-center px-6 text-center md:px-12 lg:px-20">
+      <section className="bg-dark-grey py-12 md:py-16">
+        <Reveal className="mx-auto flex flex-col items-center px-6 text-center md:px-12 lg:px-20">
           <p
-            className="mb-4 text-sm uppercase tracking-[0.3em] text-bt-red"
+            className="mb-4 text-xs uppercase tracking-[0.3em] text-bt-red"
           >
             {content.eyebrow}
           </p>
 
-          <h2 className="bebas mb-8 max-w-3xl text-3xl uppercase text-white sm:text-4xl md:text-5xl">
+          <h2 className="bebas mb-8 max-w-3xl text-4xl uppercase text-white sm:text-5xl md:text-6xl">
             {content.heading.line1}{" "}
             <span className="text-bt-red">{content.heading.highlight}</span>
           </h2>
@@ -59,27 +64,16 @@ export default function AboutPage() {
           <p className="max-w-2xl text-base text-light-grey sm:text-lg">
             {content.intro}
           </p>
-        </div>
+        </Reveal>
       </section>
 
       <TeamDice members={content.members} />
 
-      <section className="bg-off-grey py-24">
-        <div className="mx-auto px-6 text-center md:px-12 lg:px-20">
-          <h2 className="bebas mb-6 text-3xl uppercase text-white sm:text-4xl md:text-5xl">
-            {content.cta.heading.line1}
-            <span className="block text-bt-red">
-              {content.cta.heading.highlight}
-            </span>
-          </h2>
-
-          <p className="mx-auto mb-10 max-w-xl text-light-grey">
-            {content.cta.paragraph}
-          </p>
-
-          <CaseStudiesCTA />
-        </div>
-      </section>
+      <ClosingCTA
+        line1={content.cta.heading.line1}
+        highlight={content.cta.heading.highlight}
+        paragraph={content.cta.paragraph}
+      />
     </>
   );
 }

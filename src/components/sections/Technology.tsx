@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import Reveal from "@/components/ui/Reveal";
+import FeatureList from "@/components/ui/FeatureList";
 import AnimatedCounter from "@/components/ui/AnimatedCounter";
 import HoverFlipText from "@/components/ui/HoverFlipText";
 import content from "@/content/technology.json";
@@ -14,12 +15,12 @@ export default function Technology() {
     >
       <div className="mx-auto px-6 md:px-12 lg:px-20">
         <p
-          className="mb-4 text-sm uppercase tracking-[0.3em] text-bt-red"
+          className="mb-4 text-xs uppercase tracking-[0.3em] text-bt-red"
         >
           {content.eyebrow}
         </p>
 
-        <Reveal className="flex flex-col gap-8 mb-16 lg:flex-row lg:items-end lg:justify-between">
+        <Reveal className="flex flex-col gap-8 mb-10 md:mb-16 lg:flex-row lg:items-end lg:justify-between">
           <h2 className="bebas text-4xl sm:text-5xl md:text-6xl lg:text-7xl uppercase text-white flex-1">
             {content.heading.line1}
             <span className="block text-bt-red">
@@ -27,7 +28,7 @@ export default function Technology() {
             </span>
           </h2>
           <div className="flex-1">
-            <p className="text-xs tracking-[0.15em] text-light-grey mb-10">
+            <p className="mb-8 text-base text-light-grey lg:mb-10 lg:text-xs lg:tracking-[0.15em]">
               {content.paragraph}
             </p>
 
@@ -42,12 +43,12 @@ export default function Technology() {
 
         <Reveal delay={0.1} className="overflow-hidden border border-grey-1 bg-off-grey">
           {/* Top Bar */}
-          <div className="flex items-center gap-3 border-b border-grey-1 px-6 py-4">
+          <div className="flex items-center gap-3 border-b border-grey-1 px-4 py-4 sm:px-6">
             <div className="h-3 w-3 rounded-full bg-bt-red" />
             <div className="h-3 w-3 rounded-full bg-yellow-500" />
             <div className="h-3 w-3 rounded-full bg-green-500" />
 
-            <span className="ml-3 text-xs font-medium tracking-[0.2em] text-light-grey">
+            <span className="ml-1 text-xs font-medium tracking-[0.1em] sm:ml-3 sm:tracking-[0.2em] text-light-grey">
               {content.dashboard.title}
             </span>
           </div>
@@ -55,11 +56,11 @@ export default function Technology() {
           {/* Dashboard Body */}
           <div className="p-4 md:p-8 bg-dark-grey">
             {/* Metrics */}
-            <div className="mb-8 grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
+            <div className="grid gap-4 sm:mb-8 sm:grid-cols-2 sm:gap-8 lg:grid-cols-3">
               {content.dashboard.metrics.map((metric) => (
                 <div
                   key={metric.label}
-                  className="scan-hover bg-off-grey p-6 md:p-8 border-l-4 border-bt-red"
+                  className="scan-hover bg-off-grey p-5 md:p-8 border-l-4 border-bt-red"
                 >
                   <p className="mb-3 text-xs tracking-[0.15em] text-light-grey">
                     {metric.label}
@@ -79,7 +80,7 @@ export default function Technology() {
         </Reveal>
       </div>
 
-      <div className="mx-auto mt-24 px-6 md:px-12 lg:px-20">
+      <div className="mx-auto mt-16 px-6 md:mt-24 md:px-12 lg:px-20">
         <Reveal className="mx-auto text-center">
           <p className="mb-4 text-xs uppercase tracking-[0.3em] text-bt-red">
             {content.orm.eyebrow}
@@ -92,25 +93,15 @@ export default function Technology() {
             </span>
           </h2>
 
-          <p className="mx-auto mb-12 max-w-2xl text-base text-light-grey sm:text-lg">
+          <p className="mx-auto mb-8 max-w-2xl md:mb-12 text-base text-light-grey sm:text-lg">
             {content.orm.brief}
           </p>
         </Reveal>
 
-        <Reveal delay={0.1}>
-          <ul className="grid gap-4 sm:grid-cols-2">
-            {content.orm.features.map((feature) => (
-              <li
-                key={feature}
-                className="scan-hover flex items-start gap-3 border border-grey-1 bg-off-grey p-4 text-sm text-light-grey"
-              >
-                <span className="mt-0.5 text-bt-red">▹</span>
-                <span>{feature}</span>
-              </li>
-            ))}
-          </ul>
+        <FeatureList items={content.orm.features} />
 
-          <div className="mt-12 text-center">
+        <Reveal>
+          <div className="mt-8 text-center md:mt-12">
             <Link
               href="/technology"
               className="btn-brand inline-flex bg-bt-red text-white hover:bg-[#ff2a36] transition-all duration-300 ease-in-out"

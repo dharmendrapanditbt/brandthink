@@ -9,7 +9,8 @@ import {
   type LucideIcon,
 } from "lucide-react";
 import Reveal from "@/components/ui/Reveal";
-import CaseStudiesCTA from "@/components/sections/CaseStudiesCTA";
+import ClosingCTA from "@/components/sections/ClosingCTA";
+import PageHero from "@/components/ui/PageHero";
 import content from "@/content/techStack.json";
 
 export const metadata: Metadata = {
@@ -38,25 +39,15 @@ const ICONS: Record<string, LucideIcon> = {
 export default function TechStack() {
   return (
     <>
-      <section className="bg-dark-grey pb-12 pt-40">
+      <PageHero
+        eyebrow={content.eyebrow}
+        line1={content.heading.line1}
+        highlight={content.heading.highlight}
+        intro={<p>{content.description}</p>}
+      />
+
+      <section className="bg-dark-grey py-12 md:pb-24 md:pt-16">
         <div className="mx-auto px-6 md:px-12 lg:px-20">
-          <p
-            className="mb-4 text-sm uppercase tracking-[0.3em] text-bt-red"
-          >
-            {content.eyebrow}
-          </p>
-
-          <h1 className="bebas mb-8 max-w-3xl text-4xl uppercase text-white sm:text-5xl md:text-6xl lg:text-7xl">
-            {content.heading.line1}
-            <span className="block text-bt-red">
-              {content.heading.highlight}
-            </span>
-          </h1>
-
-          <p className="mb-16 max-w-2xl text-base text-light-grey sm:text-lg">
-            {content.description}
-          </p>
-
           <div className="grid gap-px bg-grey-1 sm:grid-cols-2 lg:grid-cols-3">
             {content.categories.map((category, index) => {
               const Icon = ICONS[category.icon] ?? Sparkles;
@@ -107,22 +98,11 @@ export default function TechStack() {
         </div>
       </section>
 
-      <section className="bg-off-grey py-24">
-        <div className="mx-auto px-6 text-center md:px-12 lg:px-20">
-          <h2 className="bebas mb-6 text-3xl uppercase text-white sm:text-4xl md:text-5xl">
-            {content.cta.heading.line1}
-            <span className="block text-bt-red">
-              {content.cta.heading.highlight}
-            </span>
-          </h2>
-
-          <p className="mx-auto mb-10 max-w-xl text-light-grey">
-            {content.cta.paragraph}
-          </p>
-
-          <CaseStudiesCTA />
-        </div>
-      </section>
+      <ClosingCTA
+        line1={content.cta.heading.line1}
+        highlight={content.cta.heading.highlight}
+        paragraph={content.cta.paragraph}
+      />
     </>
   );
 }

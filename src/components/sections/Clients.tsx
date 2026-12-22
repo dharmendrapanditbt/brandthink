@@ -122,7 +122,7 @@ export default function Clients() {
   return (
     <section
       ref={sectionRef}
-      className="overflow-hidden border-t border-grey-1 bg-off-grey py-24 md:py-36"
+      className="overflow-hidden border-t border-grey-1 bg-off-grey py-16 md:py-36"
     >
       <div className="mx-auto px-6 md:px-12 lg:px-20">
         <p className="mb-4 text-center text-xs uppercase tracking-[0.3em] text-bt-red">

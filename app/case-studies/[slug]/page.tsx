@@ -2,7 +2,8 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import Link from "next/link";
 import caseStudies from "@/content/caseStudies.json";
-import CaseStudiesCTA from "@/components/sections/CaseStudiesCTA";
+import ClosingCTA from "@/components/sections/ClosingCTA";
+import { Enter, HeroBackdrop, RisingWords } from "@/components/ui/PageHero";
 import CaseStudyVisual from "@/components/sections/CaseStudyVisual";
 import Reveal from "@/components/ui/Reveal";
 import AnimatedCounter from "@/components/ui/AnimatedCounter";
@@ -97,9 +98,11 @@ export default async function CaseStudyDetailPage({
       ) : null}
 
       <section
-        className={`bg-dark-grey pb-16 ${study.heroImage ? "pt-16" : "pt-40"}`}
+        className={`relative overflow-hidden bg-dark-grey pb-16 ${study.heroImage ? "pt-12 md:pt-16" : "pt-32 md:pt-40"}`}
       >
-        <div className="mx-auto px-6 md:px-12 lg:px-20">
+        {!study.heroImage && <HeroBackdrop />}
+        <div className="relative mx-auto px-6 md:px-12 lg:px-20">
+          <Enter>
           <Link
             href="/case-studies"
             className="-mt-2 mb-6 inline-block py-2 text-xs uppercase tracking-[0.2em] text-light-grey transition-colors hover:text-white"
@@ -108,14 +111,15 @@ export default async function CaseStudyDetailPage({
           </Link>
 
           <p
-            className="mb-4 text-sm uppercase tracking-[0.3em]"
+            className="mb-4 text-xs uppercase tracking-[0.3em]"
             style={{ color: study.color }}
           >
             {study.project} — {study.industry}
           </p>
+          </Enter>
 
-          <h1 className="bebas mb-8 max-w-3xl text-4xl uppercase text-white sm:text-5xl md:text-6xl">
-            {study.title}
+          <h1 className="bebas mb-8 max-w-5xl text-[clamp(2.75rem,7.5vw,5.75rem)] uppercase leading-[0.92] text-white">
+            <RisingWords text={study.title} />
           </h1>
 
           <div className="flex flex-wrap gap-8 border-t border-grey-1 pt-8">
@@ -181,23 +185,11 @@ export default async function CaseStudyDetailPage({
         </div>
       </section>
 
-      <section className="bg-off-grey py-24">
-        <div className="mx-auto px-6 text-center md:px-12 lg:px-20">
-          <h2 className="bebas mb-6 text-3xl uppercase text-white sm:text-4xl md:text-5xl">
-            Ready To Become
-            <span className="block text-bt-red">
-              The Next Case Study?
-            </span>
-          </h2>
-
-          <p className="mx-auto mb-10 max-w-xl text-light-grey">
-            No pitches. Just a diagnostic of your current growth
-            system and a clear path forward.
-          </p>
-
-          <CaseStudiesCTA />
-        </div>
-      </section>
+      <ClosingCTA
+        line1="Ready To Become"
+        highlight="The Next Case Study?"
+        paragraph="No pitches. Just a diagnostic of your current growth system and a clear path forward."
+      />
 
       <section className="bg-dark-grey py-24">
         <div className="mx-auto px-6 md:px-12 lg:px-20">

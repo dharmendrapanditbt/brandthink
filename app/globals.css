@@ -677,8 +677,79 @@ button:hover .hover-flip-char {
   pointer-events: none;
 }
 
+/* Text links that slide a little towards the pointer */
+.link-nudge {
+  display: inline-block;
+  transition: color 0.3s ease, translate 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@media (hover: hover) {
+  .link-nudge:hover {
+    translate: 5px 0;
+  }
+}
+
+/* Slow pulse for the glow behind the closing call to action */
+.breathing-glow {
+  animation: breathing-glow 6s ease-in-out infinite;
+}
+
+@keyframes breathing-glow {
+  50% {
+    opacity: 0.45;
+  }
+}
+
+/* Touch screens have no hover, so buttons and cards react to the finger,
+   and cards get their light sweep once as they scroll into view. */
+@media (hover: none) {
+  .btn-brand,
+  .scan-hover,
+  .glow-border {
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  .btn-brand:active {
+    scale: 0.96;
+  }
+
+  a.scan-hover:active,
+  a.glow-border:active,
+  .scan-hover:has(a:active) {
+    scale: 0.985;
+  }
+
+  a.scan-hover,
+  .scan-hover:has(a) {
+    transition: scale 0.25s ease;
+  }
+
+  @supports (animation-timeline: view()) {
+    @media (prefers-reduced-motion: no-preference) {
+      .scan-hover::after {
+        transition: none;
+        animation: scan-sweep linear both;
+        animation-timeline: view();
+        animation-range: entry 60% cover 65%;
+      }
+    }
+  }
+}
+
+@keyframes scan-sweep {
+  from {
+    transform: translateX(-120%);
+  }
+
+  to {
+    transform: translateX(120%);
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
 
+  .breathing-glow,
+  .link-nudge,
   .glitch-ambient::before,
   .glitch-ambient::after,
   .scanlines,

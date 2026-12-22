@@ -14,7 +14,7 @@ export default function NotFound() {
 
       <div className="relative z-10 mx-auto w-full px-6 text-center md:px-12 lg:px-20">
         <h3
-          className="mb-6 block text-sm uppercase tracking-[0.3em] text-bt-red"
+          className="mb-6 block text-xs uppercase tracking-[0.3em] text-bt-red"
         >
           {content.eyebrow}
         </h3>

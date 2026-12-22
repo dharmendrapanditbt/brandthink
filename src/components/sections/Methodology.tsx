@@ -85,13 +85,13 @@ export default function Methodology() {
     <section ref={sectionRef} id="methodology" className="bg-dark-grey py-16">
       <div className="mx-auto px-6 md:px-12 lg:px-20">
         <p
-          className="mb-4 text-center text-sm uppercase tracking-[0.3em] text-bt-red"
+          className="mb-4 text-center text-xs uppercase tracking-[0.3em] text-bt-red"
         >
           {content.eyebrow}
         </p>
 
         <Reveal className="mx-auto text-center">
-          <h2 className="mb-8 bebas text-4xl sm:text-5xl md:text-6xl lg:text-7xl uppercase text-white font-bold">
+          <h2 className="mb-8 bebas text-4xl max-sm:text-balance sm:text-5xl md:text-6xl lg:text-7xl uppercase text-white font-bold">
             {content.heading.line1}
             <DecryptText
               text={content.heading.highlight}
@@ -101,7 +101,7 @@ export default function Methodology() {
         </Reveal>
 
         <Reveal delay={0.1} className="mx-auto text-center">
-          <p className="mx-auto mb-24 max-w-2xl text-base text-light-grey sm:text-lg">
+          <p className="mx-auto mb-12 max-w-2xl md:mb-24 text-base text-light-grey sm:text-lg">
             {content.body}
           </p>
         </Reveal>
@@ -124,18 +124,20 @@ export default function Methodology() {
             className="absolute top-7 hidden h-3 w-3 -translate-x-1/2 -translate-y-1/2 rounded-full bg-white shadow-[0_0_12px_4px_rgba(232,0,14,0.7)] lg:block"
           />
 
-          <div className="grid gap-12 sm:grid-cols-2 lg:grid-cols-5">
+          <div className="grid gap-9 sm:grid-cols-2 sm:gap-12 lg:grid-cols-5">
             {content.steps.map((step, index) => (
+              // On phones each step is a row with its number on the left,
+              // joined to the next by a line.
               <Reveal
                 key={step.number}
                 delay={index * 0.1}
-                className="relative z-10 text-center"
+                className="relative z-10 max-sm:grid max-sm:grid-cols-[3rem_1fr] max-sm:gap-x-5 max-sm:before:absolute max-sm:before:-bottom-9 max-sm:before:left-6 max-sm:before:top-12 max-sm:before:w-px max-sm:before:bg-bt-red/50 max-sm:last:before:hidden sm:text-center"
               >
                 <div
                   ref={(el) => {
                     nodeRefs.current[index] = el;
                   }}
-                  className={`mx-auto mb-6 flex h-14 w-14 items-center justify-center rounded-full text-xl bebas text-white ${step.color}`}
+                  className={`flex h-12 w-12 items-center max-sm:row-span-3 sm:mx-auto sm:mb-6 sm:h-14 sm:w-14 justify-center rounded-full text-xl bebas text-white ${step.color}`}
                 >
                   {step.number}
                 </div>

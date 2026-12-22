@@ -101,7 +101,7 @@ export default function AboutTimeline() {
         >
           <Reveal className="max-w-4xl">
             <p
-              className="mb-4 text-sm uppercase tracking-[0.3em] text-bt-red"
+              className="mb-4 text-xs uppercase tracking-[0.3em] text-bt-red"
             >
               {content.eyebrow}
             </p>

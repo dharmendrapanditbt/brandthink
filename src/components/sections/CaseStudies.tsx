@@ -100,11 +100,11 @@ export default function CaseStudies() {
 
   return (
     <>
-      <div className="bg-off-grey px-6 pb-8 pt-24 md:px-12 lg:px-20">
+      <div className="bg-off-grey px-6 pb-8 pt-16 md:px-12 md:pt-24 lg:px-20">
         <div className="flex flex-col gap-8 lg:flex-row lg:items-end lg:justify-between">
           <div>
             <p
-              className="mb-4 text-sm uppercase tracking-[0.3em] text-bt-red"
+              className="mb-4 text-xs uppercase tracking-[0.3em] text-bt-red"
             >
               {content.eyebrow}
             </p>
@@ -133,14 +133,20 @@ export default function CaseStudies() {
         </div>
       </div>
 
+      {/* Phones get a plain swipeable row. From md up the section is pinned
+          and page scroll moves the cards sideways. */}
       <section
         id="cases"
         ref={sectionRef}
-        className="relative bg-off-grey"
-        style={{ height: `${featuredCaseStudies.length * VH_PER_CARD}vh` }}
+        className="relative bg-off-grey md:h-[var(--pin-height)]"
+        style={
+          {
+            "--pin-height": `${featuredCaseStudies.length * VH_PER_CARD}vh`,
+          } as React.CSSProperties
+        }
       >
-        <div className="sticky top-0 flex h-screen flex-col justify-center overflow-hidden pb-8 pt-24">
-          <div className="absolute right-6 top-1/2 z-30 flex -translate-y-1/2 flex-col gap-3 md:right-12">
+        <div className="flex flex-col justify-center pb-16 md:sticky md:top-0 md:h-screen md:overflow-hidden md:pb-8 md:pt-24">
+          <div className="absolute right-6 top-1/2 z-30 hidden -translate-y-1/2 flex-col gap-3 md:right-12 md:flex">
             <button
               type="button"
               onClick={() => skipToSectionEdge("start")}
@@ -160,11 +166,14 @@ export default function CaseStudies() {
             </button>
           </div>
 
-            <div ref={containerRef} className="overflow-hidden">
+            <div
+              ref={containerRef}
+              className="no-scrollbar snap-x snap-mandatory scroll-px-6 overflow-x-auto py-2 md:snap-none md:overflow-hidden md:py-0"
+            >
               <motion.div
                 ref={trackRef}
                 style={{ x }}
-                className="flex w-max gap-6 px-6 md:px-12 lg:px-20"
+                className="flex w-max gap-4 px-6 max-md:transform-none! md:gap-6 md:px-12 lg:px-20"
               >
                 {featuredCaseStudies.map((study, index) => (
                   <Link
@@ -175,7 +184,7 @@ export default function CaseStudies() {
                     }}
                     onMouseMove={(e) => handleTiltMove(index, e)}
                     onMouseLeave={() => handleTiltLeave(index)}
-                    className="glow-border scan-hover flex w-[85vw] max-w-[820px] shrink-0 flex-col border border-grey-1 bg-grey-2 transition-colors hover:border-grey-1 hover:bg-off-grey"
+                    className="glow-border scan-hover flex w-[82vw] max-w-[820px] md:w-[85vw] shrink-0 snap-start flex-col border border-grey-1 bg-grey-2 transition-colors hover:border-grey-1 hover:bg-off-grey"
                   >
                     <CaseStudyVisual
                       icon={study.icon}
@@ -203,7 +212,7 @@ export default function CaseStudies() {
 
                       <div className="mb-3 border-t border-grey-1" />
 
-                      <div className="flex flex-wrap gap-4 md:gap-6">
+                      <div className="grid grid-cols-3 gap-3 md:flex md:flex-wrap md:gap-6">
                         {study.stats.map((stat) => (
                           <div key={stat.label}>
                             <div

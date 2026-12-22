@@ -14,6 +14,7 @@ import {
 import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import Reveal from "@/components/ui/Reveal";
+import FeatureList from "@/components/ui/FeatureList";
 import AnimatedCounter from "@/components/ui/AnimatedCounter";
 import content from "@/content/technologyPage.json";
 
@@ -92,14 +93,14 @@ export default function TechnologyShowcase() {
   return (
     <>
       {/* Dashboard window */}
-      <section className="border-t border-grey-1 bg-off-grey py-24 lg:py-32">
+      <section className="border-t border-grey-1 bg-off-grey py-16 md:py-24 lg:py-32">
         <div className="mx-auto px-6 md:px-12 lg:px-20">
           <Reveal>
             <p className="mb-4 text-xs uppercase tracking-[0.3em] text-bt-red">
               {content.product.eyebrow}
             </p>
 
-            <h2 className="bebas mb-8 text-4xl uppercase leading-[0.95] text-white sm:text-5xl md:text-6xl lg:text-7xl">
+            <h2 className="bebas mb-8 text-4xl uppercase leading-[0.95] text-white max-md:text-balance sm:text-5xl md:text-6xl lg:text-7xl">
               {content.product.name}
               <span className="block text-bt-red">
                 {content.product.tagline}
@@ -110,7 +111,7 @@ export default function TechnologyShowcase() {
               {content.product.subheading}
             </p>
 
-            <p className="mb-12 max-w-2xl text-base text-light-grey sm:text-lg">
+            <p className="mb-8 max-w-2xl md:mb-12 text-base text-light-grey sm:text-lg">
               {content.product.body}
             </p>
           </Reveal>
@@ -118,27 +119,27 @@ export default function TechnologyShowcase() {
           <Reveal delay={0.1}>
             <div className="overflow-hidden border border-grey-1 bg-dark-grey">
               {/* Window chrome */}
-              <div className="flex items-center gap-3 border-b border-grey-1 px-6 py-4">
+              <div className="flex items-center gap-3 border-b border-grey-1 px-4 py-4 sm:px-6">
                 <div className="h-3 w-3 rounded-full bg-bt-red" />
                 <div className="h-3 w-3 rounded-full bg-yellow-500" />
                 <div className="h-3 w-3 rounded-full bg-green-500" />
 
-                <span className="ml-3 text-xs font-medium tracking-[0.2em] text-light-grey">
+                <span className="ml-1 text-xs font-medium tracking-[0.1em] sm:ml-3 sm:tracking-[0.2em] text-light-grey">
                   {content.product.dashboardLabel}
                 </span>
               </div>
 
               {/* Metrics */}
-              <div className="grid gap-6 p-6 sm:grid-cols-3 md:p-8">
+              <div className="grid gap-3 p-4 sm:grid-cols-3 sm:gap-6 sm:p-6 md:p-8">
                 {content.product.stats.map((stat) => (
                   <div
                     key={stat.label}
-                    className="scan-hover border-l-4 border-bt-red bg-off-grey p-6"
+                    className="scan-hover border-l-4 border-bt-red bg-off-grey max-sm:flex max-sm:items-center max-sm:justify-between max-sm:gap-4 max-sm:px-5 max-sm:py-4 sm:p-6"
                   >
-                    <p className="mb-2 text-xs tracking-[0.15em] text-light-grey">
+                    <p className="text-xs tracking-[0.15em] sm:mb-2 text-light-grey">
                       {stat.label}
                     </p>
-                    <h3 className="bebas text-4xl text-white sm:text-5xl">
+                    <h3 className="bebas whitespace-nowrap text-3xl text-white sm:text-4xl lg:text-5xl">
                       {/* Count up numbers only, so "D2C" isn't animated. */}
                       {/^\d/.test(stat.value) ? (
                         <AnimatedCounter value={stat.value} />
@@ -155,7 +156,7 @@ export default function TechnologyShowcase() {
       </section>
 
       {/* Capability panels */}
-      <section className="bg-dark-grey py-24 lg:py-32">
+      <section className="bg-dark-grey py-16 md:py-24 lg:py-32">
         <div className="mx-auto px-6 md:px-12 lg:px-20">
           <Reveal>
             <p className="mb-4 text-xs uppercase tracking-[0.3em] text-bt-red">
@@ -169,7 +170,7 @@ export default function TechnologyShowcase() {
               </span>
             </h2>
 
-            <p className="mb-12 max-w-2xl text-lg font-semibold text-white sm:text-xl">
+            <p className="mb-8 max-w-2xl md:mb-12 text-lg font-semibold text-white sm:text-xl">
               {content.pillarsIntro.subheading}
             </p>
           </Reveal>
@@ -182,13 +183,18 @@ export default function TechnologyShowcase() {
               const Icon = ICONS[pillar.icon] ?? MessageSquareText;
 
               return (
+                // The dark cell stays put while its card wipes in, so the grid
+                // doesn't show as a grey block first. The seventh card fills
+                // the last row instead of leaving a gap.
                 <div
                   key={pillar.title}
+                  className="bg-grey-2 last:sm:col-span-2 last:lg:col-span-3"
+                >
+                <div
                   ref={(el) => {
                     cardRefs.current[index] = el;
                   }}
-                  // The seventh card fills the last row instead of leaving a gap.
-                  className="bg-grey-2 p-6 last:sm:col-span-2 md:p-8 last:lg:col-span-3"
+                  className="h-full bg-grey-2 p-6 md:p-8"
                 >
                   <div className="mb-6 flex items-center justify-between">
                     <Icon
@@ -234,6 +240,7 @@ export default function TechnologyShowcase() {
                     ))}
                   </div>
                 </div>
+                </div>
               );
             })}
           </div>
@@ -241,14 +248,14 @@ export default function TechnologyShowcase() {
       </section>
 
       {/* MarTech advantage */}
-      <section className="border-t border-grey-1 bg-dark-grey pb-12 pt-24 lg:pt-32">
+      <section className="border-t border-grey-1 bg-dark-grey pb-16 pt-16 md:pb-12 md:pt-24 lg:pt-32">
         <div className="mx-auto px-6 md:px-12 lg:px-20">
           <Reveal>
             <p className="mb-4 text-xs uppercase tracking-[0.3em] text-bt-red">
               {content.advantage.eyebrow}
             </p>
 
-            <h2 className="bebas mb-8 text-4xl uppercase leading-[0.95] text-white sm:text-5xl md:text-6xl lg:text-7xl">
+            <h2 className="bebas mb-8 text-4xl uppercase leading-[0.95] text-white max-md:text-balance sm:text-5xl md:text-6xl lg:text-7xl">
               {content.advantage.heading.line1}
               <span className="block text-bt-red">
                 {content.advantage.heading.highlight}
@@ -259,24 +266,12 @@ export default function TechnologyShowcase() {
               {content.advantage.subheading}
             </p>
 
-            <p className="mb-12 max-w-2xl text-base text-light-grey sm:text-lg">
+            <p className="mb-8 max-w-2xl md:mb-12 text-base text-light-grey sm:text-lg">
               {content.advantage.body}
             </p>
           </Reveal>
 
-          <Reveal delay={0.1}>
-            <ul className="grid gap-4 sm:grid-cols-2">
-              {content.advantage.features.map((feature) => (
-                <li
-                  key={feature}
-                  className="scan-hover flex items-start gap-3 border border-grey-1 bg-grey-2 p-4 text-sm text-light-grey"
-                >
-                  <span className="mt-0.5 text-bt-red">▹</span>
-                  <span>{feature}</span>
-                </li>
-              ))}
-            </ul>
-          </Reveal>
+          <FeatureList items={content.advantage.features} />
         </div>
       </section>
     </>
