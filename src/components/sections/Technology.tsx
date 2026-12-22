@@ -109,6 +109,15 @@ export default function Technology() {
               </li>
             ))}
           </ul>
+
+          <div className="mt-12 text-center">
+            <Link
+              href="/technology"
+              className="btn-brand inline-flex bg-bt-red text-white hover:bg-[#ff2a36] transition-all duration-300 ease-in-out"
+            >
+              <HoverFlipText text={content.orm.buttonLabel} />
+            </Link>
+          </div>
         </Reveal>
       </div>
     </section>

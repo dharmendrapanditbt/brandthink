@@ -3,10 +3,11 @@
 import { useLayoutEffect, useRef } from "react";
 import {
   MessageSquareText,
-  Newspaper,
+  TrendingUp,
+  Megaphone,
+  Palette,
   Radar,
   Target,
-  BellRing,
   FileBarChart,
   type LucideIcon,
 } from "lucide-react";
@@ -20,10 +21,11 @@ gsap.registerPlugin(ScrollTrigger);
 
 const ICONS: Record<string, LucideIcon> = {
   MessageSquareText,
-  Newspaper,
+  TrendingUp,
+  Megaphone,
+  Palette,
   Radar,
   Target,
-  BellRing,
   FileBarChart,
 };
 
@@ -31,7 +33,6 @@ export default function TechnologyShowcase() {
   const gridRef = useRef<HTMLDivElement>(null);
   const cardRefs = useRef<(HTMLDivElement | null)[]>([]);
   const barRefs = useRef<(HTMLDivElement | null)[]>([]);
-  const liveDotRef = useRef<HTMLSpanElement>(null);
 
   useLayoutEffect(() => {
     const grid = gridRef.current;
@@ -48,17 +49,6 @@ export default function TechnologyShowcase() {
         if (bar) gsap.set(bar, { width: `${content.pillars[i].barPercent}%` });
       });
       return;
-    }
-
-    if (liveDotRef.current) {
-      gsap.to(liveDotRef.current, {
-        opacity: 0.25,
-        scale: 0.85,
-        duration: 0.9,
-        repeat: -1,
-        yoyo: true,
-        ease: "power1.inOut",
-      });
     }
 
     const ctx = gsap.context(() => {
@@ -109,12 +99,20 @@ export default function TechnologyShowcase() {
               {content.product.eyebrow}
             </p>
 
-            <h2 className="bebas mb-10 text-4xl uppercase leading-[0.95] text-white sm:text-5xl md:text-6xl lg:text-7xl">
+            <h2 className="bebas mb-8 text-4xl uppercase leading-[0.95] text-white sm:text-5xl md:text-6xl lg:text-7xl">
               {content.product.name}
               <span className="block text-bt-red">
                 {content.product.tagline}
               </span>
             </h2>
+
+            <p className="mb-4 max-w-2xl text-lg font-semibold text-white sm:text-xl">
+              {content.product.subheading}
+            </p>
+
+            <p className="mb-12 max-w-2xl text-base text-light-grey sm:text-lg">
+              {content.product.body}
+            </p>
           </Reveal>
 
           <Reveal delay={0.1}>
@@ -127,11 +125,6 @@ export default function TechnologyShowcase() {
 
                 <span className="ml-3 text-xs font-medium tracking-[0.2em] text-light-grey">
                   {content.product.dashboardLabel}
-                </span>
-
-                <span className="ml-auto flex items-center gap-2 text-[11px] uppercase tracking-[0.2em] text-green-500">
-                  <span ref={liveDotRef} className="h-2 w-2 rounded-full bg-green-500" />
-                  Live
                 </span>
               </div>
 
@@ -146,7 +139,12 @@ export default function TechnologyShowcase() {
                       {stat.label}
                     </p>
                     <h3 className="bebas text-4xl text-white sm:text-5xl">
-                      <AnimatedCounter value={stat.value} />
+                      {/* Count up numbers only, so "D2C" isn't animated. */}
+                      {/^\d/.test(stat.value) ? (
+                        <AnimatedCounter value={stat.value} />
+                      ) : (
+                        stat.value
+                      )}
                     </h3>
                   </div>
                 ))}
@@ -159,6 +157,23 @@ export default function TechnologyShowcase() {
       {/* Capability panels */}
       <section className="bg-dark-grey py-24 lg:py-32">
         <div className="mx-auto px-6 md:px-12 lg:px-20">
+          <Reveal>
+            <p className="mb-4 text-xs uppercase tracking-[0.3em] text-bt-red">
+              {content.pillarsIntro.eyebrow}
+            </p>
+
+            <h2 className="bebas mb-8 text-4xl uppercase leading-[0.95] text-white sm:text-5xl md:text-6xl lg:text-7xl">
+              {content.pillarsIntro.heading.line1}
+              <span className="block text-bt-red">
+                {content.pillarsIntro.heading.highlight}
+              </span>
+            </h2>
+
+            <p className="mb-12 max-w-2xl text-lg font-semibold text-white sm:text-xl">
+              {content.pillarsIntro.subheading}
+            </p>
+          </Reveal>
+
           <div
             ref={gridRef}
             className="grid gap-px overflow-hidden bg-grey-1 sm:grid-cols-2 lg:grid-cols-3"
@@ -172,7 +187,8 @@ export default function TechnologyShowcase() {
                   ref={(el) => {
                     cardRefs.current[index] = el;
                   }}
-                  className="bg-grey-2 p-6 md:p-8"
+                  // The seventh card fills the last row instead of leaving a gap.
+                  className="bg-grey-2 p-6 last:sm:col-span-2 md:p-8 last:lg:col-span-3"
                 >
                   <div className="mb-6 flex items-center justify-between">
                     <Icon
@@ -203,6 +219,10 @@ export default function TechnologyShowcase() {
                     {pillar.headline}
                   </h3>
 
+                  <p className="mb-6 max-w-2xl text-sm leading-relaxed text-light-grey">
+                    {pillar.body}
+                  </p>
+
                   <div className="flex flex-wrap gap-2">
                     {pillar.tags.map((tag) => (
                       <span
@@ -220,29 +240,33 @@ export default function TechnologyShowcase() {
         </div>
       </section>
 
-      {/* ORM platform */}
+      {/* MarTech advantage */}
       <section className="border-t border-grey-1 bg-dark-grey pb-12 pt-24 lg:pt-32">
         <div className="mx-auto px-6 md:px-12 lg:px-20">
           <Reveal>
             <p className="mb-4 text-xs uppercase tracking-[0.3em] text-bt-red">
-              {content.ormProduct.eyebrow}
+              {content.advantage.eyebrow}
             </p>
 
             <h2 className="bebas mb-8 text-4xl uppercase leading-[0.95] text-white sm:text-5xl md:text-6xl lg:text-7xl">
-              {content.ormProduct.heading.line1}
+              {content.advantage.heading.line1}
               <span className="block text-bt-red">
-                {content.ormProduct.heading.highlight}
+                {content.advantage.heading.highlight}
               </span>
             </h2>
 
+            <p className="mb-4 max-w-2xl text-lg font-semibold text-white sm:text-xl">
+              {content.advantage.subheading}
+            </p>
+
             <p className="mb-12 max-w-2xl text-base text-light-grey sm:text-lg">
-              {content.ormProduct.brief}
+              {content.advantage.body}
             </p>
           </Reveal>
 
           <Reveal delay={0.1}>
             <ul className="grid gap-4 sm:grid-cols-2">
-              {content.ormProduct.features.map((feature) => (
+              {content.advantage.features.map((feature) => (
                 <li
                   key={feature}
                   className="scan-hover flex items-start gap-3 border border-grey-1 bg-grey-2 p-4 text-sm text-light-grey"

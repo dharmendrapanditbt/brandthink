@@ -1,98 +1,161 @@
 {
   "eyebrow": "Technology",
   "heading": {
-    "line1": "We Don't Just Monitor Reputation.",
-    "highlight": "We Map The Narrative."
+    "line1": "Built For Performance.",
+    "highlight": "Engineered For Growth."
   },
-  "intro": "Every service we offer is backed by proprietary technology, not rented tools. Meet Sentinel — our AI-native narrative and reputation intelligence engine, live below.",
+  "subheading": "Proprietary AI & MarTech solutions for D2C brands.",
+  "intro": "BrandThink brings together performance marketing and proprietary AI technology to help D2C brands optimise advertising, improve customer acquisition, maximise conversions and scale revenue.",
   "product": {
-    "eyebrow": "Proprietary Platform",
-    "name": "Sentinel",
-    "tagline": "The Future Of Reputation Intelligence.",
-    "dashboardLabel": "SENTINEL — LIVE",
+    "eyebrow": "Proprietary Technology",
+    "name": "BrandThink AI Ecosystem",
+    "tagline": "The Intelligence Behind D2C Growth Funnel.",
+    "subheading": "Seven AI-powered solutions. One connected growth ecosystem.",
+    "body": "From campaign optimisation and media buying to creative intelligence and consumer behaviour, our technology ecosystem is designed to bring intelligence into every stage of performance marketing.",
+    "dashboardLabel": "BRANDTHINK AI ECOSYSTEM",
     "stats": [
-      { "value": "12+", "label": "Platforms Monitored" },
-      { "value": "24/7", "label": "Coverage" },
-      { "value": "6", "label": "Intelligence Layers" }
+      {
+        "value": "7",
+        "label": "AI-Powered Solutions"
+      },
+      {
+        "value": "D2C",
+        "label": "Core Focus"
+      },
+      {
+        "value": "In-House",
+        "label": "Technology"
+      }
     ]
+  },
+  "pillarsIntro": {
+    "eyebrow": "Our AI Ecosystem",
+    "heading": {
+      "line1": "Purpose-Built AI.",
+      "highlight": "Performance-Driven Technology."
+    },
+    "subheading": "Specialised AI solutions for every stage of D2C growth."
   },
   "pillars": [
     {
-      "icon": "MessageSquareText",
+      "icon": "TrendingUp",
       "accent": "#E8000E",
-      "title": "Narrative Intelligence",
-      "headline": "Understand how conversations evolve into narratives with AI-driven analysis.",
-      "metric": { "value": "5+", "label": "Emotions Tracked" },
+      "title": "BrandThink GrowthOS",
+      "headline": "AI Performance Marketing Agent",
+      "body": "Analyse campaign performance across Meta and Google, identify ad spend inefficiencies and uncover optimisation opportunities to improve ROAS, CPA and revenue.",
       "barPercent": 92,
-      "tags": ["AI", "Narratives", "Insights"]
+      "tags": [
+        "ROAS",
+        "Campaign Intelligence",
+        "Optimisation"
+      ]
     },
     {
-      "icon": "Newspaper",
+      "icon": "Megaphone",
       "accent": "#F59E0B",
-      "title": "Sentiment Analysis",
-      "headline": "Go beyond positive and negative with contextual sentiment intelligence.",
-      "metric": { "value": "180+", "label": "Outlets Monitored" },
+      "title": "BrandThink MediaCommand",
+      "headline": "AI Media Buying Agent",
+      "body": "Make smarter media investments with AI-powered recommendations on audience targeting, bidding strategies, ad placements and budget allocation.",
       "barPercent": 88,
-      "tags": ["Emotion", "Context", "AI"]
+      "tags": [
+        "Media Buying",
+        "Bidding",
+        "Audience Intelligence"
+      ]
+    },
+    {
+      "icon": "Palette",
+      "accent": "#3B82F6",
+      "title": "BrandThink CreativeDecode",
+      "headline": "AI Creative Intelligence Agent",
+      "body": "Decode winning hooks, messaging, creative formats and visual patterns to understand what drives ad performance and inform high-performing creatives.",
+      "barPercent": 82,
+      "tags": [
+        "Creative Analytics",
+        "Hooks",
+        "Ad Intelligence"
+      ]
     },
     {
       "icon": "Radar",
-      "accent": "#3B82F6",
-      "title": "Reputation Monitoring",
-      "headline": "Track conversations across social, web, and press from one platform.",
-      "metric": { "value": "82%", "label": "Organic Signal" },
-      "barPercent": 82,
-      "tags": ["Social", "Web", "Press"]
+      "accent": "#A78BFA",
+      "title": "BrandThink MarketLens",
+      "headline": "AI Competitor Ads Agent",
+      "body": "Track competitor advertisements, promotional offers, campaign messaging and emerging category trends to uncover new advertising opportunities.",
+      "barPercent": 95,
+      "tags": [
+        "Competitor Intelligence",
+        "Ad Tracking",
+        "Market Research"
+      ]
     },
     {
       "icon": "Target",
-      "accent": "#A78BFA",
-      "title": "Crisis Detection",
-      "headline": "Identify emerging reputation risks before they escalate.",
-      "metric": { "value": "10-Point", "label": "Executive Brief" },
-      "barPercent": 95,
-      "tags": ["Alerts", "Risk", "Response"]
-    },
-    {
-      "icon": "BellRing",
       "accent": "#22C55E",
-      "title": "Workflow Management",
-      "headline": "Assign, manage, and collaborate through streamlined response workflows.",
-      "metric": { "value": "<15min", "label": "Alert Latency" },
+      "title": "BrandThink ConvertFlow",
+      "headline": "AI Conversion Rate Optimisation Agent",
+      "body": "Identify conversion barriers across websites, landing pages and checkout journeys to uncover opportunities for higher conversions and increased sales.",
       "barPercent": 97,
-      "tags": ["Tasks", "Teams", "Approvals"]
+      "tags": [
+        "CRO",
+        "Customer Journey",
+        "Sales"
+      ]
     },
     {
       "icon": "FileBarChart",
       "accent": "#EC4899",
-      "title": "Automated Reporting",
-      "headline": "Transform live intelligence into executive-ready reports in minutes.",
-      "metric": { "value": "PDF / PPT", "label": "Auto-Generated" },
+      "title": "BrandThink Campaign360",
+      "headline": "AI Reporting & Analytics Dashboard",
+      "body": "Consolidate advertising data into one unified dashboard with automated reporting, campaign insights and actionable performance recommendations.",
       "barPercent": 100,
-      "tags": ["Reports", "Analytics", "Dashboard"]
+      "tags": [
+        "Analytics",
+        "Data Intelligence",
+        "Reporting"
+      ]
+    },
+    {
+      "icon": "MessageSquareText",
+      "accent": "#06B6D4",
+      "title": "BrandThink Cognifye",
+      "headline": "AI Consumer Sentiment Analysis Tool",
+      "body": "Analyse customer reviews, comments, conversations and feedback to uncover consumer preferences, product pain points and emerging sentiment trends.",
+      "barPercent": 90,
+      "tags": [
+        "Sentiment Analysis",
+        "Consumer Intelligence",
+        "Brand Perception"
+      ]
     }
   ],
-  "ormProduct": {
-    "eyebrow": "Proprietary Platform",
+  "advantage": {
+    "eyebrow": "The MarTech Advantage",
     "heading": {
-      "line1": "AI That Understands.",
-      "highlight": "Tech That Responds."
+      "line1": "Intelligence That Drives Performance.",
+      "highlight": "Technology That Powers Growth."
     },
-    "brief": "This ORM CMS Platform brings together AI, automation, and reputation intelligence to help teams move from simply tracking conversations to understanding, managing, and responding with confidence.",
+    "subheading": "Connecting advertising, technology and consumer intelligence.",
+    "body": "Our proprietary MarTech ecosystem combines advertising intelligence, creative analytics, consumer insights and conversion optimisation to help D2C brands make smarter decisions and maximise their marketing investments.",
     "features": [
-      "Multi-channel reputation monitoring",
-      "AI-powered sentiment & narrative analysis",
-      "Workflow & ticket management",
-      "Automated reporting & executive dashboards",
-      "Real-time alerts & crisis detection",
-      "Secure multi-tenant platform architecture"
+      "AI-powered campaign optimisation",
+      "Intelligent media buying & budget allocation",
+      "Creative performance intelligence",
+      "Unified performance analytics & automated reporting",
+      "Competitor & category intelligence",
+      "Customer journey & conversion optimisation",
+      "Consumer sentiment & product intelligence",
+      "Data-driven revenue growth recommendations"
     ]
   },
   "cta": {
+    "eyebrow": "Grow With BrandThink",
     "heading": {
-      "line1": "Don't Just Follow The Narrative.",
-      "highlight": "Shape It."
+      "line1": "The Next Phase Of D2C Growth.",
+      "highlight": "Powered By Intelligence."
     },
-    "paragraph": "Monitor, analyze, and respond with confidence through one unified AI-powered platform built for modern reputation management."
+    "subheading": "Performance marketing meets proprietary technology.",
+    "paragraph": "Unlock smarter customer acquisition, stronger conversions and scalable revenue growth with BrandThink's AI-powered performance marketing ecosystem.",
+    "buttonLabel": "Explore Our AI Solutions"
   }
 }

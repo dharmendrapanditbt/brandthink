@@ -1,8 +1,8 @@
 {
   "eyebrow": "Our Services",
   "heading": {
-    "line1": "END-TO-END GROWTH.",
-    "highlight": " NO FRICTION."
+    "line1": "EVERY ASPECT OF MARKETING.",
+    "highlight": "ONE INTEGRATED ECOSYSTEM."
   },
   "items": [
     {
@@ -25,7 +25,7 @@
     },
     {
       "number": "04",
-      "title": "PRODUCTION & VISUALS",
+      "title": "PRODUCT & VIDEO SHOOT",
       "image": "/ourservices/Production_Visual.gif",
       "href": "/services/product-photography-videography"
     }

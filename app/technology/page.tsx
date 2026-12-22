@@ -7,12 +7,12 @@ import content from "@/content/technologyPage.json";
 export const metadata: Metadata = {
   title: "Technology",
   description:
-    "Sentinel — BrandThink's proprietary narrative and reputation intelligence engine. Sentiment, press intelligence, crisis alerting, and AI-drafted counter-narratives.",
+    "Proprietary AI & MarTech solutions for D2C brands. Optimise advertising, improve customer acquisition, maximise conversions and scale revenue with BrandThink.",
   alternates: { canonical: "/technology" },
   openGraph: {
     title: "Technology | BrandThink",
     description:
-      "Sentinel — BrandThink's proprietary narrative and reputation intelligence engine. Sentiment, press intelligence, crisis alerting, and AI-drafted counter-narratives.",
+      "Proprietary AI & MarTech solutions for D2C brands. Optimise advertising, improve customer acquisition, maximise conversions and scale revenue with BrandThink.",
     url: "/technology",
     images: ["/og-image.jpg"],
   },
@@ -37,6 +37,10 @@ export default function TechnologyPage() {
               </span>
             </h1>
 
+            <p className="mb-4 max-w-2xl text-lg font-semibold text-white sm:text-xl">
+              {content.subheading}
+            </p>
+
             <p className="max-w-2xl text-base text-light-grey sm:text-lg">
               {content.intro}
             </p>
@@ -52,6 +56,10 @@ export default function TechnologyPage() {
 
       <section className="bg-off-grey py-24">
         <div className="mx-auto px-6 text-center md:px-12 lg:px-20">
+          <p className="mb-4 text-xs uppercase tracking-[0.3em] text-bt-red">
+            {content.cta.eyebrow}
+          </p>
+
           <h2 className="bebas mb-6 text-3xl uppercase text-white sm:text-4xl md:text-5xl">
             {content.cta.heading.line1}
             <span className="block text-bt-red">
@@ -59,11 +67,15 @@ export default function TechnologyPage() {
             </span>
           </h2>
 
+          <p className="mx-auto mb-4 max-w-xl text-lg font-semibold text-white">
+            {content.cta.subheading}
+          </p>
+
           <p className="mx-auto mb-10 max-w-xl text-light-grey">
             {content.cta.paragraph}
           </p>
 
-          <CaseStudiesCTA label="Schedule a Demo" />
+          <CaseStudiesCTA label={content.cta.buttonLabel} />
         </div>
       </section>
     </>

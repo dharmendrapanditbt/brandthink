@@ -1,29 +1,32 @@
 {
-  "eyebrow": "Technology Layer",
+  "eyebrow": "AI Advantage",
   "heading": {
     "line1": "Marketing Needs",
     "highlight": "Infrastructure."
   },
-  "paragraph": "Most agencies don't show you the engine. We lead with it. Every client gets a custom-built MarTech stack — dashboards, automation, attribution, and AI — all wired together.",
+  "paragraph": "Beyond campaigns, we're building the technology that makes them perform better. Our ecosystem of proprietary AI agents, marketing intelligence tools, automation and analytics is designed to improve advertising efficiency, accelerate conversions and drive business growth.",
   "buttonLabel": "See our Tech Stack",
   "orm": {
-    "eyebrow": "Proprietary Platform",
+    "eyebrow": "MarTech",
     "heading": {
-      "line1": "AI That Understands.",
-      "highlight": "Tech That Responds."
+      "line1": "Built With Intelligence.",
+      "highlight": "Designed For Growth."
     },
-    "brief": "This ORM CMS Platform brings together AI, automation, and reputation intelligence to help teams move from simply tracking conversations to understanding, managing, and responding with confidence.",
+    "brief": "An ecosystem of AI agents, marketing intelligence tools and intelligent automation designed to help brands optimise advertising, accelerate conversions and drive measurable business growth.",
     "features": [
-      "Multi-channel reputation monitoring",
-      "AI-powered sentiment & narrative analysis",
-      "Workflow & ticket management",
-      "Automated reporting & executive dashboards",
-      "Real-time alerts & crisis detection",
-      "Secure multi-tenant platform architecture"
-    ]
+      "AI-powered performance marketing",
+      "Intelligent media buying & budget optimisation",
+      "Creative intelligence & ad performance analysis",
+      "Competitor advertising intelligence",
+      "Conversion rate optimisation (CRO)",
+      "AI-powered reporting & analytics dashboards",
+      "Customer sentiment & brand intelligence",
+      "Predictive insights & marketing automation"
+    ],
+    "buttonLabel": "Explore our AI Ecosystem"
   },
   "dashboard": {
-    "title": "BRANDTHINK GROWTH DASHBOARD — LIVE",
+    "title": "BRANDTHINK GROWTH RESULTS",
     "metrics": [
       {
         "label": "TOTAL ROAS",
