@@ -39,7 +39,7 @@ export default function BlogCard({ post }: { post: BlogCardPost }) {
       style={{ "--cat": post.categoryColor } as CSSProperties}
       className="group relative flex h-full flex-col overflow-hidden border border-grey-1 bg-grey-2 transition-[translate,border-color,box-shadow] duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] hover:-translate-y-1.5 hover:border-[color-mix(in_srgb,var(--cat)_55%,transparent)] hover:shadow-[0_28px_60px_-28px_color-mix(in_srgb,var(--cat)_45%,transparent)] has-[a:focus-visible]:border-[var(--cat)] motion-reduce:transition-none motion-reduce:hover:translate-y-0"
     >
-      <div className="relative aspect-[16/10] overflow-hidden bg-off-grey">
+      <div className="relative aspect-[16/9] overflow-hidden bg-off-grey">
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
           src={post.image}
